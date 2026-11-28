@@ -321,3 +321,33 @@ says 8–12 minutes; everything shipped since 10 Nov is about 3 minutes. The res
 direction of travel: every current hit in the niche is 6–17 minutes, and our own retention curve
 is flat after the first 35 seconds, so length pays once the opening holds. The exact target waits
 for Ahmed's decision; do not build 3-minute videos from the table above in the meantime.
+
+## World Group Chat (group-chat video) — format, built 28 Nov 2026
+- Long `_QRd1LUFnIU` (youtu.be/_QRd1LUFnIU), 8:48, voiced v2 after Ahmed asked for a tighter ~9 min cut. Scheduled public Sun 29 Nov 22:00 Cairo.
+- Format: a chat-app look (own design) where countries are members of a "World Group Chat" and the Admin removes the biggest/smallest each round. Comedy first: stickers per round, side DMs, a mid-game wife detour ("come eat"), phone-unlock intro. "Running the numbers" beats were cut. Renderer: `chatvid2.py` (long), thumbnails `chat_thumb*.py`, data in `data/chat/`.
+- Voices: AI-generated (89 clips, named by beat id, e.g. r1_a1, mid_w1, end_a1). So the YouTube altered/synthetic content field is **Yes** for this format and the description carries an AI-voice disclosure. (This overrides the old "AI content: No" line for voiced videos only.)
+- Thumbnail: option C (approved by Ahmed). Title, description with chapters, playlist Last Country Standing, not made for kids, paid promotion No, 22:00 Cairo.
+- End screen: Ep3 and Ep4 as video elements (older episodes). Related video / pin only after it is public.
+
+## Group-chat Shorts (approved by Ahmed 28 Nov 2026, 7:43 PM)
+Three Shorts cut from the long, each linking the long in the description, one per day at 17:00 Cairo (every day 29 Nov to 5 Dec already has a 22:00 flag/state Short, so 17:00 avoids sharing a slot). AI field Yes.
+| Short | Public | ID |
+|---|---|---|
+| Denmark kicked out for being "too small" | 30 Nov 17:00 | WfGcVR_2axQ |
+| Admin's wife texts him mid-game | 1 Dec 17:00 | vK2HdABWP0k |
+| Only ONE country survives the group chat (Sweden) | 2 Dec 17:00 | jrEvdSD3Frc |
+After each is public: set Related video to the long, post and pin its approved comment (see below). Renderer for the Shorts: `mk.py` (in the working folder).
+
+## Pinned subscribe comment rule (Ahmed, 28 Nov 2026: "always")
+- Pin one comment on every new video, posted only after it is public, verbatim from text Ahmed approved. A new set of videos needs his explicit yes on the exact text first. Never improvise wording.
+- Flag Edition videos: "Who do you think survives all 10 rounds? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
+- Group-chat long: "Which round got YOUR country? 🌍 Subscribe and watch the older games (Ep 1, 2 and 3) on the channel!"
+- Denmark Short: "Is your country bigger than ALL its neighbours? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
+- Wife Short: "Would YOU stop the game for dinner? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
+- Sweden Short: "Which round got YOUR country? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
+
+## Ep1 analysis findings (28 Nov 2026, Studio data)
+- Ep1 (PFQKL0aP6C4) got ~1.8K views versus 70-160 for most longs. It is not CTR: impressions were 16.9K versus 0.5-1.2K for Ep2-4, and 75.5% of Ep1's views came from Browse.
+- Retention was higher too: 42% versus 27-34% for Ep2-4.
+- Honest reading: the difference is YouTube showing it to far more people. We found no packaging mistake in Ep2-4, and one sample cannot say why Ep1 was shown more. Compare at equal ages and like formats only. Keep Earn-qualified hours, all-format hours and AVD separate.
+- Subscribers are the bottleneck; flag Shorts get ~1.2K-2K views each.
