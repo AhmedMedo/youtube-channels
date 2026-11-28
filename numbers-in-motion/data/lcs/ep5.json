@@ -1,0 +1,1867 @@
+{
+ "countries": [
+  {
+   "name": "Afghanistan",
+   "label": "Afghanistan",
+   "cca2": "af"
+  },
+  {
+   "name": "Albania",
+   "label": "Albania",
+   "cca2": "al"
+  },
+  {
+   "name": "Algeria",
+   "label": "Algeria",
+   "cca2": "dz"
+  },
+  {
+   "name": "Andorra",
+   "label": "Andorra",
+   "cca2": "ad"
+  },
+  {
+   "name": "Angola",
+   "label": "Angola",
+   "cca2": "ao"
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "label": "Antigua",
+   "cca2": "ag"
+  },
+  {
+   "name": "Argentina",
+   "label": "Argentina",
+   "cca2": "ar"
+  },
+  {
+   "name": "Armenia",
+   "label": "Armenia",
+   "cca2": "am"
+  },
+  {
+   "name": "Australia",
+   "label": "Australia",
+   "cca2": "au"
+  },
+  {
+   "name": "Austria",
+   "label": "Austria",
+   "cca2": "at"
+  },
+  {
+   "name": "Azerbaijan",
+   "label": "Azerbaijan",
+   "cca2": "az"
+  },
+  {
+   "name": "Bahamas",
+   "label": "Bahamas",
+   "cca2": "bs"
+  },
+  {
+   "name": "Bahrain",
+   "label": "Bahrain",
+   "cca2": "bh"
+  },
+  {
+   "name": "Bangladesh",
+   "label": "Bangladesh",
+   "cca2": "bd"
+  },
+  {
+   "name": "Barbados",
+   "label": "Barbados",
+   "cca2": "bb"
+  },
+  {
+   "name": "Belarus",
+   "label": "Belarus",
+   "cca2": "by"
+  },
+  {
+   "name": "Belgium",
+   "label": "Belgium",
+   "cca2": "be"
+  },
+  {
+   "name": "Belize",
+   "label": "Belize",
+   "cca2": "bz"
+  },
+  {
+   "name": "Benin",
+   "label": "Benin",
+   "cca2": "bj"
+  },
+  {
+   "name": "Bhutan",
+   "label": "Bhutan",
+   "cca2": "bt"
+  },
+  {
+   "name": "Bolivia",
+   "label": "Bolivia",
+   "cca2": "bo"
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "label": "Bosnia",
+   "cca2": "ba"
+  },
+  {
+   "name": "Botswana",
+   "label": "Botswana",
+   "cca2": "bw"
+  },
+  {
+   "name": "Brazil",
+   "label": "Brazil",
+   "cca2": "br"
+  },
+  {
+   "name": "Brunei",
+   "label": "Brunei",
+   "cca2": "bn"
+  },
+  {
+   "name": "Bulgaria",
+   "label": "Bulgaria",
+   "cca2": "bg"
+  },
+  {
+   "name": "Burkina Faso",
+   "label": "Burkina Faso",
+   "cca2": "bf"
+  },
+  {
+   "name": "Burundi",
+   "label": "Burundi",
+   "cca2": "bi"
+  },
+  {
+   "name": "Central African Republic",
+   "label": "C. African Rep.",
+   "cca2": "cf"
+  },
+  {
+   "name": "Cambodia",
+   "label": "Cambodia",
+   "cca2": "kh"
+  },
+  {
+   "name": "Cameroon",
+   "label": "Cameroon",
+   "cca2": "cm"
+  },
+  {
+   "name": "Canada",
+   "label": "Canada",
+   "cca2": "ca"
+  },
+  {
+   "name": "Cape Verde",
+   "label": "Cape Verde",
+   "cca2": "cv"
+  },
+  {
+   "name": "Chad",
+   "label": "Chad",
+   "cca2": "td"
+  },
+  {
+   "name": "Chile",
+   "label": "Chile",
+   "cca2": "cl"
+  },
+  {
+   "name": "China",
+   "label": "China",
+   "cca2": "cn"
+  },
+  {
+   "name": "Colombia",
+   "label": "Colombia",
+   "cca2": "co"
+  },
+  {
+   "name": "Comoros",
+   "label": "Comoros",
+   "cca2": "km"
+  },
+  {
+   "name": "Congo",
+   "label": "Congo",
+   "cca2": "cg"
+  },
+  {
+   "name": "Costa Rica",
+   "label": "Costa Rica",
+   "cca2": "cr"
+  },
+  {
+   "name": "Croatia",
+   "label": "Croatia",
+   "cca2": "hr"
+  },
+  {
+   "name": "Cuba",
+   "label": "Cuba",
+   "cca2": "cu"
+  },
+  {
+   "name": "Cyprus",
+   "label": "Cyprus",
+   "cca2": "cy"
+  },
+  {
+   "name": "Czechia",
+   "label": "Czechia",
+   "cca2": "cz"
+  },
+  {
+   "name": "DR Congo",
+   "label": "DR Congo",
+   "cca2": "cd"
+  },
+  {
+   "name": "Denmark",
+   "label": "Denmark",
+   "cca2": "dk"
+  },
+  {
+   "name": "Djibouti",
+   "label": "Djibouti",
+   "cca2": "dj"
+  },
+  {
+   "name": "Dominica",
+   "label": "Dominica",
+   "cca2": "dm"
+  },
+  {
+   "name": "Dominican Republic",
+   "label": "Dominican Rep.",
+   "cca2": "do"
+  },
+  {
+   "name": "Ecuador",
+   "label": "Ecuador",
+   "cca2": "ec"
+  },
+  {
+   "name": "Egypt",
+   "label": "Egypt",
+   "cca2": "eg"
+  },
+  {
+   "name": "El Salvador",
+   "label": "El Salvador",
+   "cca2": "sv"
+  },
+  {
+   "name": "Equatorial Guinea",
+   "label": "Eq. Guinea",
+   "cca2": "gq"
+  },
+  {
+   "name": "Eritrea",
+   "label": "Eritrea",
+   "cca2": "er"
+  },
+  {
+   "name": "Estonia",
+   "label": "Estonia",
+   "cca2": "ee"
+  },
+  {
+   "name": "Eswatini",
+   "label": "Eswatini",
+   "cca2": "sz"
+  },
+  {
+   "name": "Ethiopia",
+   "label": "Ethiopia",
+   "cca2": "et"
+  },
+  {
+   "name": "Fiji",
+   "label": "Fiji",
+   "cca2": "fj"
+  },
+  {
+   "name": "Finland",
+   "label": "Finland",
+   "cca2": "fi"
+  },
+  {
+   "name": "France",
+   "label": "France",
+   "cca2": "fr"
+  },
+  {
+   "name": "Gabon",
+   "label": "Gabon",
+   "cca2": "ga"
+  },
+  {
+   "name": "Gambia",
+   "label": "Gambia",
+   "cca2": "gm"
+  },
+  {
+   "name": "Georgia",
+   "label": "Georgia",
+   "cca2": "ge"
+  },
+  {
+   "name": "Germany",
+   "label": "Germany",
+   "cca2": "de"
+  },
+  {
+   "name": "Ghana",
+   "label": "Ghana",
+   "cca2": "gh"
+  },
+  {
+   "name": "Greece",
+   "label": "Greece",
+   "cca2": "gr"
+  },
+  {
+   "name": "Grenada",
+   "label": "Grenada",
+   "cca2": "gd"
+  },
+  {
+   "name": "Guatemala",
+   "label": "Guatemala",
+   "cca2": "gt"
+  },
+  {
+   "name": "Guinea",
+   "label": "Guinea",
+   "cca2": "gn"
+  },
+  {
+   "name": "Guinea-Bissau",
+   "label": "Guinea-Bissau",
+   "cca2": "gw"
+  },
+  {
+   "name": "Guyana",
+   "label": "Guyana",
+   "cca2": "gy"
+  },
+  {
+   "name": "Haiti",
+   "label": "Haiti",
+   "cca2": "ht"
+  },
+  {
+   "name": "Honduras",
+   "label": "Honduras",
+   "cca2": "hn"
+  },
+  {
+   "name": "Hungary",
+   "label": "Hungary",
+   "cca2": "hu"
+  },
+  {
+   "name": "Iceland",
+   "label": "Iceland",
+   "cca2": "is"
+  },
+  {
+   "name": "India",
+   "label": "India",
+   "cca2": "in"
+  },
+  {
+   "name": "Indonesia",
+   "label": "Indonesia",
+   "cca2": "id"
+  },
+  {
+   "name": "Iran",
+   "label": "Iran",
+   "cca2": "ir"
+  },
+  {
+   "name": "Iraq",
+   "label": "Iraq",
+   "cca2": "iq"
+  },
+  {
+   "name": "Ireland",
+   "label": "Ireland",
+   "cca2": "ie"
+  },
+  {
+   "name": "Israel",
+   "label": "Israel",
+   "cca2": "il"
+  },
+  {
+   "name": "Italy",
+   "label": "Italy",
+   "cca2": "it"
+  },
+  {
+   "name": "Ivory Coast",
+   "label": "Ivory Coast",
+   "cca2": "ci"
+  },
+  {
+   "name": "Jamaica",
+   "label": "Jamaica",
+   "cca2": "jm"
+  },
+  {
+   "name": "Japan",
+   "label": "Japan",
+   "cca2": "jp"
+  },
+  {
+   "name": "Jordan",
+   "label": "Jordan",
+   "cca2": "jo"
+  },
+  {
+   "name": "Kazakhstan",
+   "label": "Kazakhstan",
+   "cca2": "kz"
+  },
+  {
+   "name": "Kenya",
+   "label": "Kenya",
+   "cca2": "ke"
+  },
+  {
+   "name": "Kiribati",
+   "label": "Kiribati",
+   "cca2": "ki"
+  },
+  {
+   "name": "Kuwait",
+   "label": "Kuwait",
+   "cca2": "kw"
+  },
+  {
+   "name": "Kyrgyzstan",
+   "label": "Kyrgyzstan",
+   "cca2": "kg"
+  },
+  {
+   "name": "Laos",
+   "label": "Laos",
+   "cca2": "la"
+  },
+  {
+   "name": "Latvia",
+   "label": "Latvia",
+   "cca2": "lv"
+  },
+  {
+   "name": "Lebanon",
+   "label": "Lebanon",
+   "cca2": "lb"
+  },
+  {
+   "name": "Lesotho",
+   "label": "Lesotho",
+   "cca2": "ls"
+  },
+  {
+   "name": "Liberia",
+   "label": "Liberia",
+   "cca2": "lr"
+  },
+  {
+   "name": "Libya",
+   "label": "Libya",
+   "cca2": "ly"
+  },
+  {
+   "name": "Liechtenstein",
+   "label": "Liechtenstein",
+   "cca2": "li"
+  },
+  {
+   "name": "Lithuania",
+   "label": "Lithuania",
+   "cca2": "lt"
+  },
+  {
+   "name": "Luxembourg",
+   "label": "Luxembourg",
+   "cca2": "lu"
+  },
+  {
+   "name": "Madagascar",
+   "label": "Madagascar",
+   "cca2": "mg"
+  },
+  {
+   "name": "Malawi",
+   "label": "Malawi",
+   "cca2": "mw"
+  },
+  {
+   "name": "Malaysia",
+   "label": "Malaysia",
+   "cca2": "my"
+  },
+  {
+   "name": "Maldives",
+   "label": "Maldives",
+   "cca2": "mv"
+  },
+  {
+   "name": "Mali",
+   "label": "Mali",
+   "cca2": "ml"
+  },
+  {
+   "name": "Malta",
+   "label": "Malta",
+   "cca2": "mt"
+  },
+  {
+   "name": "Marshall Islands",
+   "label": "Marshall Is.",
+   "cca2": "mh"
+  },
+  {
+   "name": "Mauritania",
+   "label": "Mauritania",
+   "cca2": "mr"
+  },
+  {
+   "name": "Mauritius",
+   "label": "Mauritius",
+   "cca2": "mu"
+  },
+  {
+   "name": "Mexico",
+   "label": "Mexico",
+   "cca2": "mx"
+  },
+  {
+   "name": "Micronesia",
+   "label": "Micronesia",
+   "cca2": "fm"
+  },
+  {
+   "name": "Moldova",
+   "label": "Moldova",
+   "cca2": "md"
+  },
+  {
+   "name": "Monaco",
+   "label": "Monaco",
+   "cca2": "mc"
+  },
+  {
+   "name": "Mongolia",
+   "label": "Mongolia",
+   "cca2": "mn"
+  },
+  {
+   "name": "Montenegro",
+   "label": "Montenegro",
+   "cca2": "me"
+  },
+  {
+   "name": "Morocco",
+   "label": "Morocco",
+   "cca2": "ma"
+  },
+  {
+   "name": "Mozambique",
+   "label": "Mozambique",
+   "cca2": "mz"
+  },
+  {
+   "name": "Myanmar",
+   "label": "Myanmar",
+   "cca2": "mm"
+  },
+  {
+   "name": "Namibia",
+   "label": "Namibia",
+   "cca2": "na"
+  },
+  {
+   "name": "Nauru",
+   "label": "Nauru",
+   "cca2": "nr"
+  },
+  {
+   "name": "Nepal",
+   "label": "Nepal",
+   "cca2": "np"
+  },
+  {
+   "name": "Netherlands",
+   "label": "Netherlands",
+   "cca2": "nl"
+  },
+  {
+   "name": "New Zealand",
+   "label": "New Zealand",
+   "cca2": "nz"
+  },
+  {
+   "name": "Nicaragua",
+   "label": "Nicaragua",
+   "cca2": "ni"
+  },
+  {
+   "name": "Niger",
+   "label": "Niger",
+   "cca2": "ne"
+  },
+  {
+   "name": "Nigeria",
+   "label": "Nigeria",
+   "cca2": "ng"
+  },
+  {
+   "name": "North Korea",
+   "label": "North Korea",
+   "cca2": "kp"
+  },
+  {
+   "name": "North Macedonia",
+   "label": "North Macedonia",
+   "cca2": "mk"
+  },
+  {
+   "name": "Norway",
+   "label": "Norway",
+   "cca2": "no"
+  },
+  {
+   "name": "Oman",
+   "label": "Oman",
+   "cca2": "om"
+  },
+  {
+   "name": "Papua New Guinea",
+   "label": "PNG",
+   "cca2": "pg"
+  },
+  {
+   "name": "Pakistan",
+   "label": "Pakistan",
+   "cca2": "pk"
+  },
+  {
+   "name": "Palau",
+   "label": "Palau",
+   "cca2": "pw"
+  },
+  {
+   "name": "Panama",
+   "label": "Panama",
+   "cca2": "pa"
+  },
+  {
+   "name": "Paraguay",
+   "label": "Paraguay",
+   "cca2": "py"
+  },
+  {
+   "name": "Peru",
+   "label": "Peru",
+   "cca2": "pe"
+  },
+  {
+   "name": "Philippines",
+   "label": "Philippines",
+   "cca2": "ph"
+  },
+  {
+   "name": "Poland",
+   "label": "Poland",
+   "cca2": "pl"
+  },
+  {
+   "name": "Portugal",
+   "label": "Portugal",
+   "cca2": "pt"
+  },
+  {
+   "name": "Qatar",
+   "label": "Qatar",
+   "cca2": "qa"
+  },
+  {
+   "name": "Romania",
+   "label": "Romania",
+   "cca2": "ro"
+  },
+  {
+   "name": "Russia",
+   "label": "Russia",
+   "cca2": "ru"
+  },
+  {
+   "name": "Rwanda",
+   "label": "Rwanda",
+   "cca2": "rw"
+  },
+  {
+   "name": "Samoa",
+   "label": "Samoa",
+   "cca2": "ws"
+  },
+  {
+   "name": "San Marino",
+   "label": "San Marino",
+   "cca2": "sm"
+  },
+  {
+   "name": "Saudi Arabia",
+   "label": "Saudi Arabia",
+   "cca2": "sa"
+  },
+  {
+   "name": "Senegal",
+   "label": "Senegal",
+   "cca2": "sn"
+  },
+  {
+   "name": "Serbia",
+   "label": "Serbia",
+   "cca2": "rs"
+  },
+  {
+   "name": "Seychelles",
+   "label": "Seychelles",
+   "cca2": "sc"
+  },
+  {
+   "name": "Sierra Leone",
+   "label": "Sierra Leone",
+   "cca2": "sl"
+  },
+  {
+   "name": "Singapore",
+   "label": "Singapore",
+   "cca2": "sg"
+  },
+  {
+   "name": "Slovakia",
+   "label": "Slovakia",
+   "cca2": "sk"
+  },
+  {
+   "name": "Slovenia",
+   "label": "Slovenia",
+   "cca2": "si"
+  },
+  {
+   "name": "Solomon Islands",
+   "label": "Solomon Is.",
+   "cca2": "sb"
+  },
+  {
+   "name": "Somalia",
+   "label": "Somalia",
+   "cca2": "so"
+  },
+  {
+   "name": "South Africa",
+   "label": "South Africa",
+   "cca2": "za"
+  },
+  {
+   "name": "South Korea",
+   "label": "South Korea",
+   "cca2": "kr"
+  },
+  {
+   "name": "South Sudan",
+   "label": "South Sudan",
+   "cca2": "ss"
+  },
+  {
+   "name": "Spain",
+   "label": "Spain",
+   "cca2": "es"
+  },
+  {
+   "name": "Sri Lanka",
+   "label": "Sri Lanka",
+   "cca2": "lk"
+  },
+  {
+   "name": "Saint Kitts and Nevis",
+   "label": "St Kitts",
+   "cca2": "kn"
+  },
+  {
+   "name": "Saint Lucia",
+   "label": "St Lucia",
+   "cca2": "lc"
+  },
+  {
+   "name": "Saint Vincent and the Grenadines",
+   "label": "St Vincent",
+   "cca2": "vc"
+  },
+  {
+   "name": "Sudan",
+   "label": "Sudan",
+   "cca2": "sd"
+  },
+  {
+   "name": "Suriname",
+   "label": "Suriname",
+   "cca2": "sr"
+  },
+  {
+   "name": "Sweden",
+   "label": "Sweden",
+   "cca2": "se"
+  },
+  {
+   "name": "Switzerland",
+   "label": "Switzerland",
+   "cca2": "ch"
+  },
+  {
+   "name": "Syria",
+   "label": "Syria",
+   "cca2": "sy"
+  },
+  {
+   "name": "São Tomé and Príncipe",
+   "label": "São Tomé",
+   "cca2": "st"
+  },
+  {
+   "name": "Tajikistan",
+   "label": "Tajikistan",
+   "cca2": "tj"
+  },
+  {
+   "name": "Tanzania",
+   "label": "Tanzania",
+   "cca2": "tz"
+  },
+  {
+   "name": "Thailand",
+   "label": "Thailand",
+   "cca2": "th"
+  },
+  {
+   "name": "Timor-Leste",
+   "label": "Timor-Leste",
+   "cca2": "tl"
+  },
+  {
+   "name": "Togo",
+   "label": "Togo",
+   "cca2": "tg"
+  },
+  {
+   "name": "Tonga",
+   "label": "Tonga",
+   "cca2": "to"
+  },
+  {
+   "name": "Trinidad and Tobago",
+   "label": "Trinidad",
+   "cca2": "tt"
+  },
+  {
+   "name": "Tunisia",
+   "label": "Tunisia",
+   "cca2": "tn"
+  },
+  {
+   "name": "Turkmenistan",
+   "label": "Turkmenistan",
+   "cca2": "tm"
+  },
+  {
+   "name": "Tuvalu",
+   "label": "Tuvalu",
+   "cca2": "tv"
+  },
+  {
+   "name": "Türkiye",
+   "label": "Türkiye",
+   "cca2": "tr"
+  },
+  {
+   "name": "United Arab Emirates",
+   "label": "UAE",
+   "cca2": "ae"
+  },
+  {
+   "name": "United Kingdom",
+   "label": "UK",
+   "cca2": "gb"
+  },
+  {
+   "name": "United States",
+   "label": "USA",
+   "cca2": "us"
+  },
+  {
+   "name": "Uganda",
+   "label": "Uganda",
+   "cca2": "ug"
+  },
+  {
+   "name": "Ukraine",
+   "label": "Ukraine",
+   "cca2": "ua"
+  },
+  {
+   "name": "Uruguay",
+   "label": "Uruguay",
+   "cca2": "uy"
+  },
+  {
+   "name": "Uzbekistan",
+   "label": "Uzbekistan",
+   "cca2": "uz"
+  },
+  {
+   "name": "Vanuatu",
+   "label": "Vanuatu",
+   "cca2": "vu"
+  },
+  {
+   "name": "Venezuela",
+   "label": "Venezuela",
+   "cca2": "ve"
+  },
+  {
+   "name": "Vietnam",
+   "label": "Vietnam",
+   "cca2": "vn"
+  },
+  {
+   "name": "Yemen",
+   "label": "Yemen",
+   "cca2": "ye"
+  },
+  {
+   "name": "Zambia",
+   "label": "Zambia",
+   "cca2": "zm"
+  },
+  {
+   "name": "Zimbabwe",
+   "label": "Zimbabwe",
+   "cca2": "zw"
+  }
+ ],
+ "rounds": [
+  {
+   "rule": [
+    "A star on the flag",
+    "→ OUT"
+   ],
+   "source": "Flag designs · flag-icons",
+   "out": [
+    {
+     "name": "Algeria",
+     "value": "has a star"
+    },
+    {
+     "name": "Angola",
+     "value": "has a star"
+    },
+    {
+     "name": "Australia",
+     "value": "has a star"
+    },
+    {
+     "name": "Azerbaijan",
+     "value": "has a star"
+    },
+    {
+     "name": "Bosnia and Herzegovina",
+     "value": "has a star"
+    },
+    {
+     "name": "Brazil",
+     "value": "has a star"
+    },
+    {
+     "name": "Burkina Faso",
+     "value": "has a star"
+    },
+    {
+     "name": "Burundi",
+     "value": "has a star"
+    },
+    {
+     "name": "Central African Republic",
+     "value": "has a star"
+    },
+    {
+     "name": "Cameroon",
+     "value": "has a star"
+    },
+    {
+     "name": "Cape Verde",
+     "value": "has a star"
+    },
+    {
+     "name": "Chile",
+     "value": "has a star"
+    },
+    {
+     "name": "China",
+     "value": "has a star"
+    },
+    {
+     "name": "Comoros",
+     "value": "has a star"
+    },
+    {
+     "name": "Cuba",
+     "value": "has a star"
+    },
+    {
+     "name": "DR Congo",
+     "value": "has a star"
+    },
+    {
+     "name": "Djibouti",
+     "value": "has a star"
+    },
+    {
+     "name": "Dominica",
+     "value": "has a star"
+    },
+    {
+     "name": "Equatorial Guinea",
+     "value": "has a star"
+    },
+    {
+     "name": "Ethiopia",
+     "value": "has a star"
+    },
+    {
+     "name": "Ghana",
+     "value": "has a star"
+    },
+    {
+     "name": "Grenada",
+     "value": "has a star"
+    },
+    {
+     "name": "Guinea-Bissau",
+     "value": "has a star"
+    },
+    {
+     "name": "Honduras",
+     "value": "has a star"
+    },
+    {
+     "name": "Israel",
+     "value": "has a star"
+    },
+    {
+     "name": "Jordan",
+     "value": "has a star"
+    },
+    {
+     "name": "Liberia",
+     "value": "has a star"
+    },
+    {
+     "name": "Libya",
+     "value": "has a star"
+    },
+    {
+     "name": "Malaysia",
+     "value": "has a star"
+    },
+    {
+     "name": "Marshall Islands",
+     "value": "has a star"
+    },
+    {
+     "name": "Mauritania",
+     "value": "has a star"
+    },
+    {
+     "name": "Micronesia",
+     "value": "has a star"
+    },
+    {
+     "name": "Morocco",
+     "value": "has a star"
+    },
+    {
+     "name": "Mozambique",
+     "value": "has a star"
+    },
+    {
+     "name": "Myanmar",
+     "value": "has a star"
+    },
+    {
+     "name": "Nauru",
+     "value": "has a star"
+    },
+    {
+     "name": "New Zealand",
+     "value": "has a star"
+    },
+    {
+     "name": "North Korea",
+     "value": "has a star"
+    },
+    {
+     "name": "Papua New Guinea",
+     "value": "has a star"
+    },
+    {
+     "name": "Pakistan",
+     "value": "has a star"
+    },
+    {
+     "name": "Panama",
+     "value": "has a star"
+    },
+    {
+     "name": "Paraguay",
+     "value": "has a star"
+    },
+    {
+     "name": "Philippines",
+     "value": "has a star"
+    },
+    {
+     "name": "Samoa",
+     "value": "has a star"
+    },
+    {
+     "name": "Senegal",
+     "value": "has a star"
+    },
+    {
+     "name": "Singapore",
+     "value": "has a star"
+    },
+    {
+     "name": "Slovenia",
+     "value": "has a star"
+    },
+    {
+     "name": "Solomon Islands",
+     "value": "has a star"
+    },
+    {
+     "name": "Somalia",
+     "value": "has a star"
+    },
+    {
+     "name": "South Sudan",
+     "value": "has a star"
+    },
+    {
+     "name": "Saint Kitts and Nevis",
+     "value": "has a star"
+    },
+    {
+     "name": "Suriname",
+     "value": "has a star"
+    },
+    {
+     "name": "Syria",
+     "value": "has a star"
+    },
+    {
+     "name": "São Tomé and Príncipe",
+     "value": "has a star"
+    },
+    {
+     "name": "Tajikistan",
+     "value": "has a star"
+    },
+    {
+     "name": "Timor-Leste",
+     "value": "has a star"
+    },
+    {
+     "name": "Togo",
+     "value": "has a star"
+    },
+    {
+     "name": "Tunisia",
+     "value": "has a star"
+    },
+    {
+     "name": "Turkmenistan",
+     "value": "has a star"
+    },
+    {
+     "name": "Tuvalu",
+     "value": "has a star"
+    },
+    {
+     "name": "Türkiye",
+     "value": "has a star"
+    },
+    {
+     "name": "United States",
+     "value": "has a star"
+    },
+    {
+     "name": "Uzbekistan",
+     "value": "has a star"
+    },
+    {
+     "name": "Venezuela",
+     "value": "has a star"
+    },
+    {
+     "name": "Vietnam",
+     "value": "has a star"
+    },
+    {
+     "name": "Zimbabwe",
+     "value": "has a star"
+    }
+   ],
+   "close": null
+  },
+  {
+   "rule": [
+    "Black on the flag",
+    "→ OUT"
+   ],
+   "source": "Flag images · flag-icons · colours measured from the images",
+   "out": [
+    {
+     "name": "Afghanistan",
+     "value": "has black"
+    },
+    {
+     "name": "Albania",
+     "value": "has black"
+    },
+    {
+     "name": "Antigua and Barbuda",
+     "value": "has black"
+    },
+    {
+     "name": "Bahamas",
+     "value": "has black"
+    },
+    {
+     "name": "Barbados",
+     "value": "has black"
+    },
+    {
+     "name": "Belgium",
+     "value": "has black"
+    },
+    {
+     "name": "Botswana",
+     "value": "has black"
+    },
+    {
+     "name": "Brunei",
+     "value": "has black"
+    },
+    {
+     "name": "Egypt",
+     "value": "has black"
+    },
+    {
+     "name": "Estonia",
+     "value": "has black"
+    },
+    {
+     "name": "Eswatini",
+     "value": "has black"
+    },
+    {
+     "name": "Germany",
+     "value": "has black"
+    },
+    {
+     "name": "Guyana",
+     "value": "has black"
+    },
+    {
+     "name": "Iraq",
+     "value": "has black"
+    },
+    {
+     "name": "Jamaica",
+     "value": "has black"
+    },
+    {
+     "name": "Kenya",
+     "value": "has black"
+    },
+    {
+     "name": "Kuwait",
+     "value": "has black"
+    },
+    {
+     "name": "Lesotho",
+     "value": "has black"
+    },
+    {
+     "name": "Liechtenstein",
+     "value": "has black"
+    },
+    {
+     "name": "Malawi",
+     "value": "has black"
+    },
+    {
+     "name": "Moldova",
+     "value": "has black"
+    },
+    {
+     "name": "South Africa",
+     "value": "has black"
+    },
+    {
+     "name": "South Korea",
+     "value": "has black"
+    },
+    {
+     "name": "Sri Lanka",
+     "value": "has black"
+    },
+    {
+     "name": "Saint Lucia",
+     "value": "has black"
+    },
+    {
+     "name": "Sudan",
+     "value": "has black"
+    },
+    {
+     "name": "Tanzania",
+     "value": "has black"
+    },
+    {
+     "name": "Trinidad and Tobago",
+     "value": "has black"
+    },
+    {
+     "name": "United Arab Emirates",
+     "value": "has black"
+    },
+    {
+     "name": "Uganda",
+     "value": "has black"
+    },
+    {
+     "name": "Vanuatu",
+     "value": "has black"
+    },
+    {
+     "name": "Yemen",
+     "value": "has black"
+    },
+    {
+     "name": "Zambia",
+     "value": "has black"
+    }
+   ],
+   "close": null
+  },
+  {
+   "rule": [
+    "Yellow on the flag",
+    "→ OUT"
+   ],
+   "source": "Flag images · flag-icons · colours measured from the images",
+   "out": [
+    {
+     "name": "Andorra",
+     "value": "has yellow"
+    },
+    {
+     "name": "Argentina",
+     "value": "has yellow"
+    },
+    {
+     "name": "Armenia",
+     "value": "has yellow"
+    },
+    {
+     "name": "Benin",
+     "value": "has yellow"
+    },
+    {
+     "name": "Bhutan",
+     "value": "has yellow"
+    },
+    {
+     "name": "Bolivia",
+     "value": "has yellow"
+    },
+    {
+     "name": "Chad",
+     "value": "has yellow"
+    },
+    {
+     "name": "Colombia",
+     "value": "has yellow"
+    },
+    {
+     "name": "Congo",
+     "value": "has yellow"
+    },
+    {
+     "name": "Ecuador",
+     "value": "has yellow"
+    },
+    {
+     "name": "Gabon",
+     "value": "has yellow"
+    },
+    {
+     "name": "Guinea",
+     "value": "has yellow"
+    },
+    {
+     "name": "Kazakhstan",
+     "value": "has yellow"
+    },
+    {
+     "name": "Kiribati",
+     "value": "has yellow"
+    },
+    {
+     "name": "Kyrgyzstan",
+     "value": "has yellow"
+    },
+    {
+     "name": "Lithuania",
+     "value": "has yellow"
+    },
+    {
+     "name": "Mali",
+     "value": "has yellow"
+    },
+    {
+     "name": "Mauritius",
+     "value": "has yellow"
+    },
+    {
+     "name": "Mongolia",
+     "value": "has yellow"
+    },
+    {
+     "name": "Montenegro",
+     "value": "has yellow"
+    },
+    {
+     "name": "Namibia",
+     "value": "has yellow"
+    },
+    {
+     "name": "North Macedonia",
+     "value": "has yellow"
+    },
+    {
+     "name": "Palau",
+     "value": "has yellow"
+    },
+    {
+     "name": "Portugal",
+     "value": "has yellow"
+    },
+    {
+     "name": "Romania",
+     "value": "has yellow"
+    },
+    {
+     "name": "Rwanda",
+     "value": "has yellow"
+    },
+    {
+     "name": "San Marino",
+     "value": "has yellow"
+    },
+    {
+     "name": "Serbia",
+     "value": "has yellow"
+    },
+    {
+     "name": "Seychelles",
+     "value": "has yellow"
+    },
+    {
+     "name": "Spain",
+     "value": "has yellow"
+    },
+    {
+     "name": "Saint Vincent and the Grenadines",
+     "value": "has yellow"
+    },
+    {
+     "name": "Sweden",
+     "value": "has yellow"
+    },
+    {
+     "name": "Ukraine",
+     "value": "has yellow"
+    },
+    {
+     "name": "Uruguay",
+     "value": "has yellow"
+    }
+   ],
+   "close": null
+  },
+  {
+   "rule": [
+    "Green on the flag",
+    "→ OUT"
+   ],
+   "source": "Flag images · flag-icons · colours measured from the images",
+   "out": [
+    {
+     "name": "Bangladesh",
+     "value": "has green"
+    },
+    {
+     "name": "Belarus",
+     "value": "has green"
+    },
+    {
+     "name": "Belize",
+     "value": "has green"
+    },
+    {
+     "name": "Bulgaria",
+     "value": "has green"
+    },
+    {
+     "name": "Cyprus",
+     "value": "has green"
+    },
+    {
+     "name": "Eritrea",
+     "value": "has green"
+    },
+    {
+     "name": "Gambia",
+     "value": "has green"
+    },
+    {
+     "name": "Guatemala",
+     "value": "has green"
+    },
+    {
+     "name": "Haiti",
+     "value": "has green"
+    },
+    {
+     "name": "Hungary",
+     "value": "has green"
+    },
+    {
+     "name": "India",
+     "value": "has green"
+    },
+    {
+     "name": "Iran",
+     "value": "has green"
+    },
+    {
+     "name": "Ireland",
+     "value": "has green"
+    },
+    {
+     "name": "Italy",
+     "value": "has green"
+    },
+    {
+     "name": "Ivory Coast",
+     "value": "has green"
+    },
+    {
+     "name": "Lebanon",
+     "value": "has green"
+    },
+    {
+     "name": "Madagascar",
+     "value": "has green"
+    },
+    {
+     "name": "Maldives",
+     "value": "has green"
+    },
+    {
+     "name": "Mexico",
+     "value": "has green"
+    },
+    {
+     "name": "Niger",
+     "value": "has green"
+    },
+    {
+     "name": "Nigeria",
+     "value": "has green"
+    },
+    {
+     "name": "Oman",
+     "value": "has green"
+    },
+    {
+     "name": "Saudi Arabia",
+     "value": "has green"
+    },
+    {
+     "name": "Sierra Leone",
+     "value": "has green"
+    }
+   ],
+   "close": null
+  },
+  {
+   "rule": [
+    "Only 1 or 2",
+    "main colours → OUT"
+   ],
+   "source": "Flag images · flag-icons · colours measured from the images",
+   "out": [
+    {
+     "name": "Austria",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Bahrain",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Canada",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Denmark",
+     "value": "2 main colours"
+    },
+    {
+     "name": "El Salvador",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Finland",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Georgia",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Greece",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Indonesia",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Japan",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Latvia",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Malta",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Monaco",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Nicaragua",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Peru",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Poland",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Qatar",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Switzerland",
+     "value": "2 main colours"
+    },
+    {
+     "name": "Tonga",
+     "value": "2 main colours"
+    }
+   ],
+   "close": {
+    "name": "Cambodia",
+    "value": "3 main colours"
+   }
+  },
+  {
+   "rule": [
+    "Plain stripes only,",
+    "no symbol → OUT"
+   ],
+   "source": "Flag designs · flag-icons",
+   "out": [
+    {
+     "name": "Costa Rica",
+     "value": "plain stripes"
+    },
+    {
+     "name": "France",
+     "value": "plain stripes"
+    },
+    {
+     "name": "Luxembourg",
+     "value": "plain stripes"
+    },
+    {
+     "name": "Netherlands",
+     "value": "plain stripes"
+    },
+    {
+     "name": "Russia",
+     "value": "plain stripes"
+    },
+    {
+     "name": "Thailand",
+     "value": "plain stripes"
+    }
+   ],
+   "close": null
+  },
+  {
+   "rule": [
+    "A cross on the flag",
+    "→ OUT"
+   ],
+   "source": "Flag designs · flag-icons",
+   "out": [
+    {
+     "name": "Dominican Republic",
+     "value": "has a cross"
+    },
+    {
+     "name": "Fiji",
+     "value": "has a cross"
+    },
+    {
+     "name": "Iceland",
+     "value": "has a cross"
+    },
+    {
+     "name": "Norway",
+     "value": "has a cross"
+    },
+    {
+     "name": "Slovakia",
+     "value": "has a cross"
+    },
+    {
+     "name": "United Kingdom",
+     "value": "has a cross"
+    }
+   ],
+   "close": null
+  },
+  {
+   "rule": [
+    "Coat of arms",
+    "or a building → OUT"
+   ],
+   "source": "Flag designs · flag-icons",
+   "out": [
+    {
+     "name": "Cambodia",
+     "value": "coat of arms / building"
+    },
+    {
+     "name": "Croatia",
+     "value": "coat of arms / building"
+    }
+   ],
+   "close": null
+  },
+  {
+   "rule": [
+    "Not a rectangle",
+    "→ OUT"
+   ],
+   "source": "Flag designs · flag-icons",
+   "out": [
+    {
+     "name": "Nepal",
+     "value": "not a rectangle"
+    }
+   ],
+   "close": null
+  },
+  {
+   "rule": [
+    "FINAL: has a",
+    "triangle → OUT"
+   ],
+   "source": "Flag designs · flag-icons",
+   "out": [
+    {
+     "name": "Czechia",
+     "value": "has a triangle"
+    }
+   ],
+   "close": null
+  }
+ ],
+ "meta": {
+  "base": "flags",
+  "teaser": "USA, China & Brazil are OUT in round 1!",
+  "win_value": "1 white disc",
+  "win_note": "Plain stripes, no triangle, no cross",
+  "thumb": [
+   [
+    "United States",
+    "shocked"
+   ],
+   [
+    "China",
+    "worried"
+   ],
+   [
+    "Brazil",
+    "worried"
+   ]
+  ],
+  "thumb_pill": "FLAG EDITION"
+ },
+ "winner": {
+  "name": "Laos",
+  "value": "has a triangle"
+ }
+}

@@ -1,0 +1,194 @@
+name,cca2,star,ncol,plain_stripes,cross,emblem,notrect,triangle,has_red,has_white,has_blue,has_green,has_yellow,has_black,has_orange
+Afghanistan,af,False,3,False,False,False,False,False,True,True,False,True,False,True,False
+Angola,ao,True,2,False,False,False,False,False,True,False,False,False,True,True,False
+Albania,al,False,2,False,False,False,False,False,True,False,False,False,False,True,False
+Andorra,ad,False,3,False,False,False,False,False,True,False,True,False,True,False,False
+United Arab Emirates,ae,False,4,False,False,False,False,False,True,True,False,True,False,True,False
+Argentina,ar,False,2,False,False,False,False,False,False,True,True,False,True,False,False
+Armenia,am,False,3,True,False,False,False,False,True,False,True,False,True,False,False
+Antigua and Barbuda,ag,False,5,False,False,False,False,False,True,True,True,False,True,True,False
+Australia,au,True,3,False,True,False,False,False,True,True,True,False,False,False,False
+Austria,at,False,2,True,False,False,False,False,True,True,False,False,False,False,False
+Azerbaijan,az,True,3,False,False,False,False,False,True,True,True,True,False,False,False
+Burundi,bi,True,3,False,True,False,False,False,True,True,False,True,False,False,False
+Belgium,be,False,3,True,False,False,False,False,True,False,False,False,True,True,False
+Benin,bj,False,3,False,False,False,False,False,True,False,False,True,True,False,False
+Burkina Faso,bf,True,2,False,False,False,False,False,True,False,False,True,True,False,False
+Bangladesh,bd,False,2,False,False,False,False,False,True,False,False,True,False,False,False
+Bulgaria,bg,False,3,True,False,False,False,False,True,True,False,True,False,False,False
+Bahrain,bh,False,2,False,False,False,False,False,True,True,False,False,False,False,False
+Bahamas,bs,False,3,False,False,False,False,False,False,False,True,False,True,True,False
+Bosnia and Herzegovina,ba,True,2,False,False,False,False,False,False,True,True,False,True,False,False
+Belarus,by,False,3,False,False,False,False,False,True,True,False,True,False,False,False
+Belize,bz,False,4,False,False,False,False,False,True,True,True,True,False,False,False
+Bolivia,bo,False,3,False,False,False,False,False,True,False,False,True,True,False,False
+Brazil,br,True,3,False,False,False,False,False,False,True,True,True,True,False,False
+Barbados,bb,False,2,False,False,False,False,False,False,False,True,False,True,True,False
+Brunei,bn,False,4,False,False,False,False,False,True,True,False,False,True,True,False
+Bhutan,bt,False,3,False,False,False,False,False,True,True,False,False,True,False,False
+Botswana,bw,False,3,True,False,False,False,False,False,True,True,False,False,True,False
+Central African Republic,cf,True,5,False,False,False,False,False,True,True,True,True,True,False,False
+Canada,ca,False,2,False,False,False,False,False,True,True,False,False,False,False,False
+Switzerland,ch,False,2,False,True,False,False,False,True,True,False,False,False,False,False
+Chile,cl,True,3,False,False,False,False,False,True,True,True,False,False,False,False
+China,cn,True,1,False,False,False,False,False,True,False,False,False,True,False,False
+Ivory Coast,ci,False,3,True,False,False,False,False,False,True,False,True,False,False,True
+Cameroon,cm,True,3,False,False,False,False,False,True,False,False,True,True,False,False
+DR Congo,cd,True,3,False,False,False,False,False,True,False,True,False,True,False,False
+Congo,cg,False,3,False,False,False,False,False,True,False,False,True,True,False,False
+Colombia,co,False,3,True,False,False,False,False,True,False,True,False,True,False,False
+Comoros,km,True,5,False,False,False,False,False,True,True,True,True,True,False,False
+Cape Verde,cv,True,3,False,False,False,False,False,True,True,True,False,True,False,False
+Costa Rica,cr,False,3,True,False,False,False,False,True,True,True,False,False,False,False
+Cuba,cu,True,3,False,False,False,False,False,True,True,True,False,False,False,False
+Cyprus,cy,False,2,False,False,False,False,False,False,True,False,True,False,False,True
+Czechia,cz,False,3,False,False,False,False,True,True,True,True,False,False,False,False
+Germany,de,False,3,True,False,False,False,False,True,False,False,False,True,True,False
+Djibouti,dj,True,3,False,False,False,False,False,False,True,True,True,False,False,False
+Dominica,dm,True,5,False,True,False,False,False,True,True,False,True,True,True,False
+Denmark,dk,False,2,False,True,False,False,False,True,True,False,False,False,False,False
+Dominican Republic,do,False,3,False,True,False,False,False,True,True,True,False,False,False,False
+Algeria,dz,True,3,False,False,False,False,False,True,True,False,True,False,False,False
+Ecuador,ec,False,3,False,False,False,False,False,True,True,True,True,True,False,False
+Egypt,eg,False,3,False,False,False,False,False,True,True,False,False,True,True,False
+Eritrea,er,False,3,False,False,False,False,False,True,False,True,True,False,False,False
+Spain,es,False,2,False,False,False,False,False,True,False,False,False,True,False,False
+Estonia,ee,False,3,True,False,False,False,False,False,True,True,False,False,True,False
+Ethiopia,et,True,4,False,False,False,False,False,True,False,True,True,True,False,False
+Finland,fi,False,2,False,True,False,False,False,False,True,True,False,False,False,False
+Fiji,fj,False,3,False,True,False,False,False,True,True,True,False,False,False,False
+France,fr,False,3,True,False,False,False,False,True,True,True,False,False,False,False
+Micronesia,fm,True,1,False,False,False,False,False,False,True,True,False,False,False,False
+Gabon,ga,False,3,True,False,False,False,False,False,False,True,True,True,False,False
+United Kingdom,gb,False,3,False,True,False,False,False,True,True,True,False,False,False,False
+Georgia,ge,False,2,False,True,False,False,False,True,True,False,False,False,False,False
+Ghana,gh,True,3,False,False,False,False,False,True,False,False,True,True,True,False
+Guinea,gn,False,3,True,False,False,False,False,True,False,False,True,True,False,False
+Gambia,gm,False,4,True,False,False,False,False,True,True,True,True,False,False,False
+Guinea-Bissau,gw,True,3,False,False,False,False,False,True,False,False,True,True,True,False
+Equatorial Guinea,gq,True,4,False,False,False,False,False,True,True,True,True,False,False,False
+Greece,gr,False,2,False,True,False,False,False,False,True,True,False,False,False,False
+Grenada,gd,True,3,False,False,False,False,False,True,False,False,True,True,False,False
+Guatemala,gt,False,2,False,False,False,False,False,False,True,True,True,False,False,False
+Guyana,gy,False,4,False,False,False,False,False,True,True,False,True,True,True,False
+Honduras,hn,True,2,False,False,False,False,False,False,True,True,False,False,False,False
+Croatia,hr,False,3,False,False,True,False,False,True,True,True,False,False,False,False
+Haiti,ht,False,2,False,False,True,False,False,True,True,True,True,False,False,False
+Hungary,hu,False,3,True,False,False,False,False,True,True,False,True,False,False,False
+Indonesia,id,False,2,True,False,False,False,False,True,True,False,False,False,False,False
+India,in,False,3,False,False,False,False,False,False,True,True,True,False,False,True
+Ireland,ie,False,3,True,False,False,False,False,False,True,False,True,False,False,True
+Iran,ir,False,3,False,False,False,False,False,True,True,False,True,False,False,False
+Iraq,iq,False,3,False,False,False,False,False,True,True,False,True,False,True,False
+Iceland,is,False,3,False,True,False,False,False,True,True,True,False,False,False,False
+Israel,il,True,2,False,False,False,False,False,False,True,True,False,False,False,False
+Italy,it,False,3,True,False,False,False,False,True,True,False,True,False,False,False
+Jamaica,jm,False,3,False,True,False,False,False,False,False,False,True,True,True,False
+Jordan,jo,True,4,False,False,False,False,False,True,True,False,True,False,True,False
+Japan,jp,False,2,False,False,False,False,False,True,True,False,False,False,False,False
+Kazakhstan,kz,False,2,False,False,False,False,False,False,False,True,True,True,False,False
+Kenya,ke,False,4,False,False,False,False,False,True,True,False,True,False,True,False
+Kyrgyzstan,kg,False,2,False,False,False,False,False,True,False,False,False,True,False,True
+Cambodia,kh,False,3,False,False,True,False,False,True,True,True,False,False,False,False
+Kiribati,ki,False,4,False,False,False,False,False,True,True,True,False,True,False,False
+Saint Kitts and Nevis,kn,True,4,False,False,False,False,False,True,True,False,True,True,True,False
+South Korea,kr,False,4,False,False,False,False,False,True,True,True,False,False,True,False
+Kuwait,kw,False,4,False,False,False,False,False,True,True,False,True,False,True,False
+Laos,la,False,3,False,False,False,False,False,True,True,True,False,False,False,False
+Lebanon,lb,False,3,False,False,False,False,False,True,True,False,True,False,False,False
+Liberia,lr,True,3,False,False,False,False,False,True,True,True,False,False,False,False
+Libya,ly,True,3,False,False,False,False,False,True,True,False,True,False,True,False
+Saint Lucia,lc,False,2,False,False,False,False,False,False,True,True,False,True,True,False
+Liechtenstein,li,False,2,False,False,False,False,False,True,False,True,False,True,True,False
+Sri Lanka,lk,False,4,False,False,False,False,False,True,False,False,True,True,True,True
+Lesotho,ls,False,3,False,False,False,False,False,False,True,True,True,False,True,False
+Lithuania,lt,False,3,True,False,False,False,False,True,False,False,True,True,False,False
+Luxembourg,lu,False,3,True,False,False,False,False,True,True,True,False,False,False,False
+Latvia,lv,False,2,True,False,False,False,False,True,True,False,False,False,False,False
+Morocco,ma,True,1,False,False,False,False,False,True,False,False,True,False,False,False
+Monaco,mc,False,2,True,False,False,False,False,True,True,False,False,False,False,False
+Moldova,md,False,3,False,False,False,False,False,True,False,True,True,True,True,False
+Madagascar,mg,False,3,False,False,False,False,False,True,True,False,True,False,False,False
+Maldives,mv,False,2,False,False,False,False,False,True,True,False,True,False,False,False
+Mexico,mx,False,3,False,False,False,False,False,True,True,False,True,False,False,False
+Marshall Islands,mh,True,2,False,False,False,False,False,False,True,True,False,False,False,False
+North Macedonia,mk,False,2,False,False,False,False,False,True,False,False,False,True,False,True
+Mali,ml,False,3,True,False,False,False,False,True,False,False,True,True,False,False
+Malta,mt,False,2,False,True,False,False,False,True,True,False,False,False,False,False
+Myanmar,mm,True,4,False,False,False,False,False,True,True,False,True,True,False,False
+Montenegro,me,False,2,False,False,False,False,False,True,False,False,False,True,False,False
+Mongolia,mn,False,3,False,False,False,False,False,True,False,True,False,True,False,False
+Mozambique,mz,True,4,False,False,False,False,False,True,True,False,True,True,True,False
+Mauritania,mr,True,2,False,False,False,False,False,True,False,False,True,True,False,False
+Mauritius,mu,False,4,True,False,False,False,False,True,False,True,True,True,False,False
+Malawi,mw,False,3,False,False,False,False,False,True,False,False,True,False,True,False
+Malaysia,my,True,3,False,False,False,False,False,True,True,True,False,True,False,False
+Namibia,na,False,4,False,False,False,False,False,True,True,True,True,True,False,False
+Niger,ne,False,3,False,False,False,False,False,True,True,False,True,False,False,False
+Nigeria,ng,False,2,True,False,False,False,False,False,True,False,True,False,False,False
+Nicaragua,ni,False,2,False,False,False,False,False,False,True,True,False,False,False,False
+Netherlands,nl,False,3,True,False,False,False,False,True,True,True,False,False,False,False
+Norway,no,False,3,False,True,False,False,False,True,True,True,False,False,False,False
+Nepal,np,False,3,False,False,False,True,False,True,True,True,False,False,False,False
+Nauru,nr,True,2,False,False,False,False,False,False,True,True,False,True,False,False
+New Zealand,nz,True,3,False,True,False,False,False,True,True,True,False,False,False,False
+Oman,om,False,3,False,False,False,False,False,True,True,False,True,False,False,False
+Pakistan,pk,True,2,False,False,False,False,False,False,True,False,True,False,False,False
+Panama,pa,True,3,False,False,False,False,False,True,True,True,False,False,False,False
+Peru,pe,False,2,True,False,False,False,False,True,True,False,False,False,False,False
+Philippines,ph,True,3,False,False,False,False,False,True,True,True,False,True,False,False
+Palau,pw,False,2,False,False,False,False,False,False,False,True,False,True,False,False
+Papua New Guinea,pg,True,3,False,False,False,False,False,True,True,False,False,True,True,False
+Poland,pl,False,2,True,False,False,False,False,True,True,False,False,False,False,False
+North Korea,kp,True,3,False,False,False,False,False,True,True,True,False,False,False,False
+Portugal,pt,False,2,False,False,False,False,False,True,True,False,True,True,False,False
+Paraguay,py,True,3,False,False,False,False,False,True,True,True,False,False,False,False
+Qatar,qa,False,2,False,False,False,False,False,True,True,False,False,False,False,False
+Romania,ro,False,3,True,False,False,False,False,True,False,True,False,True,False,False
+Russia,ru,False,3,True,False,False,False,False,True,True,True,False,False,False,False
+Rwanda,rw,False,3,False,False,False,False,False,False,False,True,True,True,False,False
+Saudi Arabia,sa,False,2,False,False,False,False,False,False,True,False,True,False,False,False
+Sudan,sd,False,4,False,False,False,False,False,True,True,False,True,False,True,False
+Senegal,sn,True,3,False,False,False,False,False,True,False,False,True,True,False,False
+Singapore,sg,True,2,False,False,False,False,False,True,True,False,False,False,False,False
+Solomon Islands,sb,True,3,False,False,False,False,False,False,True,True,True,True,False,False
+Sierra Leone,sl,False,3,True,False,False,False,False,False,True,True,True,False,False,False
+El Salvador,sv,False,2,False,False,False,False,False,False,True,True,False,False,False,False
+San Marino,sm,False,2,False,False,False,False,False,False,True,True,True,True,False,False
+Somalia,so,True,1,False,False,False,False,False,False,True,True,False,False,False,False
+Serbia,rs,False,3,False,False,True,False,False,True,True,True,False,True,False,False
+South Sudan,ss,True,4,False,False,False,False,False,True,True,True,True,True,True,False
+São Tomé and Príncipe,st,True,3,False,False,False,False,False,True,False,False,True,True,True,False
+Suriname,sr,True,3,False,False,False,False,False,True,True,False,True,True,False,False
+Slovakia,sk,False,3,False,True,False,False,False,True,True,True,False,False,False,False
+Slovenia,si,True,3,False,False,False,False,False,True,True,True,False,False,False,False
+Sweden,se,False,2,False,True,False,False,False,False,False,True,False,True,False,False
+Eswatini,sz,False,5,False,False,False,False,False,True,True,True,False,True,True,False
+Seychelles,sc,False,5,False,False,False,False,False,True,True,True,True,True,False,False
+Syria,sy,True,3,False,False,False,False,False,True,True,False,True,False,True,False
+Chad,td,False,3,True,False,False,False,False,True,False,True,False,True,False,False
+Togo,tg,True,3,False,False,False,False,False,True,True,False,True,True,False,False
+Thailand,th,False,3,True,False,False,False,False,True,True,True,False,False,False,False
+Tajikistan,tj,True,3,False,False,False,False,False,True,True,False,True,True,False,False
+Turkmenistan,tm,True,2,False,False,False,False,False,True,True,False,True,True,False,False
+Timor-Leste,tl,True,3,False,False,False,False,False,True,True,False,False,True,True,False
+Tonga,to,False,2,False,True,False,False,False,True,True,False,False,False,False,False
+Trinidad and Tobago,tt,False,3,False,False,False,False,False,True,True,False,False,False,True,False
+Tunisia,tn,True,2,False,False,False,False,False,True,True,False,False,False,False,False
+Türkiye,tr,True,2,False,False,False,False,False,True,True,False,False,False,False,False
+Tuvalu,tv,True,3,False,True,False,False,False,True,True,True,False,True,False,False
+Tanzania,tz,False,4,False,False,False,False,False,False,False,True,True,True,True,False
+Uganda,ug,False,3,False,False,False,False,False,True,True,False,False,True,True,False
+Ukraine,ua,False,2,True,False,False,False,False,False,False,True,False,True,False,False
+Uruguay,uy,False,2,False,False,False,False,False,False,True,True,False,True,False,False
+United States,us,True,3,False,False,False,False,False,True,True,True,False,False,False,False
+Uzbekistan,uz,True,3,False,False,False,False,False,True,True,True,True,False,False,False
+Saint Vincent and the Grenadines,vc,False,3,False,False,False,False,False,False,False,True,True,True,False,False
+Venezuela,ve,True,3,False,False,False,False,False,True,True,True,False,True,False,False
+Vietnam,vn,True,2,False,False,False,False,False,True,False,False,False,True,False,False
+Vanuatu,vu,False,4,False,False,False,False,False,True,False,False,True,True,True,False
+Samoa,ws,True,2,False,False,False,False,False,True,True,True,False,False,False,False
+Yemen,ye,False,3,True,False,False,False,False,True,True,False,False,False,True,False
+South Africa,za,False,5,False,False,False,False,False,True,True,True,True,True,True,False
+Zambia,zm,False,4,False,False,False,False,False,True,False,False,True,False,True,True
+Zimbabwe,zw,True,5,False,False,False,False,False,True,True,False,True,True,True,False

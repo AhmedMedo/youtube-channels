@@ -1,0 +1,955 @@
+[
+ {
+  "id": "r1_a1",
+  "round": 1,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Is YOUR country still in the chat? Let us find out.",
+  "screen": "Is YOUR country still in the chat?"
+ },
+ {
+  "id": "r1_a2",
+  "round": 1,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule one. No land neighbours in the chat means nobody to talk to. You are out.",
+  "screen": "Rule 1: No land neighbours in the chat? Out."
+ },
+ {
+  "id": "r1_c1",
+  "round": 1,
+  "kind": "country",
+  "who": "Australia",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Shocked and offended.",
+  "text": "Wait! I am a whole CONTINENT!",
+  "screen": "Wait, I'm a whole continent!"
+ },
+ {
+  "id": "r1_s1",
+  "round": 1,
+  "kind": "sticker",
+  "who": "Japan",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🍣😭"
+ },
+ {
+  "id": "r1_c2",
+  "round": 1,
+  "kind": "country",
+  "who": "Cuba",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Outraged, dramatic.",
+  "text": "No neighbours? I have the whole Caribbean!",
+  "screen": "No neighbours? I have the whole Caribbean."
+ },
+ {
+  "id": "r1_c3",
+  "round": 1,
+  "kind": "country",
+  "who": "Iceland",
+  "voice": "Kore",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Cheerful and unbothered.",
+  "text": "Honestly? It was quiet here anyway. Bye everyone!",
+  "screen": "It was quiet here anyway."
+ },
+ {
+  "id": "r1_a3",
+  "round": 1,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Thirty-eight countries gone. One hundred fifty-five left. I compare you with your own neighbours. When a neighbour leaves, it stops counting. Last country in the chat wins.",
+  "screen": "I compare you with your OWN neighbours. Last country in the chat wins."
+ },
+ {
+  "id": "r2_a1",
+  "round": 2,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule two. Smaller than ALL your neighbours? Out.",
+  "screen": "Rule 2: Smaller than ALL your neighbours? Out."
+ },
+ {
+  "id": "r2_c1",
+  "round": 2,
+  "kind": "country",
+  "who": "Monaco",
+  "voice": "Leda",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Panicking happily.",
+  "text": "I am two square kilometres! France next door is five hundred fifty-one thousand! This is not a fair fight!",
+  "screen": "I'm 2 km². France is 551,695 km²."
+ },
+ {
+  "id": "r2_c2",
+  "round": 2,
+  "kind": "country",
+  "who": "Lithuania",
+  "voice": "Achird",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Relieved and proud.",
+  "text": "Sixty-five thousand three hundred. Latvia is sixty-four thousand five hundred fifty-nine. Phew! Barely!",
+  "screen": "I'm 65,300 km², Latvia is 64,559 km². Close one."
+ },
+ {
+  "id": "r2_a2",
+  "round": 2,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r2_c3",
+  "round": 2,
+  "kind": "country",
+  "who": "Brunei",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Nervous giggling.",
+  "text": "Size is not everything! Right? Right?!",
+  "screen": "Size isn't everything."
+ },
+ {
+  "id": "r2_s1",
+  "round": 2,
+  "kind": "sticker",
+  "who": "Costa Rica",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🕊️🥺"
+ },
+ {
+  "id": "r2_c4",
+  "round": 2,
+  "kind": "country",
+  "who": "Denmark",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Dramatic and betrayed.",
+  "text": "Germany is just BIG! I am a perfectly good size!",
+  "screen": "Germany next door is just big."
+ },
+ {
+  "id": "r3_a1",
+  "round": 3,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule three. Fewer people than ALL your neighbours? Out.",
+  "screen": "Rule 3: Fewer people than ALL your neighbours? Out."
+ },
+ {
+  "id": "r3_c1",
+  "round": 3,
+  "kind": "country",
+  "who": "Guyana",
+  "voice": "Kore",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Scared but upbeat.",
+  "text": "Eight hundred thirty-one thousand people! Venezuela has twenty-eight million! Please do not look at us!",
+  "screen": "831K people. Venezuela has 28.4M."
+ },
+ {
+  "id": "r3_c2",
+  "round": 3,
+  "kind": "country",
+  "who": "Bulgaria",
+  "voice": "Achird",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Smug and thrilled.",
+  "text": "Six point eight million. Serbia has six point seven. We win by one big family dinner!",
+  "screen": "6.8M people, Serbia is 6.7M. Close one."
+ },
+ {
+  "id": "r3_a2",
+  "round": 3,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r3_c3",
+  "round": 3,
+  "kind": "country",
+  "who": "Belgium",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Hopeful.",
+  "text": "We have chocolate! Does that count?!",
+  "screen": "We have chocolate. Does that count?"
+ },
+ {
+  "id": "r3_a3",
+  "round": 3,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "No.",
+  "screen": "No."
+ },
+ {
+  "id": "r3_s1",
+  "round": 3,
+  "kind": "sticker",
+  "who": "Bolivia",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🥲"
+ },
+ {
+  "id": "r3_c4",
+  "round": 3,
+  "kind": "country",
+  "who": "Eritrea",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Dramatic exit.",
+  "text": "Seen! Leaving anyway! Bye everyone!",
+  "screen": "Seen. Leaving anyway."
+ },
+ {
+  "id": "r4_a1",
+  "round": 4,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule four. More CO2 per person than ALL your neighbours? Out. Pollute less, or leave.",
+  "screen": "Rule 4: More CO₂ per person than ALL neighbours? Out."
+ },
+ {
+  "id": "r4_c1",
+  "round": 4,
+  "kind": "country",
+  "who": "Algeria",
+  "voice": "Leda",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Nervous and confused.",
+  "text": "Four point three tonnes per person! Mali only point three! Mali, how are you doing that?!",
+  "screen": "4.3 t per person. Mali only 0.3 t."
+ },
+ {
+  "id": "r4_c2",
+  "round": 4,
+  "kind": "country",
+  "who": "Yemen",
+  "voice": "Achird",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Cheeky and proud.",
+  "text": "Half a tonne! Saudi Arabia is eighteen point six! I am the good one here!",
+  "screen": "I'm 0.5 t, Saudi Arabia is 18.6 t. Close one."
+ },
+ {
+  "id": "r4_a2",
+  "round": 4,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r4_c3",
+  "round": 4,
+  "kind": "country",
+  "who": "Argentina",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Dramatic, then laughing.",
+  "text": "It is the barbecue! It is ALWAYS the barbecue!",
+  "screen": "It's the barbecue. It's always the barbecue."
+ },
+ {
+  "id": "r4_s1",
+  "round": 4,
+  "kind": "sticker",
+  "who": "Egypt",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🧾🤨"
+ },
+ {
+  "id": "r4_c4",
+  "round": 4,
+  "kind": "country",
+  "who": "Honduras",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Quick and flustered.",
+  "text": "I was about to say something!",
+  "screen": "I was about to say something."
+ },
+ {
+  "id": "r5_a1",
+  "round": 5,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule five. Fewer people online than ALL your neighbours? Out. Yes, this includes your router.",
+  "screen": "Rule 5: Fewer people online than ALL neighbours? Out."
+ },
+ {
+  "id": "r5_c1",
+  "round": 5,
+  "kind": "country",
+  "who": "Afghanistan",
+  "voice": "Kore",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Calling into the void, upbeat.",
+  "text": "Sixteen percent online! Pakistan is fifty-seven! Hello? Can anyone hear me?",
+  "screen": "I'm at 16% online. Pakistan is at 57%."
+ },
+ {
+  "id": "r5_c2",
+  "round": 5,
+  "kind": "country",
+  "who": "Italy",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Over the top, relieved, Italian flair.",
+  "text": "Eighty-nine percent, and France is also eighty-nine! A tie! Mamma mia, I survive!",
+  "screen": "I'm 89% online, France is 89%. Close one."
+ },
+ {
+  "id": "r5_a2",
+  "round": 5,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r5_c3",
+  "round": 5,
+  "kind": "country",
+  "who": "Bulgaria",
+  "voice": "Achird",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Innocent and defensive.",
+  "text": "My connection dropped, I swear!",
+  "screen": "My connection dropped, I swear."
+ },
+ {
+  "id": "r5_c4",
+  "round": 5,
+  "kind": "country",
+  "who": "Chad",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Laughing at itself.",
+  "text": "Loading! Loading! Still loading!",
+  "screen": "Loading... loading..."
+ },
+ {
+  "id": "r5_s1",
+  "round": 5,
+  "kind": "sticker",
+  "who": "Syria",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "📶❌"
+ },
+ {
+  "id": "r6_a1",
+  "round": 6,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule six. Now it flips. BIGGER than ALL your neighbours? Out. Being big is now a crime.",
+  "screen": "Rule 6: Now it flips. BIGGER than ALL neighbours? Out."
+ },
+ {
+  "id": "r6_c1",
+  "round": 6,
+  "kind": "country",
+  "who": "Brazil",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Shocked, booming.",
+  "text": "Eight and a half million square kilometres! Peru is one point three! Oh no. Oh NO. I am too big!",
+  "screen": "I'm 8,515,767 km². Peru is 1,285,216 km²."
+ },
+ {
+  "id": "r6_c2",
+  "round": 6,
+  "kind": "country",
+  "who": "Lithuania",
+  "voice": "Leda",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Delighted and cheeky.",
+  "text": "Sixty-five thousand! Russia is seventeen MILLION! For once, being small is a superpower!",
+  "screen": "I'm 65,300 km², Russia is 17,098,242 km². Close one."
+ },
+ {
+  "id": "r6_a2",
+  "round": 6,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r6_c3",
+  "round": 6,
+  "kind": "country",
+  "who": "Germany",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Indignant.",
+  "text": "Too BIG? Since when is that a rule?!",
+  "screen": "Too BIG? Since when is that a rule?"
+ },
+ {
+  "id": "r6_s1",
+  "round": 6,
+  "kind": "sticker",
+  "who": "Sudan",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "😤"
+ },
+ {
+  "id": "r7_a1",
+  "round": 7,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule seven. More people than ALL your neighbours? Out. Popularity will not save you.",
+  "screen": "Rule 7: More people than ALL neighbours? Out."
+ },
+ {
+  "id": "r7_c1",
+  "round": 7,
+  "kind": "country",
+  "who": "Angola",
+  "voice": "Kore",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Proud, then worried.",
+  "text": "Thirty-eight million people! Namibia has three! I am kind of the main character here!",
+  "screen": "I have 37.9M people. Namibia has 3.0M."
+ },
+ {
+  "id": "r7_c2",
+  "round": 7,
+  "kind": "country",
+  "who": "Lithuania",
+  "voice": "Achird",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Gleeful.",
+  "text": "Two point nine million, and Poland has thirty-eight! Small and safe! I love this chat!",
+  "screen": "I'm 2.9M, Poland is 38.5M. Close one."
+ },
+ {
+  "id": "r7_a2",
+  "round": 7,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r7_c3",
+  "round": 7,
+  "kind": "country",
+  "who": "India",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Outraged, comedic.",
+  "text": "More people than my neighbours is a CRIME now?!",
+  "screen": "More people than my neighbours is a crime now?"
+ },
+ {
+  "id": "r7_s1",
+  "round": 7,
+  "kind": "sticker",
+  "who": "Hungary",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🙄"
+ },
+ {
+  "id": "r7_c4",
+  "round": 7,
+  "kind": "country",
+  "who": "Poland",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Demanding.",
+  "text": "I want a recount!",
+  "screen": "I want a recount."
+ },
+ {
+  "id": "r8_a1",
+  "round": 8,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule eight. More people online than ALL your neighbours? Out. You are too connected.",
+  "screen": "Rule 8: More people online than ALL neighbours? Out."
+ },
+ {
+  "id": "r8_c1",
+  "round": 8,
+  "kind": "country",
+  "who": "China",
+  "voice": "Leda",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Confused.",
+  "text": "Ninety-two percent online! Pakistan is fifty-seven! Wait, Pakistan, are you still reading?",
+  "screen": "I'm at 92% online. Pakistan is at 57%."
+ },
+ {
+  "id": "r8_c2",
+  "round": 8,
+  "kind": "country",
+  "who": "Pakistan",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Triumphant.",
+  "text": "Fifty-seven percent, and China is ninety-two! I am winning by being offline! Take that!",
+  "screen": "I'm 57% online, China is 92%. Close one."
+ },
+ {
+  "id": "r8_a2",
+  "round": 8,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r8_c3",
+  "round": 8,
+  "kind": "country",
+  "who": "Belarus",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Quick dramatic exit.",
+  "text": "Seen! Leaving!",
+  "screen": "Seen. Leaving."
+ },
+ {
+  "id": "r8_s1",
+  "round": 8,
+  "kind": "sticker",
+  "who": "Mali",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "📡🤷"
+ },
+ {
+  "id": "r8_c4",
+  "round": 8,
+  "kind": "country",
+  "who": "China",
+  "voice": "Kore",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Outraged.",
+  "text": "I am online! That is the CRIME?!",
+  "screen": "I'm online. That's the crime?"
+ },
+ {
+  "id": "r8_a3",
+  "round": 8,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Twenty-one countries left. Nobody has enough neighbours left to compare with, so from now on it is straight numbers.",
+  "screen": "21 left. Nobody left to compare with, so straight numbers now."
+ },
+ {
+  "id": "r8_a4",
+  "round": 8,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "A few of these rules were in episodes one, two and three. Those are on the channel. Watch them after. Not during.",
+  "screen": "Some rules were in Ep 1, 2 and 3. They're on the channel."
+ },
+ {
+  "id": "r9_a1",
+  "round": 9,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule nine. Under fifty percent of your electricity from renewables? Out.",
+  "screen": "Rule 9: Under 50% renewable electricity? Out."
+ },
+ {
+  "id": "r9_c1",
+  "round": 9,
+  "kind": "country",
+  "who": "Yemen",
+  "voice": "Achird",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Shocked and laughing.",
+  "text": "Eleven percent renewable. That is the cut? I was not even trying!",
+  "screen": "11.2% renewable. That's the cut?"
+ },
+ {
+  "id": "r9_c2",
+  "round": 9,
+  "kind": "country",
+  "who": "Netherlands",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Smug.",
+  "text": "Fifty-one percent! Barely green, but still green! I am safe!",
+  "screen": "51.2% renewable. I'm safe. For now."
+ },
+ {
+  "id": "r9_a2",
+  "round": 9,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r9_c3",
+  "round": 9,
+  "kind": "country",
+  "who": "Greece",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Begging, dramatic.",
+  "text": "Forty-nine point seven! POINT THREE short! Admin, please, I am begging!",
+  "screen": "49.7%! Admin, please."
+ },
+ {
+  "id": "r9_a3",
+  "round": 9,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "No.",
+  "screen": "No."
+ },
+ {
+  "id": "r9_s1",
+  "round": 9,
+  "kind": "sticker",
+  "who": "Indonesia",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🌴😩"
+ },
+ {
+  "id": "r10_a1",
+  "round": 10,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule ten. More than a hundred people per square kilometre? Too crowded. Out.",
+  "screen": "Rule 10: Over 100 people per km²? Too crowded. Out."
+ },
+ {
+  "id": "r10_c1",
+  "round": 10,
+  "kind": "country",
+  "who": "Netherlands",
+  "voice": "Kore",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Outraged.",
+  "text": "Four hundred thirty-six people per square kilometre! That is the cut?!",
+  "screen": "436 people per km². That's the cut?"
+ },
+ {
+  "id": "r10_c2",
+  "round": 10,
+  "kind": "country",
+  "who": "Cameroon",
+  "voice": "Leda",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Warm and welcoming.",
+  "text": "Sixty-one! Lots of space here! Come over!",
+  "screen": "61 people per km². I'm safe. For now."
+ },
+ {
+  "id": "r10_a2",
+  "round": 10,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r10_c3",
+  "round": 10,
+  "kind": "country",
+  "who": "Ethiopia",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Proud.",
+  "text": "I am not crowded! I am POPULAR!",
+  "screen": "I'm not crowded. I'm popular."
+ },
+ {
+  "id": "r10_s1",
+  "round": 10,
+  "kind": "sticker",
+  "who": "Netherlands",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🧀🥲"
+ },
+ {
+  "id": "r10_c4",
+  "round": 10,
+  "kind": "country",
+  "who": "Austria",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Dramatic, serious-silly.",
+  "text": "Admin, we need to talk!",
+  "screen": "Admin, we need to talk."
+ },
+ {
+  "id": "r11_a1",
+  "round": 11,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule eleven. Under one tonne of CO2 per person? Out. Yes, now polluting too little is the crime.",
+  "screen": "Rule 11: Under 1 t CO₂ per person? Out."
+ },
+ {
+  "id": "r11_c1",
+  "round": 11,
+  "kind": "country",
+  "who": "Mozambique",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Disbelief.",
+  "text": "Point two tonnes! You are kicking me out for being CLEAN?!",
+  "screen": "0.2 t per person. That's the cut?"
+ },
+ {
+  "id": "r11_c2",
+  "round": 11,
+  "kind": "country",
+  "who": "Namibia",
+  "voice": "Kore",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Cheeky.",
+  "text": "One point two tonnes! Just over! I am the dirtiest country in the best way!",
+  "screen": "1.2 t per person. I'm safe. For now."
+ },
+ {
+  "id": "r11_a2",
+  "round": 11,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r11_c3",
+  "round": 11,
+  "kind": "country",
+  "who": "Cameroon",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Baffled.",
+  "text": "Too clean? Really?!",
+  "screen": "Too clean? Really?"
+ },
+ {
+  "id": "r11_s1",
+  "round": 11,
+  "kind": "sticker",
+  "who": "Mozambique",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🌱😭"
+ },
+ {
+  "id": "r11_a3",
+  "round": 11,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "The planet has no notes.",
+  "screen": "The planet has no notes."
+ },
+ {
+  "id": "r12_a1",
+  "round": 12,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Rule twelve. Under eighty-five percent of people online? Out.",
+  "screen": "Rule 12: Under 85% of people online? Out."
+ },
+ {
+  "id": "r12_c1",
+  "round": 12,
+  "kind": "country",
+  "who": "Namibia",
+  "voice": "Leda",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Resigned but cheerful.",
+  "text": "Sixty-five percent online. That is the cut?",
+  "screen": "65% online. That's the cut?"
+ },
+ {
+  "id": "r12_c2",
+  "round": 12,
+  "kind": "country",
+  "who": "Lithuania",
+  "voice": "Achird",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Overjoyed.",
+  "text": "Eighty-nine percent! Still here! Everybody say Lithuania!",
+  "screen": "89% online. I'm safe. For now."
+ },
+ {
+  "id": "r12_a2",
+  "round": 12,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r12_s1",
+  "round": 12,
+  "kind": "sticker",
+  "who": "Namibia",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "📡🏜️"
+ },
+ {
+  "id": "r12_c3",
+  "round": 12,
+  "kind": "country",
+  "who": "Peru",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Determined.",
+  "text": "Fine! I will buy better wifi!",
+  "screen": "Fine, I'll buy better Wi-Fi."
+ },
+ {
+  "id": "r13_a1",
+  "round": 13,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Final round. Two countries left. The smaller land area leaves the chat. Last one standing wins.",
+  "screen": "FINAL. Smaller land area leaves the chat."
+ },
+ {
+  "id": "r13_c1",
+  "round": 13,
+  "kind": "country",
+  "who": "Lithuania",
+  "voice": "Fenrir",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Nervous, dramatic.",
+  "text": "Sixty-five thousand square kilometres! Is that the cut?!",
+  "screen": "65,300 km². That's the cut?"
+ },
+ {
+  "id": "r13_c2",
+  "round": 13,
+  "kind": "country",
+  "who": "Sweden",
+  "voice": "Kore",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Confident and cheerful.",
+  "text": "Four hundred fifty thousand! I am safe! For now!",
+  "screen": "450,295 km². I'm safe. For now."
+ },
+ {
+  "id": "r13_a2",
+  "round": 13,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Running the numbers. Please hold.",
+  "screen": "Running the numbers..."
+ },
+ {
+  "id": "r13_c3",
+  "round": 13,
+  "kind": "country",
+  "who": "Lithuania",
+  "voice": "Achird",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Sad but proud.",
+  "text": "Small, but I made it to the final round!",
+  "screen": "Small, but I made the final round."
+ },
+ {
+  "id": "r13_s1",
+  "round": 13,
+  "kind": "sticker",
+  "who": "Lithuania",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🥈"
+ },
+ {
+  "id": "r13_a3",
+  "round": 13,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Sweden is the last country in the World Group Chat. There is no prize. Check the older games, and subscribe.",
+  "screen": "Sweden is the last country in the World Group Chat."
+ },
+ {
+  "id": "r13_c4",
+  "round": 13,
+  "kind": "country",
+  "who": "Sweden",
+  "voice": "Puck",
+  "instructions": "Very enthusiastic and energetic, big smile, bouncy pace. Ecstatic.",
+  "text": "I WON?! I am so happy!",
+  "screen": "I WON?!"
+ },
+ {
+  "id": "end_a1",
+  "round": 13,
+  "kind": "admin",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype.",
+  "text": "Which rule would have knocked out YOUR country? Tell us in the comments. And watch the older games on the channel.",
+  "screen": "Which rule got YOUR country?"
+ }
+]

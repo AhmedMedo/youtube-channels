@@ -78,7 +78,7 @@ FALLBACK = [(255, 111, 97), (91, 155, 255), (255, 196, 61), (87, 212, 148),
             (196, 132, 255), (255, 159, 67), (73, 203, 227), (241, 109, 196)]
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONT_DIR = "/usr/share/fonts/opentype/inter"
+FONT_DIR = "/tmp/w/fonts/Inter Desktop"
 FLAG_DIR = os.path.join(HERE, "vendor/node_modules/flag-icons/flags/1x1")
 
 

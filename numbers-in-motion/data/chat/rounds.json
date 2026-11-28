@@ -1,0 +1,1666 @@
+[
+ {
+  "kind": "alone",
+  "rule": "No land neighbours in the chat = nobody to talk to. Out.",
+  "card": "NO LAND NEIGHBOURS",
+  "card2": "→ OUT",
+  "src": "Land borders · mledoze/countries",
+  "ep": null,
+  "idx": 1,
+  "out": [
+   "Antigua and Barbuda",
+   "Australia",
+   "Bahamas",
+   "Bahrain",
+   "Barbados",
+   "Cape Verde",
+   "Comoros",
+   "Cuba",
+   "Cyprus",
+   "Dominica",
+   "Fiji",
+   "Grenada",
+   "Iceland",
+   "Jamaica",
+   "Japan",
+   "Kiribati",
+   "Madagascar",
+   "Maldives",
+   "Malta",
+   "Marshall Islands",
+   "Mauritius",
+   "Micronesia",
+   "Nauru",
+   "New Zealand",
+   "Palau",
+   "Philippines",
+   "Saint Kitts and Nevis",
+   "Saint Lucia",
+   "Saint Vincent and the Grenadines",
+   "Samoa",
+   "Seychelles",
+   "Singapore",
+   "Solomon Islands",
+   "São Tomé and Príncipe",
+   "Tonga",
+   "Trinidad and Tobago",
+   "Tuvalu",
+   "Vanuatu"
+  ],
+  "left": 155,
+  "alive": [
+   "Afghanistan",
+   "Albania",
+   "Algeria",
+   "Andorra",
+   "Angola",
+   "Argentina",
+   "Armenia",
+   "Austria",
+   "Azerbaijan",
+   "Bangladesh",
+   "Belarus",
+   "Belgium",
+   "Belize",
+   "Benin",
+   "Bhutan",
+   "Bolivia",
+   "Bosnia and Herzegovina",
+   "Botswana",
+   "Brazil",
+   "Brunei",
+   "Bulgaria",
+   "Burkina Faso",
+   "Burundi",
+   "Cambodia",
+   "Cameroon",
+   "Canada",
+   "Central African Republic",
+   "Chad",
+   "Chile",
+   "China",
+   "Colombia",
+   "Congo",
+   "Costa Rica",
+   "Croatia",
+   "Czechia",
+   "DR Congo",
+   "Denmark",
+   "Djibouti",
+   "Dominican Republic",
+   "Ecuador",
+   "Egypt",
+   "El Salvador",
+   "Equatorial Guinea",
+   "Eritrea",
+   "Estonia",
+   "Eswatini",
+   "Ethiopia",
+   "Finland",
+   "France",
+   "Gabon",
+   "Gambia",
+   "Georgia",
+   "Germany",
+   "Ghana",
+   "Greece",
+   "Guatemala",
+   "Guinea",
+   "Guinea-Bissau",
+   "Guyana",
+   "Haiti",
+   "Honduras",
+   "Hungary",
+   "India",
+   "Indonesia",
+   "Iran",
+   "Iraq",
+   "Ireland",
+   "Israel",
+   "Italy",
+   "Ivory Coast",
+   "Jordan",
+   "Kazakhstan",
+   "Kenya",
+   "Kuwait",
+   "Kyrgyzstan",
+   "Laos",
+   "Latvia",
+   "Lebanon",
+   "Lesotho",
+   "Liberia",
+   "Libya",
+   "Liechtenstein",
+   "Lithuania",
+   "Luxembourg",
+   "Malawi",
+   "Malaysia",
+   "Mali",
+   "Mauritania",
+   "Mexico",
+   "Moldova",
+   "Monaco",
+   "Mongolia",
+   "Montenegro",
+   "Morocco",
+   "Mozambique",
+   "Myanmar",
+   "Namibia",
+   "Nepal",
+   "Netherlands",
+   "Nicaragua",
+   "Niger",
+   "Nigeria",
+   "North Korea",
+   "North Macedonia",
+   "Norway",
+   "Oman",
+   "Pakistan",
+   "Panama",
+   "Papua New Guinea",
+   "Paraguay",
+   "Peru",
+   "Poland",
+   "Portugal",
+   "Qatar",
+   "Romania",
+   "Russia",
+   "Rwanda",
+   "San Marino",
+   "Saudi Arabia",
+   "Senegal",
+   "Serbia",
+   "Sierra Leone",
+   "Slovakia",
+   "Slovenia",
+   "Somalia",
+   "South Africa",
+   "South Korea",
+   "South Sudan",
+   "Spain",
+   "Sri Lanka",
+   "Sudan",
+   "Suriname",
+   "Sweden",
+   "Switzerland",
+   "Syria",
+   "Tajikistan",
+   "Tanzania",
+   "Thailand",
+   "Timor-Leste",
+   "Togo",
+   "Tunisia",
+   "Turkmenistan",
+   "Türkiye",
+   "Uganda",
+   "Ukraine",
+   "United Arab Emirates",
+   "United Kingdom",
+   "United States",
+   "Uruguay",
+   "Uzbekistan",
+   "Venezuela",
+   "Vietnam",
+   "Yemen",
+   "Zambia",
+   "Zimbabwe"
+  ],
+  "ex": [
+   {
+    "who": "Marshall Islands",
+    "text": null
+   },
+   {
+    "who": "Iceland",
+    "text": null
+   },
+   {
+    "who": "Solomon Islands",
+    "text": null
+   },
+   {
+    "who": "Trinidad and Tobago",
+    "text": null
+   },
+   {
+    "who": "Grenada",
+    "text": null
+   },
+   {
+    "who": "Kiribati",
+    "text": null
+   },
+   {
+    "who": "Seychelles",
+    "text": null
+   },
+   {
+    "who": "Saint Kitts and Nevis",
+    "text": null
+   },
+   {
+    "who": "Comoros",
+    "text": null
+   },
+   {
+    "who": "Mauritius",
+    "text": null
+   },
+   {
+    "who": "Barbados",
+    "text": null
+   },
+   {
+    "who": "Cape Verde",
+    "text": null
+   },
+   {
+    "who": "Palau",
+    "text": null
+   },
+   {
+    "who": "Maldives",
+    "text": null
+   },
+   {
+    "who": "Jamaica",
+    "text": null
+   },
+   {
+    "who": "Nauru",
+    "text": null
+   },
+   {
+    "who": "Micronesia",
+    "text": null
+   },
+   {
+    "who": "Cyprus",
+    "text": null
+   },
+   {
+    "who": "Saint Lucia",
+    "text": null
+   },
+   {
+    "who": "Tuvalu",
+    "text": null
+   },
+   {
+    "who": "Cuba",
+    "text": null
+   },
+   {
+    "who": "New Zealand",
+    "text": null
+   },
+   {
+    "who": "Vanuatu",
+    "text": null
+   },
+   {
+    "who": "Singapore",
+    "text": null
+   },
+   {
+    "who": "Dominica",
+    "text": null
+   },
+   {
+    "who": "Antigua and Barbuda",
+    "text": null
+   },
+   {
+    "who": "Madagascar",
+    "text": null
+   },
+   {
+    "who": "Saint Vincent and the Grenadines",
+    "text": null
+   },
+   {
+    "who": "Philippines",
+    "text": null
+   },
+   {
+    "who": "Fiji",
+    "text": null
+   },
+   {
+    "who": "Japan",
+    "text": null
+   },
+   {
+    "who": "Tonga",
+    "text": null
+   },
+   {
+    "who": "Australia",
+    "text": null
+   },
+   {
+    "who": "São Tomé and Príncipe",
+    "text": null
+   },
+   {
+    "who": "Bahrain",
+    "text": null
+   },
+   {
+    "who": "Bahamas",
+    "text": null
+   },
+   {
+    "who": "Samoa",
+    "text": null
+   },
+   {
+    "who": "Malta",
+    "text": null
+   }
+  ]
+ },
+ {
+  "kind": "nb",
+  "col": "area",
+  "mode": "small",
+  "rule": "Smaller than ALL your neighbours? Out.",
+  "card": "SMALLER THAN ALL",
+  "card2": "NEIGHBOURS (AREA) → OUT",
+  "src": "Land area · mledoze/countries",
+  "ep": null,
+  "idx": 2,
+  "out": [
+   "Andorra",
+   "Armenia",
+   "Bangladesh",
+   "Belize",
+   "Bhutan",
+   "Brunei",
+   "Cambodia",
+   "Chile",
+   "Costa Rica",
+   "Denmark",
+   "Djibouti",
+   "Ecuador",
+   "El Salvador",
+   "Equatorial Guinea",
+   "Estonia",
+   "Eswatini",
+   "Gambia",
+   "Guinea-Bissau",
+   "Haiti",
+   "Ireland",
+   "Kuwait",
+   "Lebanon",
+   "Lesotho",
+   "Liechtenstein",
+   "Luxembourg",
+   "Malawi",
+   "Moldova",
+   "Monaco",
+   "Mongolia",
+   "Montenegro",
+   "Morocco",
+   "Nepal",
+   "North Macedonia",
+   "Norway",
+   "Papua New Guinea",
+   "Paraguay",
+   "Portugal",
+   "Qatar",
+   "Rwanda",
+   "San Marino",
+   "Sierra Leone",
+   "Slovakia",
+   "Slovenia",
+   "South Korea",
+   "Sri Lanka",
+   "Suriname",
+   "Tajikistan",
+   "Timor-Leste",
+   "Togo",
+   "Tunisia",
+   "United Arab Emirates",
+   "Uruguay",
+   "Zimbabwe"
+  ],
+  "left": 102,
+  "alive": [
+   "Afghanistan",
+   "Albania",
+   "Algeria",
+   "Angola",
+   "Argentina",
+   "Austria",
+   "Azerbaijan",
+   "Belarus",
+   "Belgium",
+   "Benin",
+   "Bolivia",
+   "Bosnia and Herzegovina",
+   "Botswana",
+   "Brazil",
+   "Bulgaria",
+   "Burkina Faso",
+   "Burundi",
+   "Cameroon",
+   "Canada",
+   "Central African Republic",
+   "Chad",
+   "China",
+   "Colombia",
+   "Congo",
+   "Croatia",
+   "Czechia",
+   "DR Congo",
+   "Dominican Republic",
+   "Egypt",
+   "Eritrea",
+   "Ethiopia",
+   "Finland",
+   "France",
+   "Gabon",
+   "Georgia",
+   "Germany",
+   "Ghana",
+   "Greece",
+   "Guatemala",
+   "Guinea",
+   "Guyana",
+   "Honduras",
+   "Hungary",
+   "India",
+   "Indonesia",
+   "Iran",
+   "Iraq",
+   "Israel",
+   "Italy",
+   "Ivory Coast",
+   "Jordan",
+   "Kazakhstan",
+   "Kenya",
+   "Kyrgyzstan",
+   "Laos",
+   "Latvia",
+   "Liberia",
+   "Libya",
+   "Lithuania",
+   "Malaysia",
+   "Mali",
+   "Mauritania",
+   "Mexico",
+   "Mozambique",
+   "Myanmar",
+   "Namibia",
+   "Netherlands",
+   "Nicaragua",
+   "Niger",
+   "Nigeria",
+   "North Korea",
+   "Oman",
+   "Pakistan",
+   "Panama",
+   "Peru",
+   "Poland",
+   "Romania",
+   "Russia",
+   "Saudi Arabia",
+   "Senegal",
+   "Serbia",
+   "Somalia",
+   "South Africa",
+   "South Sudan",
+   "Spain",
+   "Sudan",
+   "Sweden",
+   "Switzerland",
+   "Syria",
+   "Tanzania",
+   "Thailand",
+   "Turkmenistan",
+   "Türkiye",
+   "Uganda",
+   "Ukraine",
+   "United Kingdom",
+   "United States",
+   "Uzbekistan",
+   "Venezuela",
+   "Vietnam",
+   "Yemen",
+   "Zambia"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Monaco",
+     "v": "2 km²",
+     "nbr": "France",
+     "nv": "551,695 km²"
+    },
+    {
+     "who": "San Marino",
+     "v": "61 km²",
+     "nbr": "Italy",
+     "nv": "301,336 km²"
+    },
+    {
+     "who": "Andorra",
+     "v": "468 km²",
+     "nbr": "Spain",
+     "nv": "505,992 km²"
+    },
+    {
+     "who": "Liechtenstein",
+     "v": "160 km²",
+     "nbr": "Switzerland",
+     "nv": "41,284 km²"
+    },
+    {
+     "who": "Qatar",
+     "v": "11,586 km²",
+     "nbr": "Saudi Arabia",
+     "nv": "2,149,690 km²"
+    },
+    {
+     "who": "Timor-Leste",
+     "v": "14,874 km²",
+     "nbr": "Indonesia",
+     "nv": "1,904,569 km²"
+    }
+   ],
+   "near": [
+    {
+     "who": "Lithuania",
+     "v": "65,300 km²",
+     "nbr": "Latvia",
+     "nv": "64,559 km²"
+    },
+    {
+     "who": "Finland",
+     "v": "338,424 km²",
+     "nbr": "Norway",
+     "nv": "323,802 km²"
+    },
+    {
+     "who": "Burundi",
+     "v": "27,834 km²",
+     "nbr": "Rwanda",
+     "nv": "26,338 km²"
+    },
+    {
+     "who": "Canada",
+     "v": "9,984,670 km²",
+     "nbr": "United States",
+     "nv": "9,372,610 km²"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "nb",
+  "col": "pop",
+  "mode": "small",
+  "rule": "Fewer people than ALL your neighbours? Out.",
+  "card": "FEWER PEOPLE THAN ALL",
+  "card2": "NEIGHBOURS → OUT",
+  "src": "UN World Population Prospects 2024 · via Our World in Data",
+  "ep": null,
+  "idx": 3,
+  "out": [
+   "Albania",
+   "Belgium",
+   "Benin",
+   "Bolivia",
+   "Bosnia and Herzegovina",
+   "Botswana",
+   "Burundi",
+   "Canada",
+   "Central African Republic",
+   "Eritrea",
+   "Finland",
+   "Gabon",
+   "Georgia",
+   "Guyana",
+   "Israel",
+   "Kyrgyzstan",
+   "Laos",
+   "Latvia",
+   "Liberia",
+   "Libya",
+   "Malaysia",
+   "Mauritania",
+   "Nicaragua",
+   "North Korea",
+   "Oman",
+   "Panama",
+   "Somalia",
+   "Spain",
+   "Switzerland",
+   "Turkmenistan"
+  ],
+  "left": 72,
+  "alive": [
+   "Afghanistan",
+   "Algeria",
+   "Angola",
+   "Argentina",
+   "Austria",
+   "Azerbaijan",
+   "Belarus",
+   "Brazil",
+   "Bulgaria",
+   "Burkina Faso",
+   "Cameroon",
+   "Chad",
+   "China",
+   "Colombia",
+   "Congo",
+   "Croatia",
+   "Czechia",
+   "DR Congo",
+   "Dominican Republic",
+   "Egypt",
+   "Ethiopia",
+   "France",
+   "Germany",
+   "Ghana",
+   "Greece",
+   "Guatemala",
+   "Guinea",
+   "Honduras",
+   "Hungary",
+   "India",
+   "Indonesia",
+   "Iran",
+   "Iraq",
+   "Italy",
+   "Ivory Coast",
+   "Jordan",
+   "Kazakhstan",
+   "Kenya",
+   "Lithuania",
+   "Mali",
+   "Mexico",
+   "Mozambique",
+   "Myanmar",
+   "Namibia",
+   "Netherlands",
+   "Niger",
+   "Nigeria",
+   "Pakistan",
+   "Peru",
+   "Poland",
+   "Romania",
+   "Russia",
+   "Saudi Arabia",
+   "Senegal",
+   "Serbia",
+   "South Africa",
+   "South Sudan",
+   "Sudan",
+   "Sweden",
+   "Syria",
+   "Tanzania",
+   "Thailand",
+   "Türkiye",
+   "Uganda",
+   "Ukraine",
+   "United Kingdom",
+   "United States",
+   "Uzbekistan",
+   "Venezuela",
+   "Vietnam",
+   "Yemen",
+   "Zambia"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Guyana",
+     "v": "831K people",
+     "nbr": "Venezuela",
+     "nv": "28.4M people"
+    },
+    {
+     "who": "Eritrea",
+     "v": "3.5M people",
+     "nbr": "Sudan",
+     "nv": "50.4M people"
+    },
+    {
+     "who": "Panama",
+     "v": "4.5M people",
+     "nbr": "Colombia",
+     "nv": "52.9M people"
+    },
+    {
+     "who": "Canada",
+     "v": "39.7M people",
+     "nbr": "United States",
+     "nv": "345.4M people"
+    },
+    {
+     "who": "Laos",
+     "v": "7.8M people",
+     "nbr": "Myanmar",
+     "nv": "54.5M people"
+    },
+    {
+     "who": "Oman",
+     "v": "5.3M people",
+     "nbr": "Saudi Arabia",
+     "nv": "34.0M people"
+    }
+   ],
+   "near": [
+    {
+     "who": "Bulgaria",
+     "v": "6.8M people",
+     "nbr": "Serbia",
+     "nv": "6.7M people"
+    },
+    {
+     "who": "Austria",
+     "v": "9.1M people",
+     "nbr": "Switzerland",
+     "nv": "8.9M people"
+    },
+    {
+     "who": "Czechia",
+     "v": "10.7M people",
+     "nbr": "Austria",
+     "nv": "9.1M people"
+    },
+    {
+     "who": "Namibia",
+     "v": "3.0M people",
+     "nbr": "Botswana",
+     "nv": "2.5M people"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "nb",
+  "col": "co2pc",
+  "mode": "big",
+  "rule": "More CO₂ per person than ALL your neighbours? Out.",
+  "card": "MORE CO₂ PER PERSON",
+  "card2": "THAN ALL NEIGHBOURS → OUT",
+  "src": "Global Carbon Budget 2024 · via Our World in Data",
+  "ep": null,
+  "idx": 4,
+  "out": [
+   "Algeria",
+   "Argentina",
+   "Congo",
+   "Egypt",
+   "Ghana",
+   "Honduras",
+   "Iran",
+   "Kazakhstan",
+   "Kenya",
+   "Nigeria",
+   "Saudi Arabia",
+   "Senegal",
+   "Serbia",
+   "South Africa",
+   "Thailand",
+   "United States",
+   "Venezuela"
+  ],
+  "left": 55,
+  "alive": [
+   "Afghanistan",
+   "Angola",
+   "Austria",
+   "Azerbaijan",
+   "Belarus",
+   "Brazil",
+   "Bulgaria",
+   "Burkina Faso",
+   "Cameroon",
+   "Chad",
+   "China",
+   "Colombia",
+   "Croatia",
+   "Czechia",
+   "DR Congo",
+   "Dominican Republic",
+   "Ethiopia",
+   "France",
+   "Germany",
+   "Greece",
+   "Guatemala",
+   "Guinea",
+   "Hungary",
+   "India",
+   "Indonesia",
+   "Iraq",
+   "Italy",
+   "Ivory Coast",
+   "Jordan",
+   "Lithuania",
+   "Mali",
+   "Mexico",
+   "Mozambique",
+   "Myanmar",
+   "Namibia",
+   "Netherlands",
+   "Niger",
+   "Pakistan",
+   "Peru",
+   "Poland",
+   "Romania",
+   "Russia",
+   "South Sudan",
+   "Sudan",
+   "Sweden",
+   "Syria",
+   "Tanzania",
+   "Türkiye",
+   "Uganda",
+   "Ukraine",
+   "United Kingdom",
+   "Uzbekistan",
+   "Vietnam",
+   "Yemen",
+   "Zambia"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Algeria",
+     "v": "4.3 t CO₂ per person",
+     "nbr": "Mali",
+     "nv": "0.3 t CO₂ per person"
+    },
+    {
+     "who": "Egypt",
+     "v": "2.1 t CO₂ per person",
+     "nbr": "Sudan",
+     "nv": "0.2 t CO₂ per person"
+    },
+    {
+     "who": "South Africa",
+     "v": "7.3 t CO₂ per person",
+     "nbr": "Namibia",
+     "nv": "1.2 t CO₂ per person"
+    },
+    {
+     "who": "Thailand",
+     "v": "3.7 t CO₂ per person",
+     "nbr": "Myanmar",
+     "nv": "0.6 t CO₂ per person"
+    },
+    {
+     "who": "United States",
+     "v": "14.2 t CO₂ per person",
+     "nbr": "Mexico",
+     "nv": "3.6 t CO₂ per person"
+    },
+    {
+     "who": "Saudi Arabia",
+     "v": "18.6 t CO₂ per person",
+     "nbr": "Iraq",
+     "nv": "5.3 t CO₂ per person"
+    }
+   ],
+   "near": [
+    {
+     "who": "Yemen",
+     "v": "0.5 t CO₂ per person",
+     "nbr": "Saudi Arabia",
+     "nv": "18.6 t CO₂ per person"
+    },
+    {
+     "who": "Afghanistan",
+     "v": "0.3 t CO₂ per person",
+     "nbr": "Iran",
+     "nv": "9.2 t CO₂ per person"
+    },
+    {
+     "who": "Niger",
+     "v": "0.1 t CO₂ per person",
+     "nbr": "Algeria",
+     "nv": "4.3 t CO₂ per person"
+    },
+    {
+     "who": "DR Congo",
+     "v": "0.0 t CO₂ per person",
+     "nbr": "Congo",
+     "nv": "1.3 t CO₂ per person"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "nb",
+  "col": "net",
+  "mode": "small",
+  "rule": "Fewer people online than ALL your neighbours? Out.",
+  "card": "LESS ONLINE THAN ALL",
+  "card2": "NEIGHBOURS → OUT",
+  "src": "World Bank / ITU · latest year available",
+  "ep": null,
+  "idx": 5,
+  "out": [
+   "Afghanistan",
+   "Bulgaria",
+   "Chad",
+   "Colombia",
+   "Croatia",
+   "Czechia",
+   "France",
+   "Guatemala",
+   "Guinea",
+   "Myanmar",
+   "South Sudan",
+   "Syria",
+   "Ukraine",
+   "Vietnam",
+   "Zambia"
+  ],
+  "left": 40,
+  "alive": [
+   "Angola",
+   "Austria",
+   "Azerbaijan",
+   "Belarus",
+   "Brazil",
+   "Burkina Faso",
+   "Cameroon",
+   "China",
+   "DR Congo",
+   "Dominican Republic",
+   "Ethiopia",
+   "Germany",
+   "Greece",
+   "Hungary",
+   "India",
+   "Indonesia",
+   "Iraq",
+   "Italy",
+   "Ivory Coast",
+   "Jordan",
+   "Lithuania",
+   "Mali",
+   "Mexico",
+   "Mozambique",
+   "Namibia",
+   "Netherlands",
+   "Niger",
+   "Pakistan",
+   "Peru",
+   "Poland",
+   "Romania",
+   "Russia",
+   "Sudan",
+   "Sweden",
+   "Tanzania",
+   "Türkiye",
+   "Uganda",
+   "United Kingdom",
+   "Uzbekistan",
+   "Yemen"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Afghanistan",
+     "v": "16% online",
+     "nbr": "Pakistan",
+     "nv": "57% online"
+    },
+    {
+     "who": "Syria",
+     "v": "34% online",
+     "nbr": "Iraq",
+     "nv": "81% online"
+    },
+    {
+     "who": "Myanmar",
+     "v": "45% online",
+     "nbr": "India",
+     "nv": "70% online"
+    },
+    {
+     "who": "Guatemala",
+     "v": "60% online",
+     "nbr": "Mexico",
+     "nv": "83% online"
+    },
+    {
+     "who": "South Sudan",
+     "v": "7% online",
+     "nbr": "Uganda",
+     "nv": "9% online"
+    },
+    {
+     "who": "Chad",
+     "v": "13% online",
+     "nbr": "Niger",
+     "nv": "16% online"
+    }
+   ],
+   "near": [
+    {
+     "who": "Italy",
+     "v": "89% online",
+     "nbr": "France",
+     "nv": "89% online"
+    },
+    {
+     "who": "Lithuania",
+     "v": "89% online",
+     "nbr": "Poland",
+     "nv": "89% online"
+    },
+    {
+     "who": "Azerbaijan",
+     "v": "91% online",
+     "nbr": "Türkiye",
+     "nv": "90% online"
+    },
+    {
+     "who": "Peru",
+     "v": "82% online",
+     "nbr": "Colombia",
+     "nv": "79% online"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "nb",
+  "col": "area",
+  "mode": "big",
+  "rule": "Now it flips. BIGGER than ALL your neighbours? Out.",
+  "card": "BIGGER THAN ALL",
+  "card2": "NEIGHBOURS (AREA) → OUT",
+  "src": "Land area · mledoze/countries",
+  "ep": null,
+  "idx": 6,
+  "out": [
+   "Brazil",
+   "DR Congo",
+   "Germany",
+   "Italy",
+   "Niger",
+   "Romania",
+   "Russia",
+   "Sudan",
+   "Türkiye"
+  ],
+  "left": 31,
+  "alive": [
+   "Angola",
+   "Austria",
+   "Azerbaijan",
+   "Belarus",
+   "Burkina Faso",
+   "Cameroon",
+   "China",
+   "Dominican Republic",
+   "Ethiopia",
+   "Greece",
+   "Hungary",
+   "India",
+   "Indonesia",
+   "Iraq",
+   "Ivory Coast",
+   "Jordan",
+   "Lithuania",
+   "Mali",
+   "Mexico",
+   "Mozambique",
+   "Namibia",
+   "Netherlands",
+   "Pakistan",
+   "Peru",
+   "Poland",
+   "Sweden",
+   "Tanzania",
+   "Uganda",
+   "United Kingdom",
+   "Uzbekistan",
+   "Yemen"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Brazil",
+     "v": "8,515,767 km²",
+     "nbr": "Peru",
+     "nv": "1,285,216 km²"
+    },
+    {
+     "who": "Italy",
+     "v": "301,336 km²",
+     "nbr": "Austria",
+     "nv": "83,871 km²"
+    },
+    {
+     "who": "Romania",
+     "v": "238,391 km²",
+     "nbr": "Hungary",
+     "nv": "93,028 km²"
+    },
+    {
+     "who": "DR Congo",
+     "v": "2,344,858 km²",
+     "nbr": "Angola",
+     "nv": "1,246,700 km²"
+    },
+    {
+     "who": "Türkiye",
+     "v": "783,562 km²",
+     "nbr": "Iraq",
+     "nv": "438,317 km²"
+    },
+    {
+     "who": "Russia",
+     "v": "17,098,242 km²",
+     "nbr": "China",
+     "nv": "9,706,961 km²"
+    }
+   ],
+   "near": [
+    {
+     "who": "Lithuania",
+     "v": "65,300 km²",
+     "nbr": "Russia",
+     "nv": "17,098,242 km²"
+    },
+    {
+     "who": "Azerbaijan",
+     "v": "86,600 km²",
+     "nbr": "Russia",
+     "nv": "17,098,242 km²"
+    },
+    {
+     "who": "Belarus",
+     "v": "207,600 km²",
+     "nbr": "Russia",
+     "nv": "17,098,242 km²"
+    },
+    {
+     "who": "Poland",
+     "v": "312,679 km²",
+     "nbr": "Russia",
+     "nv": "17,098,242 km²"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "nb",
+  "col": "pop",
+  "mode": "big",
+  "rule": "More people than ALL your neighbours? Out.",
+  "card": "MORE PEOPLE THAN ALL",
+  "card2": "NEIGHBOURS → OUT",
+  "src": "UN World Population Prospects 2024 · via Our World in Data",
+  "ep": null,
+  "idx": 7,
+  "out": [
+   "Angola",
+   "Hungary",
+   "India",
+   "Iraq",
+   "Ivory Coast",
+   "Poland",
+   "Tanzania"
+  ],
+  "left": 24,
+  "alive": [
+   "Austria",
+   "Azerbaijan",
+   "Belarus",
+   "Burkina Faso",
+   "Cameroon",
+   "China",
+   "Dominican Republic",
+   "Ethiopia",
+   "Greece",
+   "Indonesia",
+   "Jordan",
+   "Lithuania",
+   "Mali",
+   "Mexico",
+   "Mozambique",
+   "Namibia",
+   "Netherlands",
+   "Pakistan",
+   "Peru",
+   "Sweden",
+   "Uganda",
+   "United Kingdom",
+   "Uzbekistan",
+   "Yemen"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Angola",
+     "v": "37.9M people",
+     "nbr": "Namibia",
+     "nv": "3.0M people"
+    },
+    {
+     "who": "Poland",
+     "v": "38.5M people",
+     "nbr": "Belarus",
+     "nv": "9.1M people"
+    },
+    {
+     "who": "Iraq",
+     "v": "46.0M people",
+     "nbr": "Jordan",
+     "nv": "11.6M people"
+    },
+    {
+     "who": "Tanzania",
+     "v": "68.6M people",
+     "nbr": "Uganda",
+     "nv": "50.0M people"
+    },
+    {
+     "who": "Ivory Coast",
+     "v": "31.9M people",
+     "nbr": "Mali",
+     "nv": "24.5M people"
+    },
+    {
+     "who": "Hungary",
+     "v": "9.7M people",
+     "nbr": "Austria",
+     "nv": "9.1M people"
+    }
+   ],
+   "near": [
+    {
+     "who": "Lithuania",
+     "v": "2.9M people",
+     "nbr": "Poland",
+     "nv": "38.5M people"
+    },
+    {
+     "who": "Namibia",
+     "v": "3.0M people",
+     "nbr": "Angola",
+     "nv": "37.9M people"
+    },
+    {
+     "who": "Pakistan",
+     "v": "251.3M people",
+     "nbr": "India",
+     "nv": "1450.9M people"
+    },
+    {
+     "who": "Belarus",
+     "v": "9.1M people",
+     "nbr": "Poland",
+     "nv": "38.5M people"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "nb",
+  "col": "net",
+  "mode": "big",
+  "rule": "More people online than ALL your neighbours? Out.",
+  "card": "MORE ONLINE THAN ALL",
+  "card2": "NEIGHBOURS → OUT",
+  "src": "World Bank / ITU · latest year available",
+  "ep": null,
+  "idx": 8,
+  "out": [
+   "Belarus",
+   "China",
+   "Mali"
+  ],
+  "left": 21,
+  "alive": [
+   "Austria",
+   "Azerbaijan",
+   "Burkina Faso",
+   "Cameroon",
+   "Dominican Republic",
+   "Ethiopia",
+   "Greece",
+   "Indonesia",
+   "Jordan",
+   "Lithuania",
+   "Mexico",
+   "Mozambique",
+   "Namibia",
+   "Netherlands",
+   "Pakistan",
+   "Peru",
+   "Sweden",
+   "Uganda",
+   "United Kingdom",
+   "Uzbekistan",
+   "Yemen"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "China",
+     "v": "92% online",
+     "nbr": "Pakistan",
+     "nv": "57% online"
+    },
+    {
+     "who": "Mali",
+     "v": "37% online",
+     "nbr": "Burkina Faso",
+     "nv": "28% online"
+    },
+    {
+     "who": "Belarus",
+     "v": "94% online",
+     "nbr": "Lithuania",
+     "nv": "89% online"
+    }
+   ],
+   "near": [
+    {
+     "who": "Pakistan",
+     "v": "57% online",
+     "nbr": "China",
+     "nv": "92% online"
+    },
+    {
+     "who": "Burkina Faso",
+     "v": "28% online",
+     "nbr": "Mali",
+     "nv": "37% online"
+    },
+    {
+     "who": "Lithuania",
+     "v": "89% online",
+     "nbr": "Belarus",
+     "nv": "94% online"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "abs",
+  "col": "renewables_share_elec",
+  "rule": "Under 50% of your electricity from renewables? Out.",
+  "card": "UNDER 50% RENEWABLE",
+  "card2": "ELECTRICITY → OUT",
+  "src": "Ember & Energy Institute · via Our World in Data · latest year",
+  "ep": "From Ep 2 · Round 9",
+  "idx": 9,
+  "out": [
+   "Azerbaijan",
+   "Burkina Faso",
+   "Dominican Republic",
+   "Greece",
+   "Indonesia",
+   "Jordan",
+   "Mexico",
+   "Pakistan",
+   "Uzbekistan",
+   "Yemen"
+  ],
+  "left": 11,
+  "alive": [
+   "Austria",
+   "Cameroon",
+   "Ethiopia",
+   "Lithuania",
+   "Mozambique",
+   "Namibia",
+   "Netherlands",
+   "Peru",
+   "Sweden",
+   "Uganda",
+   "United Kingdom"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Yemen",
+     "v": "11.2% renewable"
+    },
+    {
+     "who": "Azerbaijan",
+     "v": "12.1% renewable"
+    },
+    {
+     "who": "Burkina Faso",
+     "v": "17.2% renewable"
+    },
+    {
+     "who": "Indonesia",
+     "v": "18.1% renewable"
+    },
+    {
+     "who": "Uzbekistan",
+     "v": "19.4% renewable"
+    },
+    {
+     "who": "Mexico",
+     "v": "23.1% renewable"
+    }
+   ],
+   "near": [
+    {
+     "who": "Netherlands",
+     "v": "51.2% renewable"
+    },
+    {
+     "who": "United Kingdom",
+     "v": "52.0% renewable"
+    },
+    {
+     "who": "Peru",
+     "v": "63.6% renewable"
+    },
+    {
+     "who": "Sweden",
+     "v": "71.2% renewable"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "abs",
+  "col": "density",
+  "rule": "More than 100 people per km²? Too crowded. Out.",
+  "card": "OVER 100 PEOPLE",
+  "card2": "PER km² → OUT",
+  "src": "UN population 2024 ÷ land area · OWID & mledoze",
+  "ep": "Density rule: Ep 3 (it was over 300 then)",
+  "idx": 10,
+  "out": [
+   "Austria",
+   "Ethiopia",
+   "Netherlands",
+   "Uganda",
+   "United Kingdom"
+  ],
+  "left": 6,
+  "alive": [
+   "Cameroon",
+   "Lithuania",
+   "Mozambique",
+   "Namibia",
+   "Peru",
+   "Sweden"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Netherlands",
+     "v": "436 people per km²"
+    },
+    {
+     "who": "United Kingdom",
+     "v": "285 people per km²"
+    },
+    {
+     "who": "Uganda",
+     "v": "207 people per km²"
+    },
+    {
+     "who": "Ethiopia",
+     "v": "120 people per km²"
+    },
+    {
+     "who": "Austria",
+     "v": "109 people per km²"
+    }
+   ],
+   "near": [
+    {
+     "who": "Cameroon",
+     "v": "61 people per km²"
+    },
+    {
+     "who": "Lithuania",
+     "v": "44 people per km²"
+    },
+    {
+     "who": "Mozambique",
+     "v": "43 people per km²"
+    },
+    {
+     "who": "Peru",
+     "v": "27 people per km²"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "abs",
+  "col": "co2pc",
+  "rule": "Under 1 tonne of CO₂ per person? Out.",
+  "card": "UNDER 1 TONNE CO₂",
+  "card2": "PER PERSON → OUT",
+  "src": "Global Carbon Budget 2024 · via Our World in Data",
+  "ep": "CO₂ per person: Ep 1 and Ep 3",
+  "idx": 11,
+  "out": [
+   "Cameroon",
+   "Mozambique"
+  ],
+  "left": 4,
+  "alive": [
+   "Lithuania",
+   "Namibia",
+   "Peru",
+   "Sweden"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Mozambique",
+     "v": "0.2 t CO₂ per person"
+    },
+    {
+     "who": "Cameroon",
+     "v": "0.3 t CO₂ per person"
+    }
+   ],
+   "near": [
+    {
+     "who": "Namibia",
+     "v": "1.2 t CO₂ per person"
+    },
+    {
+     "who": "Peru",
+     "v": "2.0 t CO₂ per person"
+    },
+    {
+     "who": "Sweden",
+     "v": "3.8 t CO₂ per person"
+    },
+    {
+     "who": "Lithuania",
+     "v": "4.5 t CO₂ per person"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "abs",
+  "col": "net",
+  "rule": "Under 85% of people online? Out.",
+  "card": "UNDER 85% OF PEOPLE",
+  "card2": "ONLINE → OUT",
+  "src": "World Bank / ITU · latest year available",
+  "ep": "From Ep 1 · Round 8",
+  "idx": 12,
+  "out": [
+   "Namibia",
+   "Peru"
+  ],
+  "left": 2,
+  "alive": [
+   "Lithuania",
+   "Sweden"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Namibia",
+     "v": "65% online"
+    },
+    {
+     "who": "Peru",
+     "v": "82% online"
+    }
+   ],
+   "near": [
+    {
+     "who": "Lithuania",
+     "v": "89% online"
+    },
+    {
+     "who": "Sweden",
+     "v": "96% online"
+    }
+   ]
+  }
+ },
+ {
+  "kind": "abs",
+  "col": "area",
+  "final": true,
+  "rule": "FINAL. Smaller land area leaves the chat.",
+  "card": "FINAL: SMALLER",
+  "card2": "AREA → OUT",
+  "src": "Land area · mledoze/countries",
+  "ep": "Area rules: Ep 1, 2 and 3",
+  "idx": 13,
+  "out": [
+   "Lithuania"
+  ],
+  "left": 1,
+  "alive": [
+   "Sweden"
+  ],
+  "ex": {
+   "out": [
+    {
+     "who": "Lithuania",
+     "v": "65,300 km²"
+    }
+   ],
+   "near": [
+    {
+     "who": "Sweden",
+     "v": "450,295 km²"
+    }
+   ]
+  }
+ }
+]

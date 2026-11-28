@@ -1,0 +1,102 @@
+[
+ {
+  "id": "mid_a0",
+  "round": 7,
+  "kind": "admin",
+  "chat": "Wife",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype. Now a little guilty, talking to his wife.",
+  "text": "Hold on. Family chat. Even admins have a boss.",
+  "screen": "Pausing the game. Family chat."
+ },
+ {
+  "id": "mid_w1",
+  "round": 7,
+  "kind": "wife",
+  "chat": "Wife",
+  "who": "Wife",
+  "voice": "Leda",
+  "instructions": "Warm, lively, playfully impatient wife texting her husband. Cheerful but checking up.",
+  "text": "Honey, where are you? Dinner is in ten minutes!",
+  "screen": "Honey, where are you? Dinner is in ten minutes!"
+ },
+ {
+  "id": "mid_a1",
+  "round": 7,
+  "kind": "admin",
+  "chat": "Wife",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype. Now a little guilty, talking to his wife.",
+  "text": "Almost done. Just removing a few countries.",
+  "screen": "Almost done. Just removing a few countries."
+ },
+ {
+  "id": "mid_w2",
+  "round": 7,
+  "kind": "wife",
+  "chat": "Wife",
+  "who": "Wife",
+  "voice": "Leda",
+  "instructions": "Warm, lively, playfully impatient wife texting her husband. Teasing, laughing.",
+  "text": "A FEW countries? This morning you said one hour!",
+  "screen": "A FEW countries? This morning you said one hour!"
+ },
+ {
+  "id": "mid_a2",
+  "round": 7,
+  "kind": "admin",
+  "chat": "Wife",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype. Now a little guilty, talking to his wife.",
+  "text": "It is a very big group chat.",
+  "screen": "It's a very big group chat."
+ },
+ {
+  "id": "mid_w3",
+  "round": 7,
+  "kind": "wife",
+  "chat": "Wife",
+  "who": "Wife",
+  "voice": "Leda",
+  "instructions": "Warm, lively, playfully impatient wife texting her husband. Warm and firm, with a smile.",
+  "text": "Fine! Then come eat. The countries can wait!",
+  "screen": "Fine! Then come eat. The countries can wait!"
+ },
+ {
+  "id": "mid_s1",
+  "round": 7,
+  "kind": "sticker",
+  "chat": "Wife",
+  "who": "Wife",
+  "voice": null,
+  "instructions": null,
+  "text": null,
+  "screen": null,
+  "sticker": "🍲👀"
+ },
+ {
+  "id": "mid_a3",
+  "round": 7,
+  "kind": "admin",
+  "chat": "Wife",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype. Now a little guilty, talking to his wife.",
+  "text": "Yes, dear. Coming. Right after round eight.",
+  "screen": "Yes, dear. Right after round 8."
+ },
+ {
+  "id": "mid_a4",
+  "round": 7,
+  "kind": "admin",
+  "chat": "Wife",
+  "who": "Admin",
+  "voice": "Charon",
+  "instructions": "Deadpan, dry, slightly bored game-show admin. Flat delivery, a tiny pause before any punchline, no hype. Now a little guilty, talking to his wife.",
+  "text": "Back. Sorry about that. Where were we? Round eight.",
+  "screen": "Back. Sorry. Where were we? Round 8."
+ }
+]

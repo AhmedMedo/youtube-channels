@@ -132,7 +132,36 @@ EP4 = [
      lambda r: r["growth"] < 10, lambda v: f"{v:+.1f}% since 2020", None),
 ]
 
+FLAGS = WORLD.join(pd.read_csv(os.path.join(HERE, "data/lcs/flags_attr.csv")).drop(columns=["cca2"]).set_index("name"))
+SRC_FLAG = "Flag images · flag-icons · colours measured from the images"
+SRC_DES = "Flag designs · flag-icons"
+yn = lambda t: (lambda v: t)
+EP5 = [
+    ("A star on the flag", "→ OUT", "Flag designs · flag-icons", "star",
+     lambda r: bool(r["star"]), yn("has a star"), None),
+    ("Black on the flag", "→ OUT", SRC_FLAG, "has_black",
+     lambda r: bool(r["has_black"]), yn("has black"), None),
+    ("Yellow on the flag", "→ OUT", SRC_FLAG, "has_yellow",
+     lambda r: bool(r["has_yellow"]), yn("has yellow"), None),
+    ("Green on the flag", "→ OUT", SRC_FLAG, "has_green",
+     lambda r: bool(r["has_green"]), yn("has green"), None),
+    ("Only 1 or 2", "main colours → OUT", SRC_FLAG, "ncol",
+     lambda r: r["ncol"] <= 2, lambda v: f"{int(v)} main colour" + ("" if v == 1 else "s"), "min"),
+    ("Plain stripes only,", "no symbol → OUT", SRC_DES, "plain_stripes",
+     lambda r: bool(r["plain_stripes"]), yn("plain stripes"), None),
+    ("A cross on the flag", "→ OUT", SRC_DES, "cross",
+     lambda r: bool(r["cross"]), yn("has a cross"), None),
+    ("Coat of arms", "or a building → OUT", SRC_DES, "emblem",
+     lambda r: bool(r["emblem"]), yn("coat of arms / building"), None),
+    ("Not a rectangle", "→ OUT", SRC_DES, "notrect",
+     lambda r: bool(r["notrect"]), yn("not a rectangle"), None),
+    ("FINAL: has a", "triangle → OUT", SRC_DES, "triangle",
+     lambda r: bool(r["triangle"]), yn("has a triangle"), None),
+]
+
 EPISODES = {
+    "ep5": (EP5, {"base": "flags", "teaser": "USA, China & Brazil are OUT in round 1!", "win_value": "1 white disc",
+                  "win_note": "Plain stripes, no triangle, no cross", "thumb": [["United States", "shocked"], ["China", "worried"], ["Brazil", "worried"]], "thumb_pill": "FLAG EDITION"}),
     "ep4": (EP4, {"base": "us", "flag_dir": "us_flags", "unit": ["state", "states"], "total": 50,
                   "brand": ["LAST STATE", "STANDING"], "sticker": 0.66, "teaser": "California & New York are OUT in round 1!",
                   "win_value": "+10.4% people since 2020", "win_note": "Fastest-growing state since 2020",
@@ -152,7 +181,7 @@ EPISODES = {
 
 def build(ep="ep1"):
     ROUNDS, meta = EPISODES[ep]
-    D = US if meta.get("base") == "us" else WORLD
+    D = US if meta.get("base") == "us" else (FLAGS if meta.get("base") == "flags" else WORLD)
     code = "code" if meta.get("base") == "us" else "cca2"
     alive = sorted(D.index, key=lambda n: NAMES.get(n, n))
     out = {"countries": [{"name": n, "label": NAMES.get(n, n), "cca2": D.loc[n, code]} for n in alive], "rounds": []}
