@@ -336,7 +336,7 @@ Three Shorts cut from the long, each linking the long in the description, one pe
 | Denmark kicked out for being "too small" | 30 Nov 17:00 | WfGcVR_2axQ |
 | Admin's wife texts him mid-game | 1 Dec 17:00 | vK2HdABWP0k |
 | Only ONE country survives the group chat (Sweden) | 2 Dec 17:00 | jrEvdSD3Frc |
-After each is public: set Related video to the long, post and pin its approved comment (see below). Renderer for the Shorts: `mk.py` (in the working folder).
+After each is public: set Related video to the long, post and pin its approved comment (see below). Renderer for the Shorts: `chat_shorts_mk.py`.
 
 ## Pinned subscribe comment rule (Ahmed, 28 Nov 2026: "always")
 - Pin one comment on every new video, posted only after it is public, verbatim from text Ahmed approved. A new set of videos needs his explicit yes on the exact text first. Never improvise wording.
