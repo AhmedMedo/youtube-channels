@@ -351,3 +351,21 @@ After each is public: set Related video to the long, post and pin its approved c
 - Retention was higher too: 42% versus 27-34% for Ep2-4.
 - Honest reading: the difference is YouTube showing it to far more people. We found no packaging mistake in Ep2-4, and one sample cannot say why Ep1 was shown more. Compare at equal ages and like formats only. Keep Earn-qualified hours, all-format hours and AVD separate.
 - Subscribers are the bottleneck; flag Shorts get ~1.2K-2K views each.
+
+## World Cup group chat (episode built 5 Dec 2026)
+- Long `mNJO0V4lMxk` (youtu.be/mNJO0V4lMxk), 8:44, title "Brazil, Germany, Argentina: 14 Rules, One Country Leaves the Chat", public Sat 5 Dec 22:00 Cairo. Playlist Last Country Standing, AI field Yes.
+- Data: Wikipedia lists 84 national teams; they map to **79 of the 193 UN member states** in the chat (England/Scotland/Wales/N.Ireland merge into one UK entry, East Germany and Curacao dropped). Rule 1 "never played at a World Cup" removes 114 countries. 14 rules in total, Spain is the last one standing. Re-checked 5 Dec against Wikipedia, FIFA's debutants article and the UN member list.
+- Renderers: `cv2wc.py` (voiced long, the one used), `cvwc.py` (v1), `wc_data.py`, `wc_script.py`, `wc_shorts_v4.py` (Shorts), `wc_meta.py` (title/description/tags), `wc_thumb.py`. Data in `data/chat_wc/`, older-episode callout stills in `assets/wc_ep/`.
+- Full notes, IDs and the export list: `WORLD_CUP_EP_2026-12-05.md`.
+- Shorts cut from it, one per day at 17:00 Cairo: `MwrLco0lGDY` 10 Dec (79 of 193), `EM53C9CnVpA` 11 Dec (Italy missed 2026), `ozv8Z4KfT08` 12 Dec (one country survives all 14 rules). All three link the long. An earlier cut of the first one, `Jbb_KER5AAg`, is Private, not deleted.
+
+## Shorts are composed full-frame (Ahmed, 5 Dec 2026)
+- Ahmed judges Shorts on his phone and rejects crops ("مقصوصوه"). A Short is composed natively at 1080x1920, never scaled up from the horizontal master.
+- Chat panel from the master: `crop=994:890:38:160,scale=1080:-1`. No crop may cut the chat panel, the sidebar or the header in any scene.
+- Captions below the panel (y=1480), max 44 characters per chunk, max 2 lines, 62 px ExtraBold. They must never overlap the chat or the end banner.
+- Hook card 0 to 2.6 s, rule card 2.6 s to 5 s before the end, "FULL GAME" banner in the last 5 s.
+- Encode 6M bitrate minimum (maxrate 8M, bufsize 12M), 30 fps, AAC 160k, faststart. Reference implementation: `wc_shorts_v4.py`.
+
+## Every finished video or task is saved here (Ahmed, 5 Dec 2026)
+- Standing instruction: whenever a video or a piece of work is finished, save it in this repo as the reference for next time: build scripts, source data, layout code, final exports or the video IDs/links, and short notes on what was decided.
+- Keep it small: notes + scripts + data + IDs. Do not commit the exported mp4s unless Ahmed asks; record the IDs and the local export names instead.
