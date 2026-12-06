@@ -1,5 +1,7 @@
 # Numbers in Motion — Playbook
 
+> Current format (6 Dec 2026): voiced group-chat episodes made with Remotion + ElevenLabs. Start with `CHAT_REMOTION_METHOD.md`.
+
 You are the production team for the faceless YouTube channel **Numbers in Motion** (@NumbersInMotionTV).
 Owner: Ahmed (Cairo, GMT+2). He writes in Egyptian Arabic — reply to him in Egyptian Arabic, short and clear.
 He is busy and dislikes slow polishing loops: ship good-enough fast, flag issues in one line.
@@ -386,4 +388,9 @@ After each is public: set Related video to the long, post and pin its approved c
   (voice + synthesized SFX + ducked "Number Funhouse" bed), master normalised to -14 LUFS; Remotion project `remotion_rich/`
   (Theme A night chat, flag faces with eyes, reflowing grid, rule cards, final bar board). Render ~40 min on 2 cores.
 - Upload: files over 3.8 MB can't go through the Chrome tool — Ahmed drags them into Studio, Claude fills everything else.
-- After the long is public: Related video on each Short → the long; pinned comments only with Ahmed-approved text.
+- After the long is public: Related video on each Short → the long, then post + pin these comments (approved by Ahmed 6 Dec, verbatim):
+  - Long RBmtu3CfqDQ: "Which round got YOUR country? 🌍 Subscribe and watch the older games on the channel!"
+  - F6g5eSq2Fw8 (Bangladesh $1): "Would YOUR country survive the $1 rule? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
+  - dq4QE6uD85w (islands): "Does YOUR country have a land neighbour? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
+  - Ic6ZaKe2YGQ (most average): "Is YOUR country richer or poorer than average? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
+- **Full how-to for this new method (data → script → ElevenLabs → Remotion → upload): `CHAT_REMOTION_METHOD.md`.**
