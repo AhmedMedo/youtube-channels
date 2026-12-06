@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Nunito;font-weight:900;src:url(node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;font-family:Nunito;background:radial-gradient(circle at 70% 40%,#1B3A66 0,#0B1626 70%);color:#fff;position:relative}
+.face{position:absolute;border-radius:50%;background-size:cover;background-position:center;box-shadow:0 0 0 10px #0B1626,0 20px 40px rgba(0,0,0,.5)}
+.eyes{position:absolute;left:16%;right:16%;top:26%;height:32%;display:flex;justify-content:space-between}
+.eyes i{width:42%;height:100%;border-radius:50%;background:#fff;box-shadow:0 0 0 5px #111;position:relative}
+.eyes i::after{content:"";position:absolute;width:44%;height:44%;border-radius:50%;background:#111;left:var(--lx,30%);top:var(--ly,30%)}
+.x{position:absolute;right:-6%;top:-6%;width:40%;height:40%;border-radius:50%;background:#FF4D5A;display:grid;place-items:center;font-size:60px;box-shadow:0 0 0 7px #fff}
+.mouth{position:absolute;left:38%;width:24%;top:66%;height:16%;background:#111;border-radius:50%}
+h1{position:absolute;font-weight:900;line-height:.95;letter-spacing:-1px}
+.pill{position:absolute;background:#FF4D5A;font-weight:900;border-radius:999px;padding:6px 34px;transform:rotate(-4deg);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+</style></head><body><div id=r></div>
+<script>
+const v=new URLSearchParams(location.search).get('v')||'a';
+const F=(cc,x,y,s,{x:xm=false,lx='30%',ly='30%',mouth=false}={})=>`<div class="face" style="left:${x}px;top:${y}px;width:${s}px;height:${s}px;background-image:url(public/flags/${cc}.svg)">
+<div class="eyes" style="--lx:${lx};--ly:${ly}"><i></i><i></i></div>${mouth?'<div class="mouth"></div>':''}${xm?'<div class="x" style="font-size:'+s*.24+'px">✕</div>':''}</div>`;
+let h='';
+if(v==='a'){
+ h=`<h1 style="left:56px;top:80px;font-size:100px;color:#FFC23D">RICHER<br>THAN YOUR<br>NEIGHBOURS?</h1>
+ <div class="pill" style="left:70px;top:470px;font-size:120px">OUT!</div>
+ ${F('lu',830,40,290,{x:1,ly:'50%',mouth:1})}${F('us',960,330,290,{x:1,lx:'10%',mouth:1})}${F('ch',690,400,250,{x:1,lx:'50%',ly:'10%',mouth:1})}`;
+}else{
+ h=`<h1 style="left:60px;top:60px;font-size:96px;color:#fff">KICKED OUT<br>FOR</h1>
+ <h1 style="left:60px;top:250px;font-size:300px;color:#FFC23D">$1</h1>
+ ${F('bd',700,120,330,{x:1,ly:'45%',mouth:1})}${F('in',985,330,280,{lx:'5%',ly:'40%'})}
+ <div style="position:absolute;left:985px;top:250px;font-size:90px">😂</div>`;
+}
+document.getElementById('r').innerHTML=h;
+</script></body></html>

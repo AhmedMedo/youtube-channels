@@ -1,0 +1,550 @@
+{
+ "voices": {
+  "Admin": "Philip - Quiet Authority",
+  "dude": "Little Dude II - Cartoon Character",
+  "genie": "Genie - Hilarious Sidekick",
+  "nerd": "Alan Ace - Nerdy Anime Cartoon Character",
+  "grump": "Wendell - Grizzley troll character",
+  "host": "Odom - Upbeat, Energetic, Playful",
+  "aussie": "Milly - Cheerful Aussie Character",
+  "jess": "Jessica - Playful, Bright, Warm"
+ },
+ "beats": [
+  {
+   "id": "i1",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Welcome to the World Group Chat. 193 countries. One topic today... [pause] money.",
+   "screen": "Welcome. 193 countries. Today's topic: money 💰"
+  },
+  {
+   "id": "i2",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] The rules compare you with your OWN neighbours. The last country in the chat wins.",
+   "screen": "Rules compare you with YOUR neighbours. Last one in the chat wins."
+  },
+  {
+   "id": "i3",
+   "r": 0,
+   "who": "United States",
+   "v": "host",
+   "text": "[excited] Easy! I win every chat I'm in!",
+   "screen": "Easy. I win every chat I'm in 🇺🇸"
+  },
+  {
+   "id": "i4",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Four of you never posted your numbers. [pause] Bye.",
+   "screen": "4 of you never posted your numbers. Bye."
+  },
+  {
+   "id": "r1a",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule one. No land neighbours? You can't compare. [pause] You're out.",
+   "screen": "Rule 1: No land neighbours? Out."
+  },
+  {
+   "id": "r1b",
+   "r": 1,
+   "who": "Australia",
+   "v": "aussie",
+   "text": "[shocked] Mate! I'm a whole CONTINENT! Who was I supposed to share a border with, a kangaroo?!",
+   "screen": "Mate, I'm a whole continent!"
+  },
+  {
+   "id": "r1c",
+   "r": 1,
+   "who": "Japan",
+   "v": "nerd",
+   "text": "[polite] Excuse me. I have sushi. I have bullet trains. [pause] I do not have neighbours.",
+   "screen": "Sushi ✅ Bullet trains ✅ Neighbours ❌"
+  },
+  {
+   "id": "r1d",
+   "r": 1,
+   "who": "Iceland",
+   "v": "grump",
+   "text": "[grumbling] Finally. Some peace and quiet.",
+   "screen": "Finally. Peace and quiet 🧊"
+  },
+  {
+   "id": "r1e",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Forty islands, gone. 149 left.",
+   "screen": "40 islands removed. 149 left."
+  },
+  {
+   "id": "r2a",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule two. Richer than ALL your neighbours? [pause] You're out.",
+   "screen": "Rule 2: Richer than ALL your neighbours? Out."
+  },
+  {
+   "id": "r2b",
+   "r": 2,
+   "who": "Luxembourg",
+   "v": "dude",
+   "text": "[outraged] I'm richer than Germany, France AND Belgium... and THAT is a crime now?!",
+   "screen": "Richer than Germany, France AND Belgium. Crime?!"
+  },
+  {
+   "id": "r2c",
+   "r": 2,
+   "who": "Monaco",
+   "v": "genie",
+   "text": "[posh] Darling, I make 288 thousand dollars a person. I don't even KNOW what a neighbour is.",
+   "screen": "$288,000 per person, darling 💅"
+  },
+  {
+   "id": "r2d",
+   "r": 2,
+   "who": "Bangladesh",
+   "v": "dude",
+   "text": "[confused] Wait. I beat India by... [pause] ONE dollar?! I'm out for ONE dollar?!",
+   "screen": "I beat India by ONE dollar?!"
+  },
+  {
+   "id": "r2e",
+   "r": 2,
+   "who": "India",
+   "v": "genie",
+   "text": "[laughs] One dollar, my friend. Rules are rules!",
+   "screen": "One dollar, my friend 😂"
+  },
+  {
+   "id": "r2f",
+   "r": 2,
+   "who": "United States",
+   "v": "host",
+   "text": "[shocked] Hold on. Richer than Canada and Mexico... so I'm OUT?!",
+   "screen": "Richer than Canada AND Mexico... so I'm OUT?!"
+  },
+  {
+   "id": "r2g",
+   "r": 2,
+   "who": "Canada",
+   "v": "jess",
+   "text": "[cheerful] Sorry, eh! Wait... [pause] if you're gone, I have no neighbours left.",
+   "screen": "Sorry, eh! Wait... I have no neighbours left 😳"
+  },
+  {
+   "id": "r2h",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Correct. Canada, Haiti and the U.K. lost their only neighbour. [pause] Also out.",
+   "screen": "Canada, Haiti and the UK lost their only neighbour. Also out."
+  },
+  {
+   "id": "r2i",
+   "r": 2,
+   "who": "United Kingdom",
+   "v": "nerd",
+   "text": "[sighs] Ireland left... and took the party with her.",
+   "screen": "Ireland left... and took the party with her 🫖"
+  },
+  {
+   "id": "r3a",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule three. Poorer than ALL your neighbours? [pause] Out.",
+   "screen": "Rule 3: Poorer than ALL your neighbours? Out."
+  },
+  {
+   "id": "r3b",
+   "r": 3,
+   "who": "Portugal",
+   "v": "dude",
+   "text": "[outraged] I have ONE neighbour! Spain! And Spain is... [pause] slightly richer. Okay. Fair.",
+   "screen": "I have ONE neighbour and it's Spain. Okay. Fair."
+  },
+  {
+   "id": "r3c",
+   "r": 3,
+   "who": "Spain",
+   "v": "genie",
+   "text": "[smug] Adiós, Portugal! Don't forget your custard tarts!",
+   "screen": "Adiós! Take your custard tarts 🥧"
+  },
+  {
+   "id": "r3d",
+   "r": 3,
+   "who": "Oman",
+   "v": "host",
+   "text": "[confused] Twenty thousand dollars a person and I'm the POOR one? Who are my neighbours?!",
+   "screen": "$20,000 per person and I'm the POOR one?!"
+  },
+  {
+   "id": "r3e",
+   "r": 3,
+   "who": "Saudi Arabia",
+   "v": "grump",
+   "text": "[chuckles] Us. Hi.",
+   "screen": "Us. Hi 👋"
+  },
+  {
+   "id": "r3f",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] 86 left. Half the chat is gone. I love this job.",
+   "screen": "86 left. I love this job."
+  },
+  {
+   "id": "w1",
+   "r": 3,
+   "who": "Wife",
+   "v": "jess",
+   "text": "[playful] Babe, dinner's ready. Are you STILL kicking countries out of that chat?",
+   "screen": "Babe, dinner's ready. STILL kicking countries out?"
+  },
+  {
+   "id": "w2",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[whispering] Five more minutes. It's getting good.",
+   "screen": "5 more minutes. It's getting good."
+  },
+  {
+   "id": "r4a",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule four. Same rule again, but only neighbours still in the chat count. Richer than all of them? Out.",
+   "screen": "Rule 4: Richer than ALL your neighbours LEFT in the chat? Out."
+  },
+  {
+   "id": "r4b",
+   "r": 4,
+   "who": "Switzerland",
+   "v": "nerd",
+   "text": "[precise] My neighbours left, one by one. Now I am the richest by default. This is... [pause] mathematically rude.",
+   "screen": "Richest by default. Mathematically rude ⌚"
+  },
+  {
+   "id": "r4c",
+   "r": 4,
+   "who": "Mexico",
+   "v": "host",
+   "text": "[shocked] The U.S. left and suddenly I'M the rich one?! I'll take it! [pause] Wait, no!",
+   "screen": "The US left and now I'M the rich one?!"
+  },
+  {
+   "id": "r4d",
+   "r": 4,
+   "who": "Egypt",
+   "v": "dude",
+   "text": "[proud] Richer than Libya, Sudan AND... wait, Libya already left. Richer than Sudan! Out. Okay.",
+   "screen": "Richer than Sudan. Out. Okay 🐫"
+  },
+  {
+   "id": "r4e",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Fifteen out. Indonesia, your only neighbour left. Goodbye.",
+   "screen": "15 out. Indonesia's last neighbour left. Goodbye."
+  },
+  {
+   "id": "r5a",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule five. Poorer than every neighbour still here? Out.",
+   "screen": "Rule 5: Poorer than ALL your neighbours left? Out."
+  },
+  {
+   "id": "r5b",
+   "r": 5,
+   "who": "Spain",
+   "v": "genie",
+   "text": "[gasps] Me?! Portugal left, Andorra left... now it's just me and France. And France is richer. [pause] Ugh.",
+   "screen": "Just me and France. And France is richer. Ugh 🇫🇷"
+  },
+  {
+   "id": "r5c",
+   "r": 5,
+   "who": "Portugal",
+   "v": "dude",
+   "text": "[cackling] Custard tarts for everyone!",
+   "screen": "Custard tarts for everyone 🥧😂"
+  },
+  {
+   "id": "r5d",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Portugal, you were removed an hour ago. How are you still typing?",
+   "screen": "Portugal, you were removed. How are you still typing?"
+  },
+  {
+   "id": "r5e",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] 51 left.",
+   "screen": "51 left."
+  },
+  {
+   "id": "r6a",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule six. Richer than all your remaining neighbours? Out.",
+   "screen": "Rule 6: Richer than ALL your neighbours left? Out."
+  },
+  {
+   "id": "r6b",
+   "r": 6,
+   "who": "Brazil",
+   "v": "host",
+   "text": "[dramatic] No! I'm the biggest party in South America! You can't kick out the party!",
+   "screen": "You can't kick out the PARTY 🇧🇷🎉"
+  },
+  {
+   "id": "r6c",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] I can. I did.",
+   "screen": "I can. I did."
+  },
+  {
+   "id": "r6d",
+   "r": 6,
+   "who": "Finland",
+   "v": "grump",
+   "text": "[flat] Out. Fine. [pause] Sauna.",
+   "screen": "Out. Fine. Sauna 🧖"
+  },
+  {
+   "id": "r6e",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Ten more out. Peru and Rwanda, nobody left next to you. 39 left.",
+   "screen": "10 out. Peru and Rwanda lose their neighbours. 39 left."
+  },
+  {
+   "id": "r7a",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule seven. Poorer than all your remaining neighbours? Out.",
+   "screen": "Rule 7: Poorer than ALL your neighbours left? Out."
+  },
+  {
+   "id": "r7b",
+   "r": 7,
+   "who": "India",
+   "v": "genie",
+   "text": "[shocked] Me?! 1.4 billion people... and my last neighbours are China and Bhutan. Unfair!",
+   "screen": "My last neighbours are China and Bhutan. Unfair!"
+  },
+  {
+   "id": "r7c",
+   "r": 7,
+   "who": "Bangladesh",
+   "v": "dude",
+   "text": "[laughing] ONE DOLLAR, my friend! Rules are rules!",
+   "screen": "ONE DOLLAR, my friend 😂"
+  },
+  {
+   "id": "r7d",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] 29 left. From now on, no more neighbours. Just plain numbers.",
+   "screen": "29 left. No more neighbours. Plain numbers now."
+  },
+  {
+   "id": "r8a",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule eight. Under five thousand dollars per person? Out.",
+   "screen": "Rule 8: Under $5,000 per person? Out."
+  },
+  {
+   "id": "r8b",
+   "r": 8,
+   "who": "Vietnam",
+   "v": "aussie",
+   "text": "[pleading] Four thousand seven hundred! So close! Can I borrow three hundred?",
+   "screen": "$4,717! Can I borrow $300?"
+  },
+  {
+   "id": "r8c",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] No.",
+   "screen": "No."
+  },
+  {
+   "id": "r9a",
+   "r": 9,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule nine. Over forty thousand dollars per person? Out.",
+   "screen": "Rule 9: Over $40,000 per person? Out."
+  },
+  {
+   "id": "r9b",
+   "r": 9,
+   "who": "France",
+   "v": "genie",
+   "text": "[offended] Excusez-moi?! Too rich?! This is the best day of my life and the worst!",
+   "screen": "Too rich?! Best day AND worst day 🥐"
+  },
+  {
+   "id": "r9c",
+   "r": 9,
+   "who": "Germany",
+   "v": "nerd",
+   "text": "[sighs] I followed every rule. Except this one.",
+   "screen": "I followed every rule. Except this one."
+  },
+  {
+   "id": "r9d",
+   "r": 9,
+   "who": "Italy",
+   "v": "host",
+   "text": "[dramatic] Forty thousand four hundred and thirty! Mamma mia, out by four hundred and thirty dollars!",
+   "screen": "Out by $430. Mamma mia 🍝"
+  },
+  {
+   "id": "r10a",
+   "r": 10,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule ten. Over twenty thousand? Out.",
+   "screen": "Rule 10: Over $20,000 per person? Out."
+  },
+  {
+   "id": "r10b",
+   "r": 10,
+   "who": "Poland",
+   "v": "dude",
+   "text": "[panicking] I worked SO hard to get rich and now it's a problem?!",
+   "screen": "I worked SO hard to get rich and NOW it's a problem?!"
+  },
+  {
+   "id": "r10c",
+   "r": 10,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Seven out. Eleven left.",
+   "screen": "7 out. 11 left."
+  },
+  {
+   "id": "r11a",
+   "r": 11,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule eleven. Under eight thousand? Out.",
+   "screen": "Rule 11: Under $8,000 per person? Out."
+  },
+  {
+   "id": "r11b",
+   "r": 11,
+   "who": "Turkmenistan",
+   "v": "grump",
+   "text": "[grumbling] I have gas. Lots of gas. [pause] Not that kind!",
+   "screen": "I have gas. Lots of gas. Not THAT kind 😤"
+  },
+  {
+   "id": "r11c",
+   "r": 11,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Eight left. Final round.",
+   "screen": "8 left. Final round."
+  },
+  {
+   "id": "f1",
+   "r": 12,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] The world average is about thirteen thousand seven hundred dollars per person. Closest to average... [pause] wins.",
+   "screen": "FINAL: closest to the world average ($13,717) wins."
+  },
+  {
+   "id": "f2",
+   "r": 12,
+   "who": "Russia",
+   "v": "grump",
+   "text": "[confident] Average? I am not average. I am... [pause] fourteen nine hundred. Hm.",
+   "screen": "I am NOT average. I'm... $14,962. Hm."
+  },
+  {
+   "id": "f3",
+   "r": 12,
+   "who": "China",
+   "v": "nerd",
+   "text": "[calculating] Thirteen thousand two hundred and ninety three. Four hundred twenty four away. I like my odds.",
+   "screen": "$13,293. Only $424 away. I like my odds."
+  },
+  {
+   "id": "f4",
+   "r": 12,
+   "who": "Kazakhstan",
+   "v": "host",
+   "text": "[excited] Four hundred thirty eight away! China, you're beating me by FOURTEEN dollars?!",
+   "screen": "$438 away. China beats me by $14?!"
+  },
+  {
+   "id": "f5",
+   "r": 12,
+   "who": "Serbia",
+   "v": "dude",
+   "text": "[nervous] Um... thirteen thousand six hundred seventy eight. [pause] Is thirty nine dollars close?",
+   "screen": "Um... $13,678. Is $39 close?"
+  },
+  {
+   "id": "f6",
+   "r": 12,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Thirty nine dollars from the world average. [pause] Serbia. You are the most average country on Earth. Congratulations.",
+   "screen": "$39 from average. Serbia: the most average country on Earth 🏆"
+  },
+  {
+   "id": "f7",
+   "r": 12,
+   "who": "Serbia",
+   "v": "dude",
+   "text": "[overjoyed] I'm AVERAGE! Mom! I'm finally average!",
+   "screen": "I'm AVERAGE! Mom! 🇷🇸🎉"
+  },
+  {
+   "id": "f8",
+   "r": 12,
+   "who": "Wife",
+   "v": "jess",
+   "text": "[annoyed] The food is cold. And who is Serbia?",
+   "screen": "The food is cold. Who is Serbia?"
+  },
+  {
+   "id": "f9",
+   "r": 12,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Where did YOUR country go out? Tell me in the comments. [pause] I'm going to eat.",
+   "screen": "Where did YOUR country go out? Comments 👇"
+  }
+ ]
+}
