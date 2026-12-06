@@ -369,3 +369,21 @@ After each is public: set Related video to the long, post and pin its approved c
 ## Every finished video or task is saved here (Ahmed, 5 Dec 2026)
 - Standing instruction: whenever a video or a piece of work is finished, save it in this repo as the reference for next time: build scripts, source data, layout code, final exports or the video IDs/links, and short notes on what was decided.
 - Keep it small: notes + scripts + data + IDs. Do not commit the exported mp4s unless Ahmed asks; record the IDs and the local export names instead.
+
+## Rich-vs-neighbours group chat (built 6 Dec 2026, Remotion + ElevenLabs)
+- Long `RBmtu3CfqDQ`, 7:14, "Richer Than ALL Your Neighbours? You're OUT 💸 193 Countries Group Chat", scheduled Tue 8 Dec 22:00 Cairo.
+  Playlist Last Country Standing, AI field Yes, not for kids, no paid promotion, tags, end screen 7:04–7:14 (video + subscribe),
+  A/B thumbnail test (A: Luxembourg/USA/Switzerland "OUT!", B: "Kicked out for $1"), translations ar/es/fr/pt/hi.
+- Shorts (AI Yes, playlist, full episode link in description):
+  | Short | ID | Public |
+  |---|---|---|
+  | Bangladesh Got Kicked Out for ONE Dollar 😂 | `F6g5eSq2Fw8` | Tue 8 Dec 22:00 (same day as the long, Ahmed's rule) |
+  | No Land Neighbours? You're OUT 🏝️ | `dq4QE6uD85w` | Mon 14 Dec 17:00 |
+  | The MOST Average Country on Earth Is… 🏆 | `Ic6ZaKe2YGQ` | Tue 15 Dec 17:00 |
+- **Ahmed's rule (6 Dec): one Short goes public the same day as its long video**, to pull viewers to it.
+- Stack: data `rich_data.py` → `data/chat_rich/rounds.json`; script `data/chat_rich/script.json` (67 beats, 8 ElevenLabs voices,
+  one generation per beat in the web TTS page, ~3,000 credits); `rich_timeline.py` builds `timeline.json` + the audio mix
+  (voice + synthesized SFX + ducked "Number Funhouse" bed), master normalised to -14 LUFS; Remotion project `remotion_rich/`
+  (Theme A night chat, flag faces with eyes, reflowing grid, rule cards, final bar board). Render ~40 min on 2 cores.
+- Upload: files over 3.8 MB can't go through the Chrome tool — Ahmed drags them into Studio, Claude fills everything else.
+- After the long is public: Related video on each Short → the long; pinned comments only with Ahmed-approved text.
