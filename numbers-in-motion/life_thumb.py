@@ -36,6 +36,31 @@ def thumb_a(out):
     print("->", out)
 
 
+def thumb_a2(out):
+    img = gradient((8, 10, 22), (30, 12, 44)).convert("RGB")
+    glow = Image.new("RGB", (W, H), (0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    gd.ellipse([620, 20, 1260, 660], fill=(255, 30, 70))
+    glow = glow.filter(ImageFilter.GaussianBlur(120))
+    img = Image.fromarray(np.clip(np.array(img, dtype=int) + np.array(glow, dtype=int) * 0.55, 0, 255).astype("uint8"))
+    rnd = random.Random(3)
+    d = ImageDraw.Draw(img)
+    for _ in range(70):
+        x, y = rnd.randrange(W), rnd.randrange(H)
+        d.ellipse([x, y, x + 4, y + 4], fill=(70, 70, 110))
+    d.text((56, 30), "WORLD GROUP CHAT", font=DM(36, 800), fill=MINT)
+    outlined(d, (40, 78), "NOBODY", ANTON(126), WHITE, (0, 0, 0), 0)
+    outlined(d, (40, 196), "DIES BEFORE", ANTON(126), WHITE, (0, 0, 0), 0)
+    outlined(d, (40, 314), "75?", ANTON(160), RED, (0, 0, 0), 0)
+    face(img, "Kuwait", 330, 985, 315, ring=WHITE, glow=(255, 40, 80))
+    bubble(img, 70, 505, 730, 92, (36, 42, 66), tail="l", r=36)
+    d = ImageDraw.Draw(img)
+    d.text((100, 524), "The winner is not who you think.", font=DM(38, 800), fill=WHITE)
+    d.text((72, 622), "193 countries. 7 rules.", font=DM(34, 700), fill=(150, 168, 200))
+    img.save(out, quality=94)
+    print("->", out)
+
+
 def thumb_b(out):
     img = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(img)
@@ -63,4 +88,5 @@ def thumb_b(out):
 if __name__ == "__main__":
     os.makedirs("out/life", exist_ok=True)
     thumb_a("out/life/thumb_a.jpg")
+    thumb_a2("out/life/thumb_a_v2.jpg")
     thumb_b("out/life/thumb_b.jpg")
