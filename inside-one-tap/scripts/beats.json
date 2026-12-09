@@ -1,0 +1,52 @@
+[
+ {
+  "id": "b01",
+  "text": "You tap delete. The photo disappears. But here is the strange part. Nothing was actually erased. Your phone just stopped pointing at it. And it is still there, right now, waiting.",
+  "ins": "Hook. Fast, conspiratorial, then slow right down on 'still there, right now'. Tiny pause before 'But here is the strange part'."
+ },
+ {
+  "id": "b02",
+  "text": "A file is not a thing you can hold. It is an address. When you delete, the phone crosses out the address, and the bytes stay exactly where they were, on the chip, untouched.",
+  "ins": "Revealing a trick. Calm and clear on 'It is an address'. Quiet, almost whispered on 'untouched'."
+ },
+ {
+  "id": "b03",
+  "text": "That is why there is a bin. On iPhone, deleted photos sit in Recently Deleted for thirty days. Gmail keeps deleted mail in Trash for thirty days. Thirty days of gone that is not gone.",
+  "ins": "Bouncy and list-like on the two examples. Wry, playful disbelief on the last line."
+ },
+ {
+  "id": "b04",
+  "text": "On day thirty-one the phone removes the entry, and marks the space free. But free is not empty. The old bytes usually sit there until something new is written over them, in blocks, not one by one.",
+  "ins": "Matter-of-fact. Land 'But free is not empty' with a small dramatic pause. Clipped on 'in blocks, not one by one'."
+ },
+ {
+  "id": "b05",
+  "text": "What really finishes the job is the key. Every file on a modern phone is written encrypted, with its own key. Throw the key away, and the file becomes noise. That is how a wipe can be instant: they destroy the keys, not the bytes.",
+  "ins": "Build to the reveal. Bright and confident on 'the key'. Slow and satisfied on the final clause."
+ },
+ {
+  "id": "b06",
+  "text": "And your photo was never only here. It was also in iCloud, and on the phone in your bag. Delete it once, and Apple deletes it on every device signed in to your account. That part is real, and it works.",
+  "ins": "Warm, reassuring. Slight surprise on 'never only here'. Firm and clear on 'it works'."
+ },
+ {
+  "id": "b07",
+  "text": "Except the backups. A backup is a copy with its own life. WhatsApp says a deleted message cannot come back, unless you had backed it up. So the thing you deleted may still be sleeping in a copy you forgot about.",
+  "ins": "A pivot: dry and slightly ominous on 'Except the backups.' Slow, hushed on 'sleeping in a copy you forgot about'."
+ },
+ {
+  "id": "b08",
+  "text": "Messages are stranger, because there are two of you. WhatsApp lets you delete for everyone within two days. After that, you can only hide it on your side. Their screen keeps what it already received.",
+  "ins": "Curious and a little wry. Crisp on 'within two days'. Softer, slightly sorry on the last sentence."
+ },
+ {
+  "id": "b09",
+  "text": "Which gives us the rule behind all of this. Delete works on your copy. It cannot reach a copy someone else already made. A screenshot is a delete that never happens.",
+  "ins": "Settle down, slower and wiser here. Punchy on 'Delete works on your copy'. Land the last line flat and clean."
+ },
+ {
+  "id": "b10",
+  "text": "So. Gone from your eyes in one tap. Gone from the device in about a month. Gone from everywhere, never, not by you. Delete is a promise your phone can only keep in part. Subscribe, and catch the next tap.",
+  "ins": "Warm, confident recap. Count the three on your fingers. Big and friendly on the subscribe line."
+ }
+]

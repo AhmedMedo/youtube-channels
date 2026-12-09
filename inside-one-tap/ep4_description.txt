@@ -1,0 +1,26 @@
+Delete is not an eraser. It is a label.
+
+One tap and the photo is gone from your screen. On an iPhone it drops into Recently Deleted and sits there for thirty days; in Gmail, deleted mail waits in Trash for the same thirty days. After that the phone removes the entry and marks the space free, but free is not empty: the bytes stay in their cells until something new is written over them. What actually finishes a file is the key. Every file on a modern phone is written encrypted with its own key, so throwing the key away turns the file into noise, and that is how a wipe can be instant.
+
+Then there are the copies you do not control: iCloud deleting the photo on every device you are signed in to, a backup that never heard about your delete, the other side of a chat, and a screenshot taken before you changed your mind.
+
+Chapters
+0:00 One tap
+0:17 A file is an address
+0:30 The bin
+0:46 Free is not empty
+1:03 The key
+1:22 It was never only here
+1:37 The backups
+1:54 Two sides of a message
+2:09 The rule
+2:23 Three kinds of gone
+
+Sources
+Apple: delete photos on iPhone (Recently Deleted, 30 days) - https://support.apple.com/en-us/104967
+Google: delete or recover Gmail messages (Trash, 30 days) - https://support.google.com/mail/answer/7401
+Apple Platform Security: Data Protection (per-file encryption keys) - https://support.apple.com/guide/security/data-protection-overview-secf6276da8a/web
+WhatsApp: how to delete messages (two days for everyone, backups) - https://faq.whatsapp.com/1370476507114859/
+Apple legal process guidelines (deleted content not retained once cleared) - https://www.apple.com/legal/privacy/law-enforcement-guidelines-us.pdf
+
+Narration: AI voice.
