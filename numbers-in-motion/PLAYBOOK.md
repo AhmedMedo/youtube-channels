@@ -394,3 +394,25 @@ After each is public: set Related video to the long, post and pin its approved c
   - dq4QE6uD85w (islands): "Does YOUR country have a land neighbour? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
   - Ic6ZaKe2YGQ (most average): "Is YOUR country richer or poorer than average? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"
 - **Full how-to for this new method (data → script → ElevenLabs → Remotion → upload): `CHAT_REMOTION_METHOD.md`.**
+
+## Life-expectancy group chat (built 9 Dec 2026, Remotion + ElevenLabs)
+- Long `438hImH3Nq0`, 6:04, "Nobody Dies Before 75: 193 Countries, One Bar That Keeps Rising", scheduled Thu 10 Dec 2026 22:00 Cairo.
+  Playlist Last Country Standing, not for kids, no paid promotion, tags, end screen to `RBmtu3CfqDQ` + Subscribe, A/B test NOT enabled,
+  thumbnail `thumb_a_globe.jpg` (globe, no winner reveal; `thumb_a_flag.jpg` kept as the spare).
+- Rule: the launch thumbnail must not name the winning country. A version that spoiled the winner was rejected.
+- Upload master: Studio's browser upload caps at 25 MiB (26,214,400 B), so the 1080p upload copy is `master_upload_1080p.mp4`, 25,842,674 B.
+  The full-quality archive render stays `long_1080p.mp4`, 45,782,088 B. Tell Ahmed plainly that the upload copy is compressed.
+- Shorts (all 1080x1920, playlist, full episode link in the description):
+  | Short | ID | Public |
+  |---|---|---|
+  | Britain and Portugal knocked out. Round 3. | `jv9yafgYi0s` | Mon 14 Dec 17:00 |
+  | The longest-living country does NOT win this | `xwTI4W0fQAk` | Thu 17 Dec 17:00 |
+  | China and the US both out before Kuwait | `u4NDWgvg8Ww` | Fri 18 Dec 17:00 |
+- **Translations method (the channel has no per-language fields in Studio):** the five languages go into the description body,
+  below the English text, one block per language: a separator line with the language name, the translated title, then the
+  translated description. Same on the long and on every Short. `desc_blocks.py` builds the four description files from
+  `metadata.json` + the English text; keep every description under YouTube's 5,000-character limit (the long lands at ~3,628).
+- Shorts slot of the day is **17:00 Cairo**.
+- Stack: data `life_data.py` (World Bank SP.DYN.LE00.IN, 1960 and 2024, 193 UN members) → `data/chat_life/`; timeline and audio mix
+  `life_timeline.py`; thumbnails `life_thumb.py`; Remotion project `remotion_life/`.
+- Pinned comments for this episode are **pending Ahmed's yes**; nothing posts until he approves the exact words.

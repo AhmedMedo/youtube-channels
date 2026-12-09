@@ -3,11 +3,15 @@
 Three vertical Shorts, composed natively at 1080x1920 (layout V), no crop of the chat panel,
 sidebar or header. Each starts with a 3-second hook card burned in.
 
-| id | source range (long video) | length | hook (first 3 s) |
-|----|---------------------------|--------|------------------|
-| S1 | 1:17.4 - 1:59.6 | 42.2 s | Britain is OUT. Portugal is OUT. Round three. |
-| S2 | 4:36.2 - 5:58.8 | 82.6 s | Living longest does NOT win this game. |
-| S3 | 3:11.3 - 3:57.8 | 46.6 s | China and America both out. Before Kuwait. |
+| id | file | source range (long video) | length | size | hook (first 3 s) |
+|----|------|---------------------------|--------|------|------------------|
+| S1 | S1_final.mp4 | 1:17.4 - 1:59.6 | 42.23 s | 5.0 MiB (5,225,030 B) | Britain is OUT. Portugal is OUT. Round three. |
+| S2 | S2_final.mp4 | 4:36.2 - 5:58.8 | 82.57 s | 5.2 MiB (5,477,183 B) | Living longest does NOT win this game. |
+| S3 | S3_final.mp4 | 3:11.3 - 3:57.8 | 46.56 s | 4.2 MiB (4,403,717 B) | China and America both out. Before Kuwait. |
+
+All three are 1080x1920, 30 fps, H.264 with the audio sliced from the same -14 LUFS master,
+frame-checked at phone size (hook card, mid-roll chat panel, end board): nothing cropped,
+chat header and country grid intact, type readable.
 
 ## Titles (pick one per Short, all under 60 chars)
 
