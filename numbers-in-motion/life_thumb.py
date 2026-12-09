@@ -36,7 +36,33 @@ def thumb_a(out):
     print("->", out)
 
 
-def thumb_a2(out):
+def globe_face(img, D, cx, cy, ring=WHITE, glow=None):
+    S = int(D * 1.6)
+    lay = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    c = S / 2
+    if glow:
+        g = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(g)
+        gd.ellipse([c - D / 2 - 30, c - D / 2 - 30, c + D / 2 + 30, c + D / 2 + 30], fill=glow + (200,))
+        g = g.filter(ImageFilter.GaussianBlur(34))
+        lay.alpha_composite(g)
+        d = ImageDraw.Draw(lay)
+    rw = max(8, D // 22)
+    d.ellipse([c - D / 2 - rw, c - D / 2 - rw, c + D / 2 + rw, c + D / 2 + rw], fill=ring + (255,))
+    d.ellipse([c - D / 2, c - D / 2, c + D / 2, c + D / 2], fill=(245, 193, 58, 255))
+    r = D / 2 * 0.70
+    gold = (245, 193, 58, 255)
+    navy = (16, 26, 44, 255)
+    d.ellipse([c - r, c - r, c + r, c + r], fill=navy)
+    lw = max(5, D // 34)
+    d.ellipse([c - r, c - r * 0.38, c + r, c + r * 0.38], outline=gold, width=lw)
+    d.ellipse([c - r * 0.42, c - r, c + r * 0.42, c + r], outline=gold, width=lw)
+    d.line([(c - r, c), (c + r, c)], fill=gold, width=lw)
+    img.paste(lay, (int(cx - S / 2), int(cy - S / 2)), lay)
+
+
+def thumb_a2(out, globe=False):
     img = gradient((8, 10, 22), (30, 12, 44)).convert("RGB")
     glow = Image.new("RGB", (W, H), (0, 0, 0))
     gd = ImageDraw.Draw(glow)
@@ -47,12 +73,17 @@ def thumb_a2(out):
     d = ImageDraw.Draw(img)
     for _ in range(70):
         x, y = rnd.randrange(W), rnd.randrange(H)
+        if y > 560 and x < 640:
+            continue
         d.ellipse([x, y, x + 4, y + 4], fill=(70, 70, 110))
     d.text((56, 30), "WORLD GROUP CHAT", font=DM(36, 800), fill=MINT)
     outlined(d, (40, 78), "NOBODY", ANTON(126), WHITE, (0, 0, 0), 0)
     outlined(d, (40, 196), "DIES BEFORE", ANTON(126), WHITE, (0, 0, 0), 0)
     outlined(d, (40, 314), "75?", ANTON(160), RED, (0, 0, 0), 0)
-    face(img, "Kuwait", 330, 985, 315, ring=WHITE, glow=(255, 40, 80))
+    if globe:
+        globe_face(img, 330, 985, 315, ring=WHITE, glow=(255, 40, 80))
+    else:
+        face(img, "Kuwait", 330, 985, 315, ring=WHITE, glow=(255, 40, 80))
     bubble(img, 70, 505, 730, 92, (36, 42, 66), tail="l", r=36)
     d = ImageDraw.Draw(img)
     d.text((100, 524), "The winner is not who you think.", font=DM(38, 800), fill=WHITE)
@@ -89,4 +120,6 @@ if __name__ == "__main__":
     os.makedirs("out/life", exist_ok=True)
     thumb_a("out/life/thumb_a.jpg")
     thumb_a2("out/life/thumb_a_v2.jpg")
+    thumb_a2("out/life/thumb_a_flag.jpg", globe=False)
+    thumb_a2("out/life/thumb_a_globe.jpg", globe=True)
     thumb_b("out/life/thumb_b.jpg")
