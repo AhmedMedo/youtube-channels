@@ -1,0 +1,446 @@
+{
+ "voices": {
+  "Admin": "Philip - Quiet Authority",
+  "dude": "Little Dude II - Cartoon Character",
+  "genie": "Genie - Hilarious Sidekick",
+  "nerd": "Alan Ace - Nerdy Anime Cartoon Character",
+  "grump": "Wendell - Grizzley troll character",
+  "host": "Odom - Upbeat, Energetic, Playful",
+  "aussie": "Milly - Cheerful Aussie Character",
+  "jess": "Jessica - Playful, Bright, Warm"
+ },
+ "beats": [
+  {
+   "id": "i1",
+   "r": -1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Welcome to the World Group Chat. One hundred and ninety-three countries. [pause] Today's topic: how long you live.",
+   "screen": "Welcome. 193 countries. Today's topic: how long you live ⏳"
+  },
+  {
+   "id": "i2",
+   "r": -1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] The bar goes up every round. Fall below it, you are out. [pause] And the final rule is not the one you are expecting.",
+   "screen": "The bar goes up every round. And the final rule is not what you think."
+  },
+  {
+   "id": "i3",
+   "r": -1,
+   "who": "United States",
+   "v": "host",
+   "text": "[excited] Easy. I spend more on healthcare than anyone on Earth. I win.",
+   "screen": "Easy. I spend more on healthcare than anyone 🌍"
+  },
+  {
+   "id": "i4",
+   "r": -1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Noted. [pause] Everybody remember that he said that.",
+   "screen": "Noted. Everyone remember he said that."
+  },
+  {
+   "id": "r1a",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule one. Nobody under sixty. [pause] Six of you are already out.",
+   "screen": "Rule 1: Nobody under 60. Out."
+  },
+  {
+   "id": "r1b",
+   "r": 0,
+   "who": "Nigeria",
+   "v": "dude",
+   "text": "[defensive] Fifty-four point six. That is not a score. That is a warning.",
+   "screen": "54.6. That's not a score, that's a warning."
+  },
+  {
+   "id": "r1c",
+   "r": 0,
+   "who": "Chad",
+   "v": "jess",
+   "text": "[calm] In 1960 I was thirty-nine. I have added sixteen years since. [pause] That is not nothing.",
+   "screen": "In 1960 I was 39. I've added 16 since. That's not nothing."
+  },
+  {
+   "id": "r1d",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] It is not nothing. [pause] It is also not sixty.",
+   "screen": "It's not nothing. It's also not sixty."
+  },
+  {
+   "id": "r2a",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule two. Nobody under sixty-five. [pause] Twenty-one of you, gone.",
+   "screen": "Rule 2: Nobody under 65. Out."
+  },
+  {
+   "id": "r2b",
+   "r": 1,
+   "who": "Kenya",
+   "v": "dude",
+   "text": "[sighs] Sixty-three point eight. One point two years short.",
+   "screen": "63.8. One point two years short."
+  },
+  {
+   "id": "r2c",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] One point two. [pause] That is a whole childhood. Out.",
+   "screen": "One point two is a whole childhood. Out."
+  },
+  {
+   "id": "r3a",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule three. Remember the money chat? [pause] Your neighbours are back.",
+   "screen": "Rule 3: Shorter-lived than ALL your neighbours? Out."
+  },
+  {
+   "id": "r3b",
+   "r": 2,
+   "who": "United Kingdom",
+   "v": "grump",
+   "text": "[outraged] Eighty-one point four. That is a good number. That is a serious number.",
+   "screen": "81.4. That's a serious number."
+  },
+  {
+   "id": "r3c",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] You have one neighbour. Ireland. Eighty-three. [pause] Goodbye, Britain.",
+   "screen": "One neighbour: Ireland, 83.0. Goodbye, Britain."
+  },
+  {
+   "id": "r3d",
+   "r": 2,
+   "who": "Portugal",
+   "v": "jess",
+   "text": "[stunned] Eighty-two point four! And I am out because of SPAIN?!",
+   "screen": "82.4?! And I'm out because of SPAIN?!"
+  },
+  {
+   "id": "r3e",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Spain is eighty-three point nine. [pause] Blame the border.",
+   "screen": "Spain: 83.9. Blame the border."
+  },
+  {
+   "id": "r3f",
+   "r": 2,
+   "who": "Morocco",
+   "v": "genie",
+   "text": "[confused] Seventy-five point five. In round three?!",
+   "screen": "75.5. In round three?!"
+  },
+  {
+   "id": "r3g",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Your neighbours are Spain and Algeria. [pause] Both higher. Both waving.",
+   "screen": "Neighbours: Spain 83.9, Algeria 76.5. Both waving"
+  },
+  {
+   "id": "r4a",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule four. Nobody under seventy. [pause] Twenty-two more.",
+   "screen": "Rule 4: Nobody under 70. Out."
+  },
+  {
+   "id": "r4b",
+   "r": 3,
+   "who": "Ghana",
+   "v": "dude",
+   "text": "[sighs] Sixty-five point seven. I was told the bar was sixty-five.",
+   "screen": "65.7. I was told the bar was sixty-five."
+  },
+  {
+   "id": "r4c",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] The bar moves. [pause] That is the bar's whole personality.",
+   "screen": "The bar moves. That's its whole personality."
+  },
+  {
+   "id": "r4d",
+   "r": 3,
+   "who": "Ethiopia",
+   "v": "genie",
+   "text": "[quiet] Sixty-seven point six. [pause] My grandparents were at thirty-nine.",
+   "screen": "67.6. My grandparents were at 39."
+  },
+  {
+   "id": "r4e",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Twenty-eight years in one lifetime. [pause] Still out.",
+   "screen": "28 years in one lifetime. Still out."
+  },
+  {
+   "id": "r5a",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule five. Nobody under seventy-five. [pause] This is where the famous ones fall.",
+   "screen": "Rule 5: Nobody under 75. Out."
+  },
+  {
+   "id": "r5b",
+   "r": 4,
+   "who": "India",
+   "v": "genie",
+   "text": "[shocked] Seventy-two point two?! There are one point four BILLION of us!",
+   "screen": "72.2?! There are 1.4 BILLION of us!"
+  },
+  {
+   "id": "r5c",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] One point four billion people. [pause] Two point eight years short. Out.",
+   "screen": "1.4 billion people. 2.8 years short. Out."
+  },
+  {
+   "id": "r5d",
+   "r": 4,
+   "who": "Russia",
+   "v": "grump",
+   "text": "[flat] Seventy-three point four. [pause] I have heard worse news this week.",
+   "screen": "73.4. I've heard worse news this week."
+  },
+  {
+   "id": "r5e",
+   "r": 4,
+   "who": "Vietnam",
+   "v": "dude",
+   "text": "[calm] Seventy-four point seven. [pause] Zero point three. That is the whole gap.",
+   "screen": "74.7. Zero point three from staying."
+  },
+  {
+   "id": "r5f",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Zero point three. [pause] The bar does not round.",
+   "screen": "Zero point three. The bar does not round."
+  },
+  {
+   "id": "r6a",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule six. Nobody under eighty. [pause] China. America. Both of you.",
+   "screen": "Rule 6: Nobody under 80. Out."
+  },
+  {
+   "id": "r6b",
+   "r": 5,
+   "who": "China",
+   "v": "nerd",
+   "text": "[calm] Seventy-eight point zero. In 1960 I was thirty-three point four. [pause] Forty-four point six years.",
+   "screen": "78.0. In 1960 I was 33.4. That's +44.6 years."
+  },
+  {
+   "id": "r6c",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Forty-four point six years. [pause] One point nine short. Out.",
+   "screen": "+44.6 years. 1.9 short. Out."
+  },
+  {
+   "id": "r6d",
+   "r": 5,
+   "who": "United States",
+   "v": "host",
+   "text": "[outraged] Seventy-eight point nine! I spend the MOST money on healthcare in the WORLD!",
+   "screen": "78.9! I spend the MOST on healthcare!"
+  },
+  {
+   "id": "r6e",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] And you are out before Kuwait. [pause] Sit down.",
+   "screen": "And you're out before Kuwait. Sit down."
+  },
+  {
+   "id": "r6f",
+   "r": 5,
+   "who": "Brazil",
+   "v": "genie",
+   "text": "[sad] Seventy-six. [pause] Football does not count here, does it.",
+   "screen": "76.0. Football doesn't count here, does it."
+  },
+  {
+   "id": "r6g",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] It does not. [pause] Thirty-nine of you left.",
+   "screen": "It does not. 39 left."
+  },
+  {
+   "id": "r7a",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Last rule. Nobody under eighty-four. [pause] This is the expensive end of the chat.",
+   "screen": "Rule 7: Nobody under 84. Out."
+  },
+  {
+   "id": "r7b",
+   "r": 6,
+   "who": "South Korea",
+   "v": "jess",
+   "text": "[shocked] Eighty-three point six! I gained thirty years since 1960!",
+   "screen": "83.6! I gained 30 years since 1960!"
+  },
+  {
+   "id": "r7c",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Thirty years. [pause] Zero point four short. Out.",
+   "screen": "30 years gained. 0.4 short. Out."
+  },
+  {
+   "id": "r7d",
+   "r": 6,
+   "who": "Germany",
+   "v": "grump",
+   "text": "[flat] Eighty point eight. [pause] Efficient. Not efficient enough.",
+   "screen": "80.8. Efficient. Not efficient enough."
+  },
+  {
+   "id": "r7e",
+   "r": 6,
+   "who": "Australia",
+   "v": "aussie",
+   "text": "[cheerful] Eighty-three point one! Surely that is... [pause] oh. Oh no.",
+   "screen": "83.1! Surely that's... oh no."
+  },
+  {
+   "id": "r7f",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Nine of you left. [pause] And nobody has won anything yet.",
+   "screen": "9 left. Nobody has won anything yet."
+  },
+  {
+   "id": "f1",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Final rule. Nobody wins for living longest. [pause] The country that GAINED the most years since 1960 wins.",
+   "screen": "FINAL: the most years gained since 1960 wins."
+  },
+  {
+   "id": "f2",
+   "r": 7,
+   "who": "Monaco",
+   "v": "aussie",
+   "text": "[smug] Eighty-six point five. The highest number in the chat. Hand it over.",
+   "screen": "86.5. Highest number here. Hand it over."
+  },
+  {
+   "id": "f3",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] You gained fourteen point six years since 1960. [pause] The world gained twenty-two point six.",
+   "screen": "You gained 14.6. The world gained 22.6."
+  },
+  {
+   "id": "f4",
+   "r": 7,
+   "who": "Oman",
+   "v": "genie",
+   "text": "[proud] Forty-four point eight years. The biggest jump on Earth. [pause] And I am watching from the lobby.",
+   "screen": "+44.8 years. Biggest jump on Earth. From the lobby."
+  },
+  {
+   "id": "f5",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Out at eighty point two. [pause] The game was never about the number.",
+   "screen": "Out at 80.2. The game was never about the number."
+  },
+  {
+   "id": "f6",
+   "r": 7,
+   "who": "Japan",
+   "v": "jess",
+   "text": "[quiet] Eighty-four. I gained sixteen. [pause] I thought that was a lot.",
+   "screen": "84.0. I gained 16. I thought that was a lot."
+  },
+  {
+   "id": "f7",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Kuwait. Fifty-nine point two in 1960. Eighty-four point six today.",
+   "screen": "Kuwait: 59.2 in 1960. 84.6 today."
+  },
+  {
+   "id": "f8",
+   "r": 7,
+   "who": "Kuwait",
+   "v": "dude",
+   "text": "[in disbelief] Twenty-five point four years. [pause] I did not buy a longer life. I built one.",
+   "screen": "+25.4 years. I didn't buy a longer life. I built one."
+  },
+  {
+   "id": "f9",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Most of this room spent more and gained less. [pause] Kuwait wins.",
+   "screen": "Most of the room spent more, gained less. Kuwait wins 🏆"
+  },
+  {
+   "id": "f10",
+   "r": 7,
+   "who": "Kuwait",
+   "v": "dude",
+   "text": "[overjoyed] Twenty-five years! [pause] I want that on a stamp.",
+   "screen": "25 years! I want that on a stamp 🎉"
+  },
+  {
+   "id": "f11",
+   "r": 7,
+   "who": "Wife",
+   "v": "jess",
+   "text": "[annoyed] The food is cold. And what is a Kuwait?",
+   "screen": "The food is cold. And what is a Kuwait?"
+  },
+  {
+   "id": "f12",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Where did YOUR country go out? Tell me in the comments. [pause] I am going to eat.",
+   "screen": "Where did YOUR country go out? Comments 👇"
+  }
+ ]
+}

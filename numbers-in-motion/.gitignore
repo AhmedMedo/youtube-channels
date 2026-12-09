@@ -1,0 +1,4 @@
+remotion_life/node_modules/
+remotion_life/out/
+out/life/*.mp4
+out/life/*.wav

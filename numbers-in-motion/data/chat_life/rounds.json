@@ -1,0 +1,2537 @@
+{
+ "world": 22.6,
+ "world_now": 73.5,
+ "le": {
+  "AFG": 66.3,
+  "AGO": 64.8,
+  "ALB": 79.8,
+  "AND": 84.2,
+  "ARE": 83.1,
+  "ARG": 77.5,
+  "ARM": 78.3,
+  "ATG": 77.8,
+  "AUS": 83.1,
+  "AUT": 82.0,
+  "AZE": 74.6,
+  "BDI": 63.8,
+  "BEL": 82.3,
+  "BEN": 61.0,
+  "BFA": 61.3,
+  "BGD": 74.9,
+  "BGR": 75.8,
+  "BHR": 81.4,
+  "BHS": 74.7,
+  "BIH": 78.0,
+  "BLR": 74.4,
+  "BLZ": 73.7,
+  "BOL": 68.7,
+  "BRA": 76.0,
+  "BRB": 76.3,
+  "BRN": 75.5,
+  "BTN": 73.3,
+  "BWA": 69.3,
+  "CAF": 57.7,
+  "CAN": 82.1,
+  "CHE": 84.4,
+  "CHL": 81.4,
+  "CHN": 78.0,
+  "CIV": 62.1,
+  "CMR": 64.0,
+  "COD": 62.1,
+  "COG": 66.0,
+  "COL": 77.9,
+  "COM": 67.0,
+  "CPV": 76.2,
+  "CRI": 81.0,
+  "CUB": 78.3,
+  "CYP": 81.8,
+  "CZE": 80.0,
+  "DEU": 80.8,
+  "DJI": 66.2,
+  "DMA": 71.3,
+  "DNK": 82.3,
+  "DOM": 73.9,
+  "DZA": 76.5,
+  "ECU": 77.6,
+  "EGY": 71.8,
+  "ERI": 68.9,
+  "ESP": 83.9,
+  "EST": 79.3,
+  "ETH": 67.6,
+  "FIN": 82.3,
+  "FJI": 67.5,
+  "FRA": 83.0,
+  "FSM": 67.4,
+  "GAB": 68.5,
+  "GBR": 81.4,
+  "GEO": 74.7,
+  "GHA": 65.7,
+  "GIN": 60.9,
+  "GMB": 66.1,
+  "GNB": 64.3,
+  "GNQ": 63.9,
+  "GRC": 81.8,
+  "GRD": 75.4,
+  "GTM": 72.7,
+  "GUY": 70.3,
+  "HND": 73.0,
+  "HRV": 78.9,
+  "HTI": 65.1,
+  "HUN": 76.7,
+  "IDN": 71.3,
+  "IND": 72.2,
+  "IRL": 83.0,
+  "IRN": 77.9,
+  "IRQ": 72.4,
+  "ISL": 82.8,
+  "ISR": 83.2,
+  "ITA": 84.0,
+  "JAM": 71.6,
+  "JOR": 78.0,
+  "JPN": 84.0,
+  "KAZ": 74.5,
+  "KEN": 63.8,
+  "KGZ": 72.4,
+  "KHM": 70.8,
+  "KIR": 66.6,
+  "KNA": 72.3,
+  "KOR": 83.6,
+  "KWT": 84.6,
+  "LAO": 69.2,
+  "LBN": 77.9,
+  "LBR": 62.3,
+  "LBY": 71.1,
+  "LCA": 72.8,
+  "LIE": 84.2,
+  "LKA": 77.7,
+  "LSO": 57.8,
+  "LTU": 77.2,
+  "LUX": 83.2,
+  "LVA": 76.4,
+  "MAR": 75.5,
+  "MCO": 86.5,
+  "MDA": 71.3,
+  "MDG": 63.8,
+  "MDV": 81.3,
+  "MEX": 75.3,
+  "MHL": 67.1,
+  "MKD": 76.6,
+  "MLI": 60.7,
+  "MLT": 83.0,
+  "MMR": 67.1,
+  "MNE": 77.9,
+  "MNG": 72.4,
+  "MOZ": 63.8,
+  "MRT": 68.7,
+  "MUS": 73.8,
+  "MWI": 67.6,
+  "MYS": 76.8,
+  "NAM": 67.5,
+  "NER": 61.4,
+  "NGA": 54.6,
+  "NIC": 75.1,
+  "NLD": 82.0,
+  "NOR": 83.2,
+  "NPL": 70.6,
+  "NRU": 62.3,
+  "NZL": 82.0,
+  "OMN": 80.2,
+  "PAK": 67.8,
+  "PAN": 79.8,
+  "PER": 77.9,
+  "PHL": 69.9,
+  "PLW": 69.4,
+  "PNG": 66.3,
+  "POL": 78.4,
+  "PRK": 73.7,
+  "PRT": 82.4,
+  "PRY": 74.0,
+  "QAT": 82.5,
+  "ROU": 76.5,
+  "RUS": 73.4,
+  "RWA": 68.0,
+  "SAU": 79.0,
+  "SDN": 66.5,
+  "SEN": 68.9,
+  "SGP": 83.3,
+  "SLB": 70.7,
+  "SLE": 62.0,
+  "SLV": 72.3,
+  "SMR": 85.8,
+  "SOM": 59.0,
+  "SRB": 76.0,
+  "SSD": 57.7,
+  "STP": 69.9,
+  "SUR": 73.8,
+  "SVK": 78.4,
+  "SVN": 82.3,
+  "SWE": 84.1,
+  "SWZ": 64.3,
+  "SYC": 76.3,
+  "SYR": 72.6,
+  "TCD": 55.2,
+  "TGO": 62.9,
+  "THA": 76.6,
+  "TJK": 71.9,
+  "TKM": 70.2,
+  "TLS": 67.9,
+  "TON": 73.1,
+  "TTO": 73.6,
+  "TUN": 76.7,
+  "TUR": 77.4,
+  "TUV": 67.3,
+  "TZA": 67.2,
+  "UGA": 68.5,
+  "UKR": 74.7,
+  "URY": 78.3,
+  "USA": 78.9,
+  "UZB": 72.5,
+  "VCT": 71.4,
+  "VEN": 72.7,
+  "VNM": 74.7,
+  "VUT": 71.7,
+  "WSM": 71.8,
+  "YEM": 69.4,
+  "ZAF": 66.3,
+  "ZMB": 66.5,
+  "ZWE": 63.1
+ },
+ "le1960": {
+  "AFG": 32.8,
+  "AGO": 37.9,
+  "ALB": 56.4,
+  "AND": 72.1,
+  "ARE": 50.7,
+  "ARG": 64.2,
+  "ARM": 59.1,
+  "ATG": 62.6,
+  "AUS": 70.8,
+  "AUT": 68.6,
+  "AZE": 50.9,
+  "BDI": 43.3,
+  "BEL": 69.7,
+  "BEN": 38.8,
+  "BFA": 36.1,
+  "BGD": 44.0,
+  "BGR": 69.2,
+  "BHR": 50.6,
+  "BHS": 62.5,
+  "BIH": 58.5,
+  "BLR": 69.3,
+  "BLZ": 57.4,
+  "BOL": 43.3,
+  "BRA": 53.2,
+  "BRB": 64.1,
+  "BRN": 58.7,
+  "BTN": 36.4,
+  "BWA": 51.2,
+  "CAF": 39.6,
+  "CAN": 71.1,
+  "CHE": 71.3,
+  "CHL": 57.2,
+  "CHN": 33.4,
+  "CIV": 37.2,
+  "CMR": 34.7,
+  "COD": 40.8,
+  "COG": 47.6,
+  "COL": 56.6,
+  "COM": 40.8,
+  "CPV": 48.7,
+  "CRI": 63.5,
+  "CUB": 63.3,
+  "CYP": 63.3,
+  "CZE": 70.3,
+  "DEU": 69.1,
+  "DJI": 43.4,
+  "DMA": 60.1,
+  "DNK": 72.2,
+  "DOM": 51.7,
+  "DZA": 40.8,
+  "ECU": 53.4,
+  "EGY": 44.4,
+  "ERI": 37.4,
+  "ESP": 69.1,
+  "EST": 68.7,
+  "ETH": 39.6,
+  "FIN": 68.8,
+  "FJI": 58.6,
+  "FRA": 69.9,
+  "FSM": 54.2,
+  "GAB": 46.4,
+  "GBR": 71.1,
+  "GEO": 61.3,
+  "GHA": 46.9,
+  "GIN": 36.6,
+  "GMB": 34.6,
+  "GNB": 37.6,
+  "GNQ": 42.7,
+  "GRC": 70.4,
+  "GRD": 63.1,
+  "GTM": 45.8,
+  "GUY": 57.5,
+  "HND": 47.1,
+  "HRV": 65.7,
+  "HTI": 43.4,
+  "HUN": 68.0,
+  "IDN": 46.8,
+  "IND": 45.6,
+  "IRL": 70.2,
+  "IRN": 43.3,
+  "IRQ": 51.5,
+  "ISL": 74.0,
+  "ISR": null,
+  "ITA": 69.1,
+  "JAM": 63.8,
+  "JOR": 52.7,
+  "JPN": 67.7,
+  "KAZ": 57.9,
+  "KEN": 48.5,
+  "KGZ": 55.0,
+  "KHM": 42.1,
+  "KIR": 48.0,
+  "KNA": 56.8,
+  "KOR": 53.8,
+  "KWT": 59.2,
+  "LAO": 41.0,
+  "LBN": 63.9,
+  "LBR": 38.1,
+  "LBY": 40.8,
+  "LCA": 57.9,
+  "LIE": 70.9,
+  "LKA": 60.6,
+  "LSO": 50.2,
+  "LTU": 69.8,
+  "LUX": 68.8,
+  "LVA": 69.8,
+  "MAR": 41.7,
+  "MCO": 71.9,
+  "MDA": 59.4,
+  "MDG": 43.3,
+  "MDV": 38.2,
+  "MEX": 53.6,
+  "MHL": 54.4,
+  "MKD": 60.5,
+  "MLI": 30.5,
+  "MLT": 68.3,
+  "MMR": 44.1,
+  "MNE": 65.5,
+  "MNG": 44.5,
+  "MOZ": 41.2,
+  "MRT": 43.6,
+  "MUS": 58.5,
+  "MWI": 35.0,
+  "MYS": 57.2,
+  "NAM": 48.5,
+  "NER": 36.2,
+  "NGA": 37.2,
+  "NIC": 46.4,
+  "NLD": 73.4,
+  "NOR": 73.5,
+  "NPL": 38.7,
+  "NRU": 57.9,
+  "NZL": 71.2,
+  "OMN": 35.4,
+  "PAK": 44.1,
+  "PAN": 60.3,
+  "PER": 50.6,
+  "PHL": 59.2,
+  "PLW": 54.9,
+  "PNG": 45.8,
+  "POL": 67.7,
+  "PRK": 55.8,
+  "PRT": 64.0,
+  "PRY": 60.2,
+  "QAT": 57.8,
+  "ROU": 65.9,
+  "RUS": 67.5,
+  "RWA": 47.0,
+  "SAU": 45.3,
+  "SDN": 49.6,
+  "SEN": 39.7,
+  "SGP": 65.6,
+  "SLB": 47.7,
+  "SLE": 33.1,
+  "SLV": 48.3,
+  "SMR": 73.2,
+  "SOM": 43.5,
+  "SRB": 65.6,
+  "SSD": 28.1,
+  "STP": 43.6,
+  "SUR": 56.6,
+  "SVK": 70.3,
+  "SVN": 69.0,
+  "SWE": 73.0,
+  "SWZ": 46.4,
+  "SYC": 60.5,
+  "SYR": 52.7,
+  "TCD": 39.2,
+  "TGO": 43.5,
+  "THA": 50.6,
+  "TJK": 52.5,
+  "TKM": 52.1,
+  "TLS": 32.4,
+  "TON": 58.3,
+  "TTO": 62.5,
+  "TUN": 44.0,
+  "TUR": 50.8,
+  "TUV": 48.3,
+  "TZA": 42.6,
+  "UGA": 45.6,
+  "UKR": 69.4,
+  "URY": 67.7,
+  "USA": 69.8,
+  "UZB": 56.5,
+  "VCT": 58.6,
+  "VEN": 58.4,
+  "VNM": 58.0,
+  "VUT": 49.8,
+  "WSM": 55.2,
+  "YEM": 33.5,
+  "ZAF": 52.6,
+  "ZMB": 50.6,
+  "ZWE": 53.5
+ },
+ "year": {
+  "AFG": 2024,
+  "AGO": 2024,
+  "ALB": 2024,
+  "AND": 2024,
+  "ARE": 2024,
+  "ARG": 2024,
+  "ARM": 2024,
+  "ATG": 2024,
+  "AUS": 2024,
+  "AUT": 2024,
+  "AZE": 2024,
+  "BDI": 2024,
+  "BEL": 2024,
+  "BEN": 2024,
+  "BFA": 2024,
+  "BGD": 2024,
+  "BGR": 2024,
+  "BHR": 2024,
+  "BHS": 2024,
+  "BIH": 2024,
+  "BLR": 2024,
+  "BLZ": 2024,
+  "BOL": 2024,
+  "BRA": 2024,
+  "BRB": 2024,
+  "BRN": 2024,
+  "BTN": 2024,
+  "BWA": 2024,
+  "CAF": 2024,
+  "CAN": 2024,
+  "CHE": 2024,
+  "CHL": 2024,
+  "CHN": 2024,
+  "CIV": 2024,
+  "CMR": 2024,
+  "COD": 2024,
+  "COG": 2024,
+  "COL": 2024,
+  "COM": 2024,
+  "CPV": 2024,
+  "CRI": 2024,
+  "CUB": 2024,
+  "CYP": 2024,
+  "CZE": 2024,
+  "DEU": 2024,
+  "DJI": 2024,
+  "DMA": 2024,
+  "DNK": 2024,
+  "DOM": 2024,
+  "DZA": 2024,
+  "ECU": 2024,
+  "EGY": 2024,
+  "ERI": 2024,
+  "ESP": 2024,
+  "EST": 2024,
+  "ETH": 2024,
+  "FIN": 2024,
+  "FJI": 2024,
+  "FRA": 2024,
+  "FSM": 2024,
+  "GAB": 2024,
+  "GBR": 2024,
+  "GEO": 2024,
+  "GHA": 2024,
+  "GIN": 2024,
+  "GMB": 2024,
+  "GNB": 2024,
+  "GNQ": 2024,
+  "GRC": 2024,
+  "GRD": 2024,
+  "GTM": 2024,
+  "GUY": 2024,
+  "HND": 2024,
+  "HRV": 2024,
+  "HTI": 2024,
+  "HUN": 2024,
+  "IDN": 2024,
+  "IND": 2024,
+  "IRL": 2024,
+  "IRN": 2024,
+  "IRQ": 2024,
+  "ISL": 2024,
+  "ISR": 2024,
+  "ITA": 2024,
+  "JAM": 2024,
+  "JOR": 2024,
+  "JPN": 2024,
+  "KAZ": 2024,
+  "KEN": 2024,
+  "KGZ": 2024,
+  "KHM": 2024,
+  "KIR": 2024,
+  "KNA": 2024,
+  "KOR": 2024,
+  "KWT": 2024,
+  "LAO": 2024,
+  "LBN": 2024,
+  "LBR": 2024,
+  "LBY": 2024,
+  "LCA": 2024,
+  "LIE": 2024,
+  "LKA": 2024,
+  "LSO": 2024,
+  "LTU": 2024,
+  "LUX": 2024,
+  "LVA": 2024,
+  "MAR": 2024,
+  "MCO": 2024,
+  "MDA": 2024,
+  "MDG": 2024,
+  "MDV": 2024,
+  "MEX": 2024,
+  "MHL": 2024,
+  "MKD": 2024,
+  "MLI": 2024,
+  "MLT": 2024,
+  "MMR": 2024,
+  "MNE": 2024,
+  "MNG": 2024,
+  "MOZ": 2024,
+  "MRT": 2024,
+  "MUS": 2024,
+  "MWI": 2024,
+  "MYS": 2024,
+  "NAM": 2024,
+  "NER": 2024,
+  "NGA": 2024,
+  "NIC": 2024,
+  "NLD": 2024,
+  "NOR": 2024,
+  "NPL": 2024,
+  "NRU": 2024,
+  "NZL": 2024,
+  "OMN": 2024,
+  "PAK": 2024,
+  "PAN": 2024,
+  "PER": 2024,
+  "PHL": 2024,
+  "PLW": 2024,
+  "PNG": 2024,
+  "POL": 2024,
+  "PRK": 2024,
+  "PRT": 2024,
+  "PRY": 2024,
+  "QAT": 2024,
+  "ROU": 2024,
+  "RUS": 2024,
+  "RWA": 2024,
+  "SAU": 2024,
+  "SDN": 2024,
+  "SEN": 2024,
+  "SGP": 2024,
+  "SLB": 2024,
+  "SLE": 2024,
+  "SLV": 2024,
+  "SMR": 2024,
+  "SOM": 2024,
+  "SRB": 2024,
+  "SSD": 2024,
+  "STP": 2024,
+  "SUR": 2024,
+  "SVK": 2024,
+  "SVN": 2024,
+  "SWE": 2024,
+  "SWZ": 2024,
+  "SYC": 2024,
+  "SYR": 2024,
+  "TCD": 2024,
+  "TGO": 2024,
+  "THA": 2024,
+  "TJK": 2024,
+  "TKM": 2024,
+  "TLS": 2024,
+  "TON": 2024,
+  "TTO": 2024,
+  "TUN": 2024,
+  "TUR": 2024,
+  "TUV": 2024,
+  "TZA": 2024,
+  "UGA": 2024,
+  "UKR": 2024,
+  "URY": 2024,
+  "USA": 2024,
+  "UZB": 2024,
+  "VCT": 2024,
+  "VEN": 2024,
+  "VNM": 2024,
+  "VUT": 2024,
+  "WSM": 2024,
+  "YEM": 2024,
+  "ZAF": 2024,
+  "ZMB": 2024,
+  "ZWE": 2024
+ },
+ "name": {
+  "AFG": "Afghanistan",
+  "AGO": "Angola",
+  "ALB": "Albania",
+  "AND": "Andorra",
+  "ARE": "United Arab Emirates",
+  "ARG": "Argentina",
+  "ARM": "Armenia",
+  "ATG": "Antigua and Barbuda",
+  "AUS": "Australia",
+  "AUT": "Austria",
+  "AZE": "Azerbaijan",
+  "BDI": "Burundi",
+  "BEL": "Belgium",
+  "BEN": "Benin",
+  "BFA": "Burkina Faso",
+  "BGD": "Bangladesh",
+  "BGR": "Bulgaria",
+  "BHR": "Bahrain",
+  "BHS": "Bahamas",
+  "BIH": "Bosnia and Herzegovina",
+  "BLR": "Belarus",
+  "BLZ": "Belize",
+  "BOL": "Bolivia",
+  "BRA": "Brazil",
+  "BRB": "Barbados",
+  "BRN": "Brunei",
+  "BTN": "Bhutan",
+  "BWA": "Botswana",
+  "CAF": "Central African Republic",
+  "CAN": "Canada",
+  "CHE": "Switzerland",
+  "CHL": "Chile",
+  "CHN": "China",
+  "CIV": "Ivory Coast",
+  "CMR": "Cameroon",
+  "COD": "DR Congo",
+  "COG": "Congo",
+  "COL": "Colombia",
+  "COM": "Comoros",
+  "CPV": "Cape Verde",
+  "CRI": "Costa Rica",
+  "CUB": "Cuba",
+  "CYP": "Cyprus",
+  "CZE": "Czechia",
+  "DEU": "Germany",
+  "DJI": "Djibouti",
+  "DMA": "Dominica",
+  "DNK": "Denmark",
+  "DOM": "Dominican Republic",
+  "DZA": "Algeria",
+  "ECU": "Ecuador",
+  "EGY": "Egypt",
+  "ERI": "Eritrea",
+  "ESP": "Spain",
+  "EST": "Estonia",
+  "ETH": "Ethiopia",
+  "FIN": "Finland",
+  "FJI": "Fiji",
+  "FRA": "France",
+  "FSM": "Micronesia",
+  "GAB": "Gabon",
+  "GBR": "United Kingdom",
+  "GEO": "Georgia",
+  "GHA": "Ghana",
+  "GIN": "Guinea",
+  "GMB": "Gambia",
+  "GNB": "Guinea-Bissau",
+  "GNQ": "Equatorial Guinea",
+  "GRC": "Greece",
+  "GRD": "Grenada",
+  "GTM": "Guatemala",
+  "GUY": "Guyana",
+  "HND": "Honduras",
+  "HRV": "Croatia",
+  "HTI": "Haiti",
+  "HUN": "Hungary",
+  "IDN": "Indonesia",
+  "IND": "India",
+  "IRL": "Ireland",
+  "IRN": "Iran",
+  "IRQ": "Iraq",
+  "ISL": "Iceland",
+  "ISR": "Israel",
+  "ITA": "Italy",
+  "JAM": "Jamaica",
+  "JOR": "Jordan",
+  "JPN": "Japan",
+  "KAZ": "Kazakhstan",
+  "KEN": "Kenya",
+  "KGZ": "Kyrgyzstan",
+  "KHM": "Cambodia",
+  "KIR": "Kiribati",
+  "KNA": "Saint Kitts and Nevis",
+  "KOR": "South Korea",
+  "KWT": "Kuwait",
+  "LAO": "Laos",
+  "LBN": "Lebanon",
+  "LBR": "Liberia",
+  "LBY": "Libya",
+  "LCA": "Saint Lucia",
+  "LIE": "Liechtenstein",
+  "LKA": "Sri Lanka",
+  "LSO": "Lesotho",
+  "LTU": "Lithuania",
+  "LUX": "Luxembourg",
+  "LVA": "Latvia",
+  "MAR": "Morocco",
+  "MCO": "Monaco",
+  "MDA": "Moldova",
+  "MDG": "Madagascar",
+  "MDV": "Maldives",
+  "MEX": "Mexico",
+  "MHL": "Marshall Islands",
+  "MKD": "North Macedonia",
+  "MLI": "Mali",
+  "MLT": "Malta",
+  "MMR": "Myanmar",
+  "MNE": "Montenegro",
+  "MNG": "Mongolia",
+  "MOZ": "Mozambique",
+  "MRT": "Mauritania",
+  "MUS": "Mauritius",
+  "MWI": "Malawi",
+  "MYS": "Malaysia",
+  "NAM": "Namibia",
+  "NER": "Niger",
+  "NGA": "Nigeria",
+  "NIC": "Nicaragua",
+  "NLD": "Netherlands",
+  "NOR": "Norway",
+  "NPL": "Nepal",
+  "NRU": "Nauru",
+  "NZL": "New Zealand",
+  "OMN": "Oman",
+  "PAK": "Pakistan",
+  "PAN": "Panama",
+  "PER": "Peru",
+  "PHL": "Philippines",
+  "PLW": "Palau",
+  "PNG": "Papua New Guinea",
+  "POL": "Poland",
+  "PRK": "North Korea",
+  "PRT": "Portugal",
+  "PRY": "Paraguay",
+  "QAT": "Qatar",
+  "ROU": "Romania",
+  "RUS": "Russia",
+  "RWA": "Rwanda",
+  "SAU": "Saudi Arabia",
+  "SDN": "Sudan",
+  "SEN": "Senegal",
+  "SGP": "Singapore",
+  "SLB": "Solomon Islands",
+  "SLE": "Sierra Leone",
+  "SLV": "El Salvador",
+  "SMR": "San Marino",
+  "SOM": "Somalia",
+  "SRB": "Serbia",
+  "SSD": "South Sudan",
+  "STP": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+  "SUR": "Suriname",
+  "SVK": "Slovakia",
+  "SVN": "Slovenia",
+  "SWE": "Sweden",
+  "SWZ": "Eswatini",
+  "SYC": "Seychelles",
+  "SYR": "Syria",
+  "TCD": "Chad",
+  "TGO": "Togo",
+  "THA": "Thailand",
+  "TJK": "Tajikistan",
+  "TKM": "Turkmenistan",
+  "TLS": "Timor-Leste",
+  "TON": "Tonga",
+  "TTO": "Trinidad and Tobago",
+  "TUN": "Tunisia",
+  "TUR": "T\u00fcrkiye",
+  "TUV": "Tuvalu",
+  "TZA": "Tanzania",
+  "UGA": "Uganda",
+  "UKR": "Ukraine",
+  "URY": "Uruguay",
+  "USA": "United States",
+  "UZB": "Uzbekistan",
+  "VCT": "Saint Vincent and the Grenadines",
+  "VEN": "Venezuela",
+  "VNM": "Vietnam",
+  "VUT": "Vanuatu",
+  "WSM": "Samoa",
+  "YEM": "Yemen",
+  "ZAF": "South Africa",
+  "ZMB": "Zambia",
+  "ZWE": "Zimbabwe"
+ },
+ "cca2": {
+  "AFG": "af",
+  "AGO": "ao",
+  "ALB": "al",
+  "AND": "ad",
+  "ARE": "ae",
+  "ARG": "ar",
+  "ARM": "am",
+  "ATG": "ag",
+  "AUS": "au",
+  "AUT": "at",
+  "AZE": "az",
+  "BDI": "bi",
+  "BEL": "be",
+  "BEN": "bj",
+  "BFA": "bf",
+  "BGD": "bd",
+  "BGR": "bg",
+  "BHR": "bh",
+  "BHS": "bs",
+  "BIH": "ba",
+  "BLR": "by",
+  "BLZ": "bz",
+  "BOL": "bo",
+  "BRA": "br",
+  "BRB": "bb",
+  "BRN": "bn",
+  "BTN": "bt",
+  "BWA": "bw",
+  "CAF": "cf",
+  "CAN": "ca",
+  "CHE": "ch",
+  "CHL": "cl",
+  "CHN": "cn",
+  "CIV": "ci",
+  "CMR": "cm",
+  "COD": "cd",
+  "COG": "cg",
+  "COL": "co",
+  "COM": "km",
+  "CPV": "cv",
+  "CRI": "cr",
+  "CUB": "cu",
+  "CYP": "cy",
+  "CZE": "cz",
+  "DEU": "de",
+  "DJI": "dj",
+  "DMA": "dm",
+  "DNK": "dk",
+  "DOM": "do",
+  "DZA": "dz",
+  "ECU": "ec",
+  "EGY": "eg",
+  "ERI": "er",
+  "ESP": "es",
+  "EST": "ee",
+  "ETH": "et",
+  "FIN": "fi",
+  "FJI": "fj",
+  "FRA": "fr",
+  "FSM": "fm",
+  "GAB": "ga",
+  "GBR": "gb",
+  "GEO": "ge",
+  "GHA": "gh",
+  "GIN": "gn",
+  "GMB": "gm",
+  "GNB": "gw",
+  "GNQ": "gq",
+  "GRC": "gr",
+  "GRD": "gd",
+  "GTM": "gt",
+  "GUY": "gy",
+  "HND": "hn",
+  "HRV": "hr",
+  "HTI": "ht",
+  "HUN": "hu",
+  "IDN": "id",
+  "IND": "in",
+  "IRL": "ie",
+  "IRN": "ir",
+  "IRQ": "iq",
+  "ISL": "is",
+  "ISR": "il",
+  "ITA": "it",
+  "JAM": "jm",
+  "JOR": "jo",
+  "JPN": "jp",
+  "KAZ": "kz",
+  "KEN": "ke",
+  "KGZ": "kg",
+  "KHM": "kh",
+  "KIR": "ki",
+  "KNA": "kn",
+  "KOR": "kr",
+  "KWT": "kw",
+  "LAO": "la",
+  "LBN": "lb",
+  "LBR": "lr",
+  "LBY": "ly",
+  "LCA": "lc",
+  "LIE": "li",
+  "LKA": "lk",
+  "LSO": "ls",
+  "LTU": "lt",
+  "LUX": "lu",
+  "LVA": "lv",
+  "MAR": "ma",
+  "MCO": "mc",
+  "MDA": "md",
+  "MDG": "mg",
+  "MDV": "mv",
+  "MEX": "mx",
+  "MHL": "mh",
+  "MKD": "mk",
+  "MLI": "ml",
+  "MLT": "mt",
+  "MMR": "mm",
+  "MNE": "me",
+  "MNG": "mn",
+  "MOZ": "mz",
+  "MRT": "mr",
+  "MUS": "mu",
+  "MWI": "mw",
+  "MYS": "my",
+  "NAM": "na",
+  "NER": "ne",
+  "NGA": "ng",
+  "NIC": "ni",
+  "NLD": "nl",
+  "NOR": "no",
+  "NPL": "np",
+  "NRU": "nr",
+  "NZL": "nz",
+  "OMN": "om",
+  "PAK": "pk",
+  "PAN": "pa",
+  "PER": "pe",
+  "PHL": "ph",
+  "PLW": "pw",
+  "PNG": "pg",
+  "POL": "pl",
+  "PRK": "kp",
+  "PRT": "pt",
+  "PRY": "py",
+  "QAT": "qa",
+  "ROU": "ro",
+  "RUS": "ru",
+  "RWA": "rw",
+  "SAU": "sa",
+  "SDN": "sd",
+  "SEN": "sn",
+  "SGP": "sg",
+  "SLB": "sb",
+  "SLE": "sl",
+  "SLV": "sv",
+  "SMR": "sm",
+  "SOM": "so",
+  "SRB": "rs",
+  "SSD": "ss",
+  "STP": "st",
+  "SUR": "sr",
+  "SVK": "sk",
+  "SVN": "si",
+  "SWE": "se",
+  "SWZ": "sz",
+  "SYC": "sc",
+  "SYR": "sy",
+  "TCD": "td",
+  "TGO": "tg",
+  "THA": "th",
+  "TJK": "tj",
+  "TKM": "tm",
+  "TLS": "tl",
+  "TON": "to",
+  "TTO": "tt",
+  "TUN": "tn",
+  "TUR": "tr",
+  "TUV": "tv",
+  "TZA": "tz",
+  "UGA": "ug",
+  "UKR": "ua",
+  "URY": "uy",
+  "USA": "us",
+  "UZB": "uz",
+  "VCT": "vc",
+  "VEN": "ve",
+  "VNM": "vn",
+  "VUT": "vu",
+  "WSM": "ws",
+  "YEM": "ye",
+  "ZAF": "za",
+  "ZMB": "zm",
+  "ZWE": "zw"
+ },
+ "nb": {
+  "AFG": [
+   "IRN",
+   "PAK",
+   "TKM",
+   "UZB",
+   "TJK",
+   "CHN"
+  ],
+  "AGO": [
+   "COG",
+   "COD",
+   "ZMB",
+   "NAM"
+  ],
+  "ALB": [
+   "MNE",
+   "GRC",
+   "MKD"
+  ],
+  "AND": [
+   "FRA",
+   "ESP"
+  ],
+  "ARE": [
+   "OMN",
+   "SAU"
+  ],
+  "ARG": [
+   "BOL",
+   "BRA",
+   "CHL",
+   "PRY",
+   "URY"
+  ],
+  "ARM": [
+   "AZE",
+   "GEO",
+   "IRN",
+   "TUR"
+  ],
+  "ATG": [],
+  "AUS": [],
+  "AUT": [
+   "CZE",
+   "DEU",
+   "HUN",
+   "ITA",
+   "LIE",
+   "SVK",
+   "SVN",
+   "CHE"
+  ],
+  "AZE": [
+   "ARM",
+   "GEO",
+   "IRN",
+   "RUS",
+   "TUR"
+  ],
+  "BDI": [
+   "COD",
+   "RWA",
+   "TZA"
+  ],
+  "BEL": [
+   "FRA",
+   "DEU",
+   "LUX",
+   "NLD"
+  ],
+  "BEN": [
+   "BFA",
+   "NER",
+   "NGA",
+   "TGO"
+  ],
+  "BFA": [
+   "BEN",
+   "CIV",
+   "GHA",
+   "MLI",
+   "NER",
+   "TGO"
+  ],
+  "BGD": [
+   "MMR",
+   "IND"
+  ],
+  "BGR": [
+   "GRC",
+   "MKD",
+   "ROU",
+   "SRB",
+   "TUR"
+  ],
+  "BHR": [],
+  "BHS": [],
+  "BIH": [
+   "HRV",
+   "MNE",
+   "SRB"
+  ],
+  "BLR": [
+   "LVA",
+   "LTU",
+   "POL",
+   "RUS",
+   "UKR"
+  ],
+  "BLZ": [
+   "GTM",
+   "MEX"
+  ],
+  "BOL": [
+   "ARG",
+   "BRA",
+   "CHL",
+   "PRY",
+   "PER"
+  ],
+  "BRA": [
+   "ARG",
+   "BOL",
+   "COL",
+   "GUY",
+   "PRY",
+   "PER",
+   "SUR",
+   "URY",
+   "VEN"
+  ],
+  "BRB": [],
+  "BRN": [
+   "MYS"
+  ],
+  "BTN": [
+   "CHN",
+   "IND"
+  ],
+  "BWA": [
+   "NAM",
+   "ZAF",
+   "ZMB",
+   "ZWE"
+  ],
+  "CAF": [
+   "CMR",
+   "TCD",
+   "COD",
+   "COG",
+   "SSD",
+   "SDN"
+  ],
+  "CAN": [
+   "USA"
+  ],
+  "CHE": [
+   "AUT",
+   "FRA",
+   "ITA",
+   "LIE",
+   "DEU"
+  ],
+  "CHL": [
+   "ARG",
+   "BOL",
+   "PER"
+  ],
+  "CHN": [
+   "AFG",
+   "BTN",
+   "MMR",
+   "IND",
+   "KAZ",
+   "NPL",
+   "PRK",
+   "KGZ",
+   "LAO",
+   "MNG",
+   "PAK",
+   "RUS",
+   "TJK",
+   "VNM"
+  ],
+  "CIV": [
+   "BFA",
+   "GHA",
+   "GIN",
+   "LBR",
+   "MLI"
+  ],
+  "CMR": [
+   "CAF",
+   "TCD",
+   "COG",
+   "GNQ",
+   "GAB",
+   "NGA"
+  ],
+  "COD": [
+   "AGO",
+   "BDI",
+   "CAF",
+   "COG",
+   "RWA",
+   "SSD",
+   "TZA",
+   "UGA",
+   "ZMB"
+  ],
+  "COG": [
+   "AGO",
+   "CMR",
+   "CAF",
+   "COD",
+   "GAB"
+  ],
+  "COL": [
+   "BRA",
+   "ECU",
+   "PAN",
+   "PER",
+   "VEN"
+  ],
+  "COM": [],
+  "CPV": [],
+  "CRI": [
+   "NIC",
+   "PAN"
+  ],
+  "CUB": [],
+  "CYP": [],
+  "CZE": [
+   "AUT",
+   "DEU",
+   "POL",
+   "SVK"
+  ],
+  "DEU": [
+   "AUT",
+   "BEL",
+   "CZE",
+   "DNK",
+   "FRA",
+   "LUX",
+   "NLD",
+   "POL",
+   "CHE"
+  ],
+  "DJI": [
+   "ERI",
+   "ETH",
+   "SOM"
+  ],
+  "DMA": [],
+  "DNK": [
+   "DEU"
+  ],
+  "DOM": [
+   "HTI"
+  ],
+  "DZA": [
+   "TUN",
+   "LBY",
+   "NER",
+   "MRT",
+   "MLI",
+   "MAR"
+  ],
+  "ECU": [
+   "COL",
+   "PER"
+  ],
+  "EGY": [
+   "ISR",
+   "LBY",
+   "SDN"
+  ],
+  "ERI": [
+   "DJI",
+   "ETH",
+   "SDN"
+  ],
+  "ESP": [
+   "AND",
+   "FRA",
+   "PRT",
+   "MAR"
+  ],
+  "EST": [
+   "LVA",
+   "RUS"
+  ],
+  "ETH": [
+   "DJI",
+   "ERI",
+   "KEN",
+   "SOM",
+   "SSD",
+   "SDN"
+  ],
+  "FIN": [
+   "NOR",
+   "SWE",
+   "RUS"
+  ],
+  "FJI": [],
+  "FRA": [
+   "AND",
+   "BEL",
+   "DEU",
+   "ITA",
+   "LUX",
+   "MCO",
+   "ESP",
+   "CHE"
+  ],
+  "FSM": [],
+  "GAB": [
+   "CMR",
+   "COG",
+   "GNQ"
+  ],
+  "GBR": [
+   "IRL"
+  ],
+  "GEO": [
+   "ARM",
+   "AZE",
+   "RUS",
+   "TUR"
+  ],
+  "GHA": [
+   "BFA",
+   "CIV",
+   "TGO"
+  ],
+  "GIN": [
+   "CIV",
+   "GNB",
+   "LBR",
+   "MLI",
+   "SEN",
+   "SLE"
+  ],
+  "GMB": [
+   "SEN"
+  ],
+  "GNB": [
+   "GIN",
+   "SEN"
+  ],
+  "GNQ": [
+   "CMR",
+   "GAB"
+  ],
+  "GRC": [
+   "ALB",
+   "BGR",
+   "TUR",
+   "MKD"
+  ],
+  "GRD": [],
+  "GTM": [
+   "BLZ",
+   "SLV",
+   "HND",
+   "MEX"
+  ],
+  "GUY": [
+   "BRA",
+   "SUR",
+   "VEN"
+  ],
+  "HND": [
+   "GTM",
+   "SLV",
+   "NIC"
+  ],
+  "HRV": [
+   "BIH",
+   "HUN",
+   "MNE",
+   "SRB",
+   "SVN"
+  ],
+  "HTI": [
+   "DOM"
+  ],
+  "HUN": [
+   "AUT",
+   "HRV",
+   "ROU",
+   "SRB",
+   "SVK",
+   "SVN",
+   "UKR"
+  ],
+  "IDN": [
+   "TLS",
+   "MYS",
+   "PNG"
+  ],
+  "IND": [
+   "BGD",
+   "BTN",
+   "MMR",
+   "CHN",
+   "NPL",
+   "PAK"
+  ],
+  "IRL": [
+   "GBR"
+  ],
+  "IRN": [
+   "AFG",
+   "ARM",
+   "AZE",
+   "IRQ",
+   "PAK",
+   "TUR",
+   "TKM"
+  ],
+  "IRQ": [
+   "IRN",
+   "JOR",
+   "KWT",
+   "SAU",
+   "SYR",
+   "TUR"
+  ],
+  "ISL": [],
+  "ISR": [
+   "EGY",
+   "JOR",
+   "LBN",
+   "SYR"
+  ],
+  "ITA": [
+   "AUT",
+   "FRA",
+   "SMR",
+   "SVN",
+   "CHE"
+  ],
+  "JAM": [],
+  "JOR": [
+   "IRQ",
+   "ISR",
+   "SAU",
+   "SYR"
+  ],
+  "JPN": [],
+  "KAZ": [
+   "CHN",
+   "KGZ",
+   "RUS",
+   "TKM",
+   "UZB"
+  ],
+  "KEN": [
+   "ETH",
+   "SOM",
+   "SSD",
+   "TZA",
+   "UGA"
+  ],
+  "KGZ": [
+   "CHN",
+   "KAZ",
+   "TJK",
+   "UZB"
+  ],
+  "KHM": [
+   "LAO",
+   "THA",
+   "VNM"
+  ],
+  "KIR": [],
+  "KNA": [],
+  "KOR": [
+   "PRK"
+  ],
+  "KWT": [
+   "IRQ",
+   "SAU"
+  ],
+  "LAO": [
+   "MMR",
+   "KHM",
+   "CHN",
+   "THA",
+   "VNM"
+  ],
+  "LBN": [
+   "ISR",
+   "SYR"
+  ],
+  "LBR": [
+   "GIN",
+   "CIV",
+   "SLE"
+  ],
+  "LBY": [
+   "DZA",
+   "TCD",
+   "EGY",
+   "NER",
+   "SDN",
+   "TUN"
+  ],
+  "LCA": [],
+  "LIE": [
+   "AUT",
+   "CHE"
+  ],
+  "LKA": [
+   "IND"
+  ],
+  "LSO": [
+   "ZAF"
+  ],
+  "LTU": [
+   "BLR",
+   "LVA",
+   "POL",
+   "RUS"
+  ],
+  "LUX": [
+   "BEL",
+   "FRA",
+   "DEU"
+  ],
+  "LVA": [
+   "BLR",
+   "EST",
+   "LTU",
+   "RUS"
+  ],
+  "MAR": [
+   "DZA",
+   "ESP"
+  ],
+  "MCO": [
+   "FRA"
+  ],
+  "MDA": [
+   "ROU",
+   "UKR"
+  ],
+  "MDG": [],
+  "MDV": [],
+  "MEX": [
+   "BLZ",
+   "GTM",
+   "USA"
+  ],
+  "MHL": [],
+  "MKD": [
+   "ALB",
+   "BGR",
+   "GRC",
+   "SRB"
+  ],
+  "MLI": [
+   "DZA",
+   "BFA",
+   "GIN",
+   "CIV",
+   "MRT",
+   "NER",
+   "SEN"
+  ],
+  "MLT": [],
+  "MMR": [
+   "BGD",
+   "CHN",
+   "IND",
+   "LAO",
+   "THA"
+  ],
+  "MNE": [
+   "ALB",
+   "BIH",
+   "HRV",
+   "SRB"
+  ],
+  "MNG": [
+   "CHN",
+   "RUS"
+  ],
+  "MOZ": [
+   "MWI",
+   "ZAF",
+   "SWZ",
+   "TZA",
+   "ZMB",
+   "ZWE"
+  ],
+  "MRT": [
+   "DZA",
+   "MLI",
+   "SEN"
+  ],
+  "MUS": [],
+  "MWI": [
+   "MOZ",
+   "TZA",
+   "ZMB"
+  ],
+  "MYS": [
+   "BRN",
+   "IDN",
+   "THA"
+  ],
+  "NAM": [
+   "AGO",
+   "BWA",
+   "ZAF",
+   "ZMB"
+  ],
+  "NER": [
+   "DZA",
+   "BEN",
+   "BFA",
+   "TCD",
+   "LBY",
+   "MLI",
+   "NGA"
+  ],
+  "NGA": [
+   "BEN",
+   "CMR",
+   "TCD",
+   "NER"
+  ],
+  "NIC": [
+   "CRI",
+   "HND"
+  ],
+  "NLD": [
+   "BEL",
+   "DEU"
+  ],
+  "NOR": [
+   "FIN",
+   "SWE",
+   "RUS"
+  ],
+  "NPL": [
+   "CHN",
+   "IND"
+  ],
+  "NRU": [],
+  "NZL": [],
+  "OMN": [
+   "SAU",
+   "ARE",
+   "YEM"
+  ],
+  "PAK": [
+   "AFG",
+   "CHN",
+   "IND",
+   "IRN"
+  ],
+  "PAN": [
+   "COL",
+   "CRI"
+  ],
+  "PER": [
+   "BOL",
+   "BRA",
+   "CHL",
+   "COL",
+   "ECU"
+  ],
+  "PHL": [],
+  "PLW": [],
+  "PNG": [
+   "IDN"
+  ],
+  "POL": [
+   "BLR",
+   "CZE",
+   "DEU",
+   "LTU",
+   "RUS",
+   "SVK",
+   "UKR"
+  ],
+  "PRK": [
+   "CHN",
+   "KOR",
+   "RUS"
+  ],
+  "PRT": [
+   "ESP"
+  ],
+  "PRY": [
+   "ARG",
+   "BOL",
+   "BRA"
+  ],
+  "QAT": [
+   "SAU"
+  ],
+  "ROU": [
+   "BGR",
+   "HUN",
+   "MDA",
+   "SRB",
+   "UKR"
+  ],
+  "RUS": [
+   "AZE",
+   "BLR",
+   "CHN",
+   "EST",
+   "FIN",
+   "GEO",
+   "KAZ",
+   "PRK",
+   "LVA",
+   "LTU",
+   "MNG",
+   "NOR",
+   "POL",
+   "UKR"
+  ],
+  "RWA": [
+   "BDI",
+   "COD",
+   "TZA",
+   "UGA"
+  ],
+  "SAU": [
+   "IRQ",
+   "JOR",
+   "KWT",
+   "OMN",
+   "QAT",
+   "ARE",
+   "YEM"
+  ],
+  "SDN": [
+   "CAF",
+   "TCD",
+   "EGY",
+   "ERI",
+   "ETH",
+   "LBY",
+   "SSD"
+  ],
+  "SEN": [
+   "GMB",
+   "GIN",
+   "GNB",
+   "MLI",
+   "MRT"
+  ],
+  "SGP": [],
+  "SLB": [],
+  "SLE": [
+   "GIN",
+   "LBR"
+  ],
+  "SLV": [
+   "GTM",
+   "HND"
+  ],
+  "SMR": [
+   "ITA"
+  ],
+  "SOM": [
+   "DJI",
+   "ETH",
+   "KEN"
+  ],
+  "SRB": [
+   "BIH",
+   "BGR",
+   "HRV",
+   "HUN",
+   "MKD",
+   "MNE",
+   "ROU"
+  ],
+  "SSD": [
+   "CAF",
+   "COD",
+   "ETH",
+   "KEN",
+   "SDN",
+   "UGA"
+  ],
+  "STP": [],
+  "SUR": [
+   "BRA",
+   "GUY"
+  ],
+  "SVK": [
+   "AUT",
+   "CZE",
+   "HUN",
+   "POL",
+   "UKR"
+  ],
+  "SVN": [
+   "AUT",
+   "HRV",
+   "ITA",
+   "HUN"
+  ],
+  "SWE": [
+   "FIN",
+   "NOR"
+  ],
+  "SWZ": [
+   "MOZ",
+   "ZAF"
+  ],
+  "SYC": [],
+  "SYR": [
+   "IRQ",
+   "ISR",
+   "JOR",
+   "LBN",
+   "TUR"
+  ],
+  "TCD": [
+   "CMR",
+   "CAF",
+   "LBY",
+   "NER",
+   "NGA",
+   "SDN"
+  ],
+  "TGO": [
+   "BEN",
+   "BFA",
+   "GHA"
+  ],
+  "THA": [
+   "MMR",
+   "KHM",
+   "LAO",
+   "MYS"
+  ],
+  "TJK": [
+   "AFG",
+   "CHN",
+   "KGZ",
+   "UZB"
+  ],
+  "TKM": [
+   "AFG",
+   "IRN",
+   "KAZ",
+   "UZB"
+  ],
+  "TLS": [
+   "IDN"
+  ],
+  "TON": [],
+  "TTO": [],
+  "TUN": [
+   "DZA",
+   "LBY"
+  ],
+  "TUR": [
+   "ARM",
+   "AZE",
+   "BGR",
+   "GEO",
+   "GRC",
+   "IRN",
+   "IRQ",
+   "SYR"
+  ],
+  "TUV": [],
+  "TZA": [
+   "BDI",
+   "COD",
+   "KEN",
+   "MWI",
+   "MOZ",
+   "RWA",
+   "UGA",
+   "ZMB"
+  ],
+  "UGA": [
+   "COD",
+   "KEN",
+   "RWA",
+   "SSD",
+   "TZA"
+  ],
+  "UKR": [
+   "BLR",
+   "HUN",
+   "MDA",
+   "POL",
+   "ROU",
+   "RUS",
+   "SVK"
+  ],
+  "URY": [
+   "ARG",
+   "BRA"
+  ],
+  "USA": [
+   "CAN",
+   "MEX"
+  ],
+  "UZB": [
+   "AFG",
+   "KAZ",
+   "KGZ",
+   "TJK",
+   "TKM"
+  ],
+  "VCT": [],
+  "VEN": [
+   "BRA",
+   "COL",
+   "GUY"
+  ],
+  "VNM": [
+   "KHM",
+   "CHN",
+   "LAO"
+  ],
+  "VUT": [],
+  "WSM": [],
+  "YEM": [
+   "OMN",
+   "SAU"
+  ],
+  "ZAF": [
+   "BWA",
+   "LSO",
+   "MOZ",
+   "NAM",
+   "SWZ",
+   "ZWE"
+  ],
+  "ZMB": [
+   "AGO",
+   "BWA",
+   "COD",
+   "MWI",
+   "MOZ",
+   "NAM",
+   "TZA",
+   "ZWE"
+  ],
+  "ZWE": [
+   "BWA",
+   "MOZ",
+   "ZAF",
+   "ZMB"
+  ]
+ },
+ "rounds": [
+  {
+   "rule": "Nobody under 60",
+   "out": [
+    "CAF",
+    "TCD",
+    "LSO",
+    "NGA",
+    "SOM",
+    "SSD"
+   ],
+   "lonely": [],
+   "before": 193,
+   "after": 187,
+   "detail": {}
+  },
+  {
+   "rule": "Nobody under 65",
+   "out": [
+    "AGO",
+    "BEN",
+    "BFA",
+    "BDI",
+    "CMR",
+    "COD",
+    "GNQ",
+    "SWZ",
+    "GIN",
+    "GNB",
+    "CIV",
+    "KEN",
+    "LBR",
+    "MDG",
+    "MLI",
+    "MOZ",
+    "NRU",
+    "NER",
+    "SLE",
+    "TGO",
+    "ZWE"
+   ],
+   "lonely": [],
+   "before": 187,
+   "after": 166,
+   "detail": {}
+  },
+  {
+   "rule": "Shorter-lived than ALL your neighbours",
+   "out": [
+    "AFG",
+    "BOL",
+    "BRN",
+    "BGR",
+    "COG",
+    "DJI",
+    "ECU",
+    "SLV",
+    "GMB",
+    "GUY",
+    "HTI",
+    "IRQ",
+    "MRT",
+    "MDA",
+    "MNG",
+    "MAR",
+    "MMR",
+    "NPL",
+    "PNG",
+    "PRT",
+    "ZAF",
+    "SDN",
+    "TLS",
+    "GBR",
+    "YEM",
+    "ZMB"
+   ],
+   "lonely": [],
+   "before": 166,
+   "after": 140,
+   "detail": {
+    "AFG": [
+     [
+      "IRN",
+      77.9
+     ],
+     [
+      "PAK",
+      67.8
+     ],
+     [
+      "TKM",
+      70.2
+     ],
+     [
+      "UZB",
+      72.5
+     ],
+     [
+      "TJK",
+      71.9
+     ],
+     [
+      "CHN",
+      78.0
+     ]
+    ],
+    "BGR": [
+     [
+      "GRC",
+      81.8
+     ],
+     [
+      "MKD",
+      76.6
+     ],
+     [
+      "ROU",
+      76.5
+     ],
+     [
+      "SRB",
+      76.0
+     ],
+     [
+      "TUR",
+      77.4
+     ]
+    ],
+    "BOL": [
+     [
+      "ARG",
+      77.5
+     ],
+     [
+      "BRA",
+      76.0
+     ],
+     [
+      "CHL",
+      81.4
+     ],
+     [
+      "PRY",
+      74.0
+     ],
+     [
+      "PER",
+      77.9
+     ]
+    ],
+    "BRN": [
+     [
+      "MYS",
+      76.8
+     ]
+    ],
+    "COG": [
+     [
+      "GAB",
+      68.5
+     ]
+    ],
+    "DJI": [
+     [
+      "ERI",
+      68.9
+     ],
+     [
+      "ETH",
+      67.6
+     ]
+    ],
+    "ECU": [
+     [
+      "COL",
+      77.9
+     ],
+     [
+      "PER",
+      77.9
+     ]
+    ],
+    "GBR": [
+     [
+      "IRL",
+      83.0
+     ]
+    ],
+    "GMB": [
+     [
+      "SEN",
+      68.9
+     ]
+    ],
+    "GUY": [
+     [
+      "BRA",
+      76.0
+     ],
+     [
+      "SUR",
+      73.8
+     ],
+     [
+      "VEN",
+      72.7
+     ]
+    ],
+    "HTI": [
+     [
+      "DOM",
+      73.9
+     ]
+    ],
+    "IRQ": [
+     [
+      "IRN",
+      77.9
+     ],
+     [
+      "JOR",
+      78.0
+     ],
+     [
+      "KWT",
+      84.6
+     ],
+     [
+      "SAU",
+      79.0
+     ],
+     [
+      "SYR",
+      72.6
+     ],
+     [
+      "TUR",
+      77.4
+     ]
+    ],
+    "MAR": [
+     [
+      "DZA",
+      76.5
+     ],
+     [
+      "ESP",
+      83.9
+     ]
+    ],
+    "MDA": [
+     [
+      "ROU",
+      76.5
+     ],
+     [
+      "UKR",
+      74.7
+     ]
+    ],
+    "MMR": [
+     [
+      "BGD",
+      74.9
+     ],
+     [
+      "CHN",
+      78.0
+     ],
+     [
+      "IND",
+      72.2
+     ],
+     [
+      "LAO",
+      69.2
+     ],
+     [
+      "THA",
+      76.6
+     ]
+    ],
+    "MNG": [
+     [
+      "CHN",
+      78.0
+     ],
+     [
+      "RUS",
+      73.4
+     ]
+    ],
+    "MRT": [
+     [
+      "DZA",
+      76.5
+     ],
+     [
+      "SEN",
+      68.9
+     ]
+    ],
+    "NPL": [
+     [
+      "CHN",
+      78.0
+     ],
+     [
+      "IND",
+      72.2
+     ]
+    ],
+    "PNG": [
+     [
+      "IDN",
+      71.3
+     ]
+    ],
+    "PRT": [
+     [
+      "ESP",
+      83.9
+     ]
+    ],
+    "SDN": [
+     [
+      "EGY",
+      71.8
+     ],
+     [
+      "ERI",
+      68.9
+     ],
+     [
+      "ETH",
+      67.6
+     ],
+     [
+      "LBY",
+      71.1
+     ]
+    ],
+    "SLV": [
+     [
+      "GTM",
+      72.7
+     ],
+     [
+      "HND",
+      73.0
+     ]
+    ],
+    "TLS": [
+     [
+      "IDN",
+      71.3
+     ]
+    ],
+    "YEM": [
+     [
+      "OMN",
+      80.2
+     ],
+     [
+      "SAU",
+      79.0
+     ]
+    ],
+    "ZAF": [
+     [
+      "BWA",
+      69.3
+     ],
+     [
+      "NAM",
+      67.5
+     ]
+    ],
+    "ZMB": [
+     [
+      "BWA",
+      69.3
+     ],
+     [
+      "MWI",
+      67.6
+     ],
+     [
+      "NAM",
+      67.5
+     ],
+     [
+      "TZA",
+      67.2
+     ]
+    ]
+   }
+  },
+  {
+   "rule": "Nobody under 70",
+   "out": [
+    "BWA",
+    "COM",
+    "ERI",
+    "ETH",
+    "FJI",
+    "GAB",
+    "GHA",
+    "KIR",
+    "LAO",
+    "MWI",
+    "MHL",
+    "FSM",
+    "NAM",
+    "PAK",
+    "PLW",
+    "PHL",
+    "RWA",
+    "SEN",
+    "STP",
+    "TZA",
+    "TUV",
+    "UGA"
+   ],
+   "lonely": [],
+   "before": 140,
+   "after": 118,
+   "detail": {}
+  },
+  {
+   "rule": "Nobody under 75",
+   "out": [
+    "AZE",
+    "BHS",
+    "BGD",
+    "BLR",
+    "BLZ",
+    "BTN",
+    "KHM",
+    "DMA",
+    "DOM",
+    "EGY",
+    "GEO",
+    "GTM",
+    "HND",
+    "IND",
+    "IDN",
+    "JAM",
+    "KAZ",
+    "KGZ",
+    "LBY",
+    "MUS",
+    "PRK",
+    "PRY",
+    "RUS",
+    "KNA",
+    "LCA",
+    "VCT",
+    "WSM",
+    "SLB",
+    "SUR",
+    "SYR",
+    "TJK",
+    "TON",
+    "TTO",
+    "TKM",
+    "UKR",
+    "UZB",
+    "VUT",
+    "VEN",
+    "VNM"
+   ],
+   "lonely": [],
+   "before": 118,
+   "after": 79,
+   "detail": {}
+  },
+  {
+   "rule": "Nobody under 80",
+   "out": [
+    "ALB",
+    "DZA",
+    "ATG",
+    "ARG",
+    "ARM",
+    "BRB",
+    "BIH",
+    "BRA",
+    "CPV",
+    "CHN",
+    "COL",
+    "HRV",
+    "CUB",
+    "EST",
+    "GRD",
+    "HUN",
+    "IRN",
+    "JOR",
+    "LVA",
+    "LBN",
+    "LTU",
+    "MYS",
+    "MEX",
+    "MNE",
+    "NIC",
+    "MKD",
+    "PAN",
+    "PER",
+    "POL",
+    "ROU",
+    "SAU",
+    "SRB",
+    "SYC",
+    "SVK",
+    "LKA",
+    "THA",
+    "TUN",
+    "TUR",
+    "USA",
+    "URY"
+   ],
+   "lonely": [],
+   "before": 79,
+   "after": 39,
+   "detail": {}
+  },
+  {
+   "rule": "Nobody under 84",
+   "out": [
+    "AUS",
+    "AUT",
+    "BHR",
+    "BEL",
+    "CAN",
+    "CHL",
+    "CRI",
+    "CYP",
+    "CZE",
+    "DNK",
+    "FIN",
+    "FRA",
+    "DEU",
+    "GRC",
+    "ISL",
+    "IRL",
+    "ISR",
+    "LUX",
+    "MDV",
+    "MLT",
+    "NLD",
+    "NZL",
+    "NOR",
+    "OMN",
+    "QAT",
+    "SGP",
+    "SVN",
+    "KOR",
+    "ESP",
+    "ARE"
+   ],
+   "lonely": [],
+   "before": 39,
+   "after": 9,
+   "detail": {}
+  },
+  {
+   "rule": "FINAL: most years gained since 1960 wins",
+   "out": [
+    "JPN",
+    "ITA",
+    "MCO",
+    "LIE",
+    "CHE",
+    "SMR",
+    "AND",
+    "SWE"
+   ],
+   "lonely": [],
+   "before": 9,
+   "after": 1,
+   "detail": {
+    "KWT": 25.4,
+    "JPN": 16.3,
+    "ITA": 14.9,
+    "MCO": 14.6,
+    "LIE": 13.3,
+    "CHE": 13.1,
+    "SMR": 12.6,
+    "AND": 12.1,
+    "SWE": 11.1
+   }
+  }
+ ]
+}
