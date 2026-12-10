@@ -44,7 +44,17 @@ The README's instruction, which is the whole contract:
 Rules that matter:
 
 - `txt/<id>.txt` is read aloud exactly. No notes, labels or speaker names in it.
-- `ins/<id>.txt` starts with the unchanged Ep 1 narrator description, then adds the beat's own direction. Keep that opening sentence intact so the voice stays consistent across episodes.
+- `ins/<id>.txt` starts with the unchanged Ep 1 narrator description, then adds the beat's own direction. Keep that opening sentence byte-identical so the voice stays consistent across episodes.
+
+### The fixed narrator prefix (verified from every Ep 4 direction file)
+
+Every `ins/<id>.txt` begins with exactly this, then a space, then that beat's own direction:
+
+> A cute, bubbly cartoon-mascot voice, like a friendly anime sidekick: bright, playful, high-spirited, lots of expressive pitch swings and a smile in every line, but still a young adult and not a child. Quick and lively, clear English.
+
+Ep 4's ten direction files are committed at `inside-one-tap/scripts/vo_pack/ins/b01.txt` to `b10.txt`, with the
+spoken lines as the `text` fields of `inside-one-tap/scripts/beats.json`. Together they are the full prompt set for
+the episode, so the voice can be re-performed from the repo - but see the note on exactness below.
 - One file per beat, named after the beat id, returned as `<id>.wav`. The episode's audio folder holds exactly those names.
 - The returned wavs are then mixed locally; nothing in the render pipeline generates speech.
 
@@ -78,6 +88,16 @@ Output lands as `audio/b01.wav`. Repeat for b01 to b10; the pack's list names th
 6. Shorts add no audio of their own. They are slices of the same master and the same wav files, so a re-record means re-running the mix and every Short cut from it.
 
 Never estimate timing from word counts. If a line is re-recorded, rebuild the timeline first, then the mix.
+
+### What regenerating can and cannot reproduce
+
+- The voice identity: yes. Leda is a prebuilt voice of our own speech tool, not tied to an account or a machine.
+- The prompts: yes, with the direction files and `beats.json` committed here.
+- The exact audio: no. Speech generation is not deterministic - the same text, instructions and voice give a similar
+  take with different pauses and timing. Nothing in the pipeline pins a seed or a model version.
+- The knock-on: `timeline.json` is built from the real duration of each wav, so new wavs mean a new timeline, a new
+  mix and re-cut Shorts. Rendered audio is therefore kept out of git, and if a shipped take ever needs reusing
+  exactly, it has to be archived outside the repo.
 
 ### Ep 1 and Ep 2 (recorded from a later pack)
 
