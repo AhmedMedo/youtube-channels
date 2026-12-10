@@ -415,4 +415,6 @@ After each is public: set Related video to the long, post and pin its approved c
 - Shorts slot of the day is **17:00 Cairo**.
 - Stack: data `life_data.py` (World Bank SP.DYN.LE00.IN, 1960 and 2024, 193 UN members) → `data/chat_life/`; timeline and audio mix
   `life_timeline.py`; thumbnails `life_thumb.py`; Remotion project `remotion_life/`.
-- Pinned comments for this episode are **pending Ahmed's yes**; nothing posts until he approves the exact words.
+- Launch verified in Studio on 10 Dec 22:38 Cairo: `438hImH3Nq0` public at 22:00, title "Nobody Dies Before 75: 193 Countries, One Bar That Keeps Rising", 6:04, no comments at launch.
+- Pinned comment approved by Ahmed 11 Dec 00:53 and posted on the long, two lines: "What age did YOUR country get knocked out at?" then "🌍 Subscribe and watch the full game (193 countries → 1) on the channel!".
+- Full launch and Shorts-pin record: `LAUNCH_2026-12-10_life-expectancy.md`.
