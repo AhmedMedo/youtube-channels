@@ -1,0 +1,10 @@
+export const clamp = (x: number) => Math.max(0, Math.min(1, x));
+export const eOut = (x: number) => 1 - Math.pow(1 - clamp(x), 3);
+export const eIn = (x: number) => Math.pow(clamp(x), 3);
+export const eIO = (x: number) => { const t = clamp(x); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+export const eBack = (x: number, s = 1.70158) => { const t = clamp(x) - 1; return 1 + (s + 1) * t * t * t + s * t * t; };
+export const lerp = (a: number, b: number, p: number) => a + (b - a) * p;
+export const pr = (t: number, a: number, b: number) => clamp((t - a) / Math.max(0.0001, b - a));
+export const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+export const hash = (s: string) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 100003; return h; };
+export const wob = (t: number, f = 3, a = 1) => Math.sin(t * f) * a;

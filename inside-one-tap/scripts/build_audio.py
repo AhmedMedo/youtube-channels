@@ -1,8 +1,18 @@
-import json, numpy as np, subprocess, sys
-sys.path.insert(0, '.')
+import json, os, numpy as np, subprocess, sys
+
+# Paths. Override with env vars if your layout differs.
+#   IOT_WORK   episode working folder (audio/ holds the wavs and the mix)  [default: current directory]
+#   IOT_APP    the Remotion app (reads public/timeline.json)  [default: ../app]
+HERE = os.path.dirname(os.path.abspath(__file__))
+WORK = os.environ.get('IOT_WORK') or os.getcwd()
+APP = os.environ.get('IOT_APP') or os.path.normpath(os.path.join(HERE, '..', 'app'))
+AUDIO = os.environ.get('IOT_AUDIO') or os.path.join(WORK, 'audio')
+SHARED = os.path.normpath(os.path.join(HERE, '..', '..', 'shared'))
+sys.path.insert(0, HERE)
+sys.path.insert(0, SHARED)
 import music, audio as sfa
 
-TL = json.load(open('remotion_iot/public/timeline.json'))
+TL = json.load(open(os.path.join(APP, 'public', 'timeline.json')))
 SR = 44100
 dur = TL['dur'] + 1.0
 voice = np.zeros(int(dur * SR))
@@ -10,7 +20,7 @@ def load(path):
     raw = subprocess.check_output(['ffmpeg','-v','error','-i',path,'-f','f32le','-ac','1','-ar',str(SR),'-'])
     return np.frombuffer(raw, dtype=np.float32)
 for v in TL['vo']:
-    x = load('audio/%s.wav' % v['id'])
+    x = load(os.path.join(AUDIO, '%s.wav' % v['id']))
     # trim leading/trailing near-silence
     th = 0.012 * np.max(np.abs(x)) if len(x) else 0
     idx = np.where(np.abs(x) > th)[0]
@@ -51,5 +61,5 @@ bed = bed[:len(voice)] if len(bed) >= len(voice) else np.pad(bed, (0, len(voice)
 bed = bed / (np.max(np.abs(bed)) + 1e-9) * 0.16
 mix = voice * 0.95 + bed + sfx * 0.6
 mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.92
-sfa.write_wav('audio/mix.wav', mix)
+sfa.write_wav(os.path.join(AUDIO, 'mix.wav'), mix)
 print('voice peak', float(np.max(np.abs(voice))), 'dur', len(mix)/SR)

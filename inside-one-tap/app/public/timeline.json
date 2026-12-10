@@ -1,0 +1,148 @@
+{
+ "fps": 30,
+ "dur": 160.96,
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "b01",
+   "t": 0.7,
+   "dur": 16.42,
+   "chapter": "01 \u00b7 THE TAP",
+   "caption": "You tap delete. The photo vanishes."
+  },
+  {
+   "id": "addr",
+   "beat": "b02",
+   "t": 17.12,
+   "dur": 13.34,
+   "chapter": "02 \u00b7 THE ADDRESS",
+   "caption": "A file is an address, not a thing."
+  },
+  {
+   "id": "bin",
+   "beat": "b03",
+   "t": 30.46,
+   "dur": 16.42,
+   "chapter": "03 \u00b7 THE BIN",
+   "caption": "Thirty days of gone that is not gone."
+  },
+  {
+   "id": "free",
+   "beat": "b04",
+   "t": 46.88,
+   "dur": 16.5,
+   "chapter": "04 \u00b7 FREE",
+   "caption": "Free is not empty."
+  },
+  {
+   "id": "key",
+   "beat": "b05",
+   "t": 63.38,
+   "dur": 19.14,
+   "chapter": "05 \u00b7 THE KEY",
+   "caption": "The key is the eraser."
+  },
+  {
+   "id": "copy",
+   "beat": "b06",
+   "t": 82.52,
+   "dur": 14.94,
+   "chapter": "06 \u00b7 THE COPY",
+   "caption": "It was never only here."
+  },
+  {
+   "id": "backup",
+   "beat": "b07",
+   "t": 97.46,
+   "dur": 16.94,
+   "chapter": "07 \u00b7 THE BACKUP",
+   "caption": "The copy you forgot about."
+  },
+  {
+   "id": "msg",
+   "beat": "b08",
+   "t": 114.4,
+   "dur": 14.94,
+   "chapter": "08 \u00b7 THE MESSAGE",
+   "caption": "Two sides, two outcomes."
+  },
+  {
+   "id": "recv",
+   "beat": "b09",
+   "t": 129.34,
+   "dur": 13.78,
+   "chapter": "09 \u00b7 THE RULE",
+   "caption": "Delete works on your copy."
+  },
+  {
+   "id": "outro",
+   "beat": "b10",
+   "t": 143.12,
+   "dur": 17.44,
+   "chapter": "10 \u00b7 END",
+   "caption": "Gone from your eyes. Not from everywhere."
+  }
+ ],
+ "vo": [
+  {
+   "id": "b01",
+   "t": 1.05,
+   "dur": 15.52,
+   "file": "vo/b01.wav"
+  },
+  {
+   "id": "b02",
+   "t": 17.47,
+   "dur": 12.44,
+   "file": "vo/b02.wav"
+  },
+  {
+   "id": "b03",
+   "t": 30.81,
+   "dur": 15.52,
+   "file": "vo/b03.wav"
+  },
+  {
+   "id": "b04",
+   "t": 47.23,
+   "dur": 15.6,
+   "file": "vo/b04.wav"
+  },
+  {
+   "id": "b05",
+   "t": 63.73,
+   "dur": 18.24,
+   "file": "vo/b05.wav"
+  },
+  {
+   "id": "b06",
+   "t": 82.87,
+   "dur": 14.04,
+   "file": "vo/b06.wav"
+  },
+  {
+   "id": "b07",
+   "t": 97.81,
+   "dur": 16.04,
+   "file": "vo/b07.wav"
+  },
+  {
+   "id": "b08",
+   "t": 114.75,
+   "dur": 14.04,
+   "file": "vo/b08.wav"
+  },
+  {
+   "id": "b09",
+   "t": 129.69,
+   "dur": 12.88,
+   "file": "vo/b09.wav"
+  },
+  {
+   "id": "b10",
+   "t": 143.47,
+   "dur": 15.24,
+   "file": "vo/b10.wav"
+  }
+ ]
+}

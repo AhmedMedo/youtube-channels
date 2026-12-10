@@ -1,6 +1,16 @@
 import json, os, subprocess, sys
-beats = {b['id']: b for b in json.load(open('beats.json'))}
-CLIPS = 'clips'
+
+# Paths. Everything is relative to this repo by default; override with env vars.
+#   IOT_WORK  episode working folder (clips/, audio/, beats.json)  [default: current directory]
+#   IOT_APP   the Remotion app (public/timeline.json is written here)  [default: ../app]
+HERE = os.path.dirname(os.path.abspath(__file__))
+WORK = os.environ.get('IOT_WORK') or os.getcwd()
+APP = os.environ.get('IOT_APP') or os.path.normpath(os.path.join(HERE, '..', 'app'))
+CLIPS = os.path.join(WORK, 'clips')
+BEATS = os.path.join(WORK, 'beats.json')
+if not os.path.exists(BEATS):
+    BEATS = os.path.join(HERE, 'beats.json')
+beats = {b['id']: b for b in json.load(open(BEATS))}
 MAP = [  # beat, scene id, chapter, caption
  ('b01','hook','01 · THE TAP','You tap delete. The photo vanishes.'),
  ('b02','addr','02 · THE ADDRESS','A file is an address, not a thing.'),
@@ -31,6 +41,7 @@ for i, (bid, sid, chap, cap) in enumerate(MAP):
     vo.append({'id': bid, 't': round(t + 0.35, 2), 'dur': round(d, 2), 'file': 'vo/%s.wav' % bid})
     t += sd
 tl = {'fps': 30, 'dur': round(t + 0.4, 2), 'scenes': scenes, 'vo': vo}
-json.dump(tl, open('remotion_iot/public/timeline.json', 'w'), indent=1)
+os.makedirs(os.path.join(APP, 'public'), exist_ok=True)
+json.dump(tl, open(os.path.join(APP, 'public', 'timeline.json'), 'w'), indent=1)
 print('dur', tl['dur'], 'scenes', len(scenes))
 for s in scenes: print(s['id'], s['t'], s['dur'])
