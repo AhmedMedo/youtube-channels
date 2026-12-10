@@ -37,6 +37,8 @@ Ep 4 Shorts, 18:00 Cairo, one per day:
 
 ## Production pipeline (Ep 3 onward)
 
+Voice generation, engine and mixing are documented once for both channels in [`VOICE.md`](../VOICE.md). Read it before recording a new episode.
+
 1. `beats.json` - one entry per beat, with the voice line and the scene name.
 2. Voice: ElevenLabs is generated outside the workspace and handed over as mp3 files in `audio/`.
    `build_audio.py` mixes voice + music + SFX into `audio/audio_master.wav`.
