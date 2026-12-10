@@ -13,7 +13,8 @@ Exact text, posted from @NumbersInMotionTV and pinned, two lines, nothing added:
 What age did YOUR country get knocked out at?
 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!
 ```
-Status at the time of this record: approved and being posted on the public long. Confirmation of "Pinned by @NumbersInMotionTV" is the next entry in this file.
+Posted and pinned on 11 Dec 2026 at 00:55 Cairo, from @NumbersInMotionTV, and verified live: the watch page shows
+"Pinned by @NumbersInMotionTV" above the comment. Nothing was added to the text.
 
 ## Shorts queue and pinned comments (approved by Ahmed 9 Dec 2026 20:55)
 All seven lines share the closing line: `🌍 Subscribe and watch the full game (193 countries → 1) on the channel!`
