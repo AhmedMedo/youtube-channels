@@ -69,3 +69,48 @@ them per episode.
    that link is shown nowhere else.
 7. One leftover dialog silently swallows the next upload. If "Upload videos" will not open, click
    the dashboard body to clear the overlay and find the button fresh.
+
+## Pinned comments and what actually shipped
+
+Ep 4 went public Dec 10 2026 11:00. Same day, from @InsideOneTap, this was posted on
+https://youtu.be/Fexw1-MZnGM and pinned (the watch page shows "Pinned by @InsideOneTap"):
+
+> Subscribe, one new episode every week about the thing your phone does without telling you.
+> And tell me: what is the one file you wish you had never deleted?
+
+Pinning needs a confirmation dialog ("Pin this comment?"). Clicking the menu item alone does nothing,
+which is why the first attempts looked like they worked and did not.
+
+Related video was set to the episode on all three Ep 4 Shorts on Dec 10, each saved and read back:
+
+| Short | Link | Related video |
+|---|---|---|
+| Your Deleted Photo Is Still There | https://www.youtube.com/shorts/NxtdSdQl3JE | Fexw1-MZnGM |
+| Free Is Not Empty | https://www.youtube.com/shorts/sCTpnGkEcXQ | Fexw1-MZnGM |
+| The Key Is the Eraser | https://www.youtube.com/shorts/Jqykyhav7kY | Fexw1-MZnGM |
+
+Shorts pin lines (each posted and pinned once its video is public):
+
+- Dec 11, Your Deleted Photo Is Still There - approved Dec 11 00:53 after the first wording was held:
+  > Subscribe, one new episode every week about the thing your phone does without telling you.
+  > Quick one: on iPhone, did you know you can usually recover a deleted photo from Recently Deleted for up to 30 days?
+- Dec 12, Free Is Not Empty:
+  > Subscribe, one new episode every week about the thing your phone does without telling you.
+  > So tell me: what is still sitting on your phone that you thought you deleted?
+- Dec 13, The Key Is the Eraser:
+  > Subscribe, one new episode every week about the thing your phone does without telling you.
+  > Question for you: would you rather delete the file, or delete the key?
+
+Why the Dec 11 line changed: the first approved version said a deleted photo sits in a bin for thirty
+days "before anything actually happens to it". Apple's guidance says Recently Deleted can be
+recovered for up to 30 days unless it is deleted sooner, so that promised more than the phone does,
+and the Dec 11 Short carries no bin claim at all. The replacement says "on iPhone" and "usually ...
+up to 30 days", and matches the episode, which is iPhone-specific: the on-screen cards read
+"IPHONE · RECENTLY DELETED 30 days" and "GMAIL · TRASH 30 days". Google Photos, whose bin is 60 days,
+is never mentioned in the episode, so a generic 30-day line would be the kind of claim that invites
+a correction in the comments.
+
+## Standing instruction (Dec 11 2026)
+
+Both channels: this repo stays current, and every detail of the work is recorded here, not only in
+chat. Keep the episode tables, links, pin texts and dates in this file in step with the channel.
