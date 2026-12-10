@@ -8,7 +8,7 @@ import json, os, re, subprocess, sys
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RM = os.environ.get("RICH_RM", "/home/claude/rich_rm")
+RM = os.environ.get("RICH_RM", os.path.join(HERE, "remotion_rich"))
 OUT = os.path.join(HERE, "out", "rich")
 os.makedirs(OUT, exist_ok=True)
 SR = 48000

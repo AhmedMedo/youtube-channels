@@ -123,6 +123,12 @@ Topic backlog (pick next unused): Military spending USA vs China vs Russia · In
 Life expectancy · Most visited countries (tourism) · Biggest cities · Football World Cup wins · Billionaires by country.
 Append each finished topic to the table above and commit.
 
+## Clean-clone note (11 Dec 2026)
+- The rich-vs-neighbours episode needs one manual step after a clone: copy the 271 flag SVGs from `remotion_life/public/flags/`
+  into `remotion_rich/public/flags/` before rendering, because `remotion_rich/public/` is not committed.
+- The life-expectancy episode does not: its `public/timeline.json`, 271 flag SVGs and 271 flag PNGs are all tracked.
+- Both timeline scripts now default to the Remotion folder inside the repo; `RICH_RM` and `LIFE_RM` remain as overrides.
+
 ## Data
 - If api.worldbank.org / OWID are blocked in the sandbox and Chrome is unavailable: World Bank bulk CSVs
   (`API_<CODE>_DS2_en_csv_v2_*.csv`) mirrored on GitHub are reachable via raw.githubusercontent.com (find with

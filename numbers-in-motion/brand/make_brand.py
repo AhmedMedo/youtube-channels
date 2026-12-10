@@ -75,11 +75,12 @@ def banner(path):
 
 if __name__ == "__main__":
     import os
-    os.makedirs("/home/claude/brand/out", exist_ok=True)  # banner text updated 21 Nov 2026: Last Country Standing, 3 episodes a week
-    logo("/home/claude/brand/out/logo_800.png")
-    banner("/home/claude/brand/out/banner_2560x1440.png")
+    OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
+    os.makedirs(OUT, exist_ok=True)  # banner text updated 21 Nov 2026: Last Country Standing, 3 episodes a week
+    logo(os.path.join(OUT, "logo_800.png"))
+    banner(os.path.join(OUT, "banner_2560x1440.png"))
     # safe-area preview to check what phones see
-    b = Image.open("/home/claude/brand/out/banner_2560x1440.png")
+    b = Image.open(os.path.join(OUT, "banner_2560x1440.png"))
     b.crop(((2560 - 1546) // 2, (1440 - 423) // 2, (2560 + 1546) // 2, (1440 + 423) // 2)).save(
-        "/home/claude/brand/out/banner_mobile_preview.png")
+        os.path.join(OUT, "banner_mobile_preview.png"))
     print("ok")
