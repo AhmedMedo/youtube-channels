@@ -160,6 +160,28 @@ publish time were read back from the channel on Dec 11.
 Not done yet for Ep 5: pin comments on the episode and Shorts, and Related video on the Shorts.
 Both still need Ahmed's approved wording / go-ahead.
 
+### Ep 5 first day and what we change (Dec 11 2026)
+
+Ahmed's Studio numbers for the first ~20 hours: 11 views, 346 impressions, CTR 2.9%, average view 12%
+(about 47 s). The weakest first day of any long so far. Reach was there; the clicks and the first
+30 seconds were not.
+
+Lesson for every episode from Ep 6: no channel intro after the hook. Ep 5 went from the hook straight
+into the b02 intro ("Tonight we open up the off switch ... This is Inside One Tap"), which likely cost
+retention. Go from the hook into the first real fact, with its source, before 0:15. Ahmed is trimming
+that intro out of Ep 5 himself in the Studio editor.
+
+Title and thumbnail test for Ep 5 (not live yet, waiting on Ahmed's pick):
+
+- Live now: "Your Phone Never Really Turns Off", thumbnail "NEVER REALLY OFF" - the title and the
+  thumbnail say the same abstract thing twice.
+- Title options: "Your Phone Keeps Working After It Dies" / "A Dead iPhone Can Still Pay for Your Train".
+- Thumbnail options: `assets/ep5/thumb_v2/ThumbA.png` "0% STILL PAYS" (dead phone at a card reader),
+  `assets/ep5/thumb_v2/ThumbB.png` "OFF. STILL FOUND." (switched-off phone, pin on a map).
+  Built in Remotion as compositions `ThumbA` and `ThumbB` (`app/src/Thumb2.tsx`).
+- Rule from here on: the title and thumbnail each carry a different concrete fact, never the same
+  words twice.
+
 ### Where the Ep 5 files are
 
 - `ep5/beats.json` - the 23 spoken beats (b01-b23) with scene and chapter; `text` is what was spoken,
