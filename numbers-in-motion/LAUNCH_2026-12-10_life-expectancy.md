@@ -23,7 +23,7 @@ All seven lines share the closing line: `🌍 Subscribe and watch the full game 
 |---|---|---|---|---|
 | 9 Dec | `k0B4OadT6S0` | One point decides USA vs China | USA or China, which one did you expect to win? | **live**, verified "Pinned by @NumbersInMotionTV" |
 | 10 Dec | `MwrLco0lGDY` | Only 79 of 193 Countries Have Ever Played a World Cup | Has YOUR country ever played in a World Cup? | **live**, verified "Pinned by @NumbersInMotionTV" |
-| 11 Dec | `EM53C9CnVpA` | Italy Missed the 2026 World Cup, So One Rule Kicked Them Out | Who else should have been at the 2026 World Cup? | queued, wake set for 17:10 Cairo |
+| 11 Dec | `EM53C9CnVpA` | Italy Missed the 2026 World Cup, So One Rule Kicked Them Out | Who else should have been at the 2026 World Cup? | **live** 11 Dec 17:31 Cairo, verified "Pinned by @NumbersInMotionTV" |
 | 12 Dec | `ozv8Z4KfT08` | One Country Survives All 14 Rules: Last Country in the World Group Chat | Which rule would knock YOUR country out first? | queued, wake set for 17:10 Cairo |
 | 14 Dec | `jv9yafgYi0s` | Britain and Portugal knocked out. Round 3. | Which neighbour knocked YOUR country out? | queued, wake set for 17:10 Cairo |
 | 17 Dec | `xwTI4W0fQAk` | The longest-living country does NOT win this | Which country gained the most years since 1960? | queued, wake set for 17:10 Cairo |
