@@ -151,10 +151,11 @@ Ep 5 Shorts, published Public on Dec 11:
 |---|---|---|---|
 | S1 | Your iPhone Pays With a Dead Battery #shorts | Dec 11 02:36 Cairo | https://www.youtube.com/shorts/S62q9_lLLEI |
 | S2 | A Switched-Off iPhone Can Still Be Found #shorts | Dec 11 02:36 Cairo | https://www.youtube.com/shorts/SkGjt56mSuY |
-| S3 | Your Pixel Keeps Talking After It Dies #shorts | waiting, see below | - |
+| S3 | Your Pixel Keeps Talking After It Dies #shorts | Dec 11 11:33 Cairo | https://www.youtube.com/shorts/NQZi9oJMnWA |
 
-S3 is uploaded to vidIQ as a draft and waits on vidIQ's free-plan limit of 3 YouTube uploads a day
-(the episode and S1 and S2 used them on Dec 11). The limit resets at 10:00 Cairo.
+S3 went out the morning after the others: vidIQ's free plan allows 3 YouTube uploads a day, and the
+episode, S1 and S2 had used them; the limit resets at 10:00 Cairo. Its live title, length (0:22) and
+publish time were read back from the channel on Dec 11.
 
 Not done yet for Ep 5: pin comments on the episode and Shorts, and Related video on the Shorts.
 Both still need Ahmed's approved wording / go-ahead.
