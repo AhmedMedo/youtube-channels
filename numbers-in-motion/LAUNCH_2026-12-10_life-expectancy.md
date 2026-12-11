@@ -36,3 +36,17 @@ Checked 10 Dec 22:38: the "Related video" field exists on the 14, 17 and 18 Dec 
 
 ## Related video: not yet approved
 Ahmed has not approved setting Related video on the Shorts. Do not set it until he does.
+
+## Master file status (checked 11 Dec 2026, after the 15:31 workspace reset)
+**Verdict: reproducible replacement.** The original master is gone; a full-quality one can be rebuilt from this repo.
+
+- The 45,782,088-byte `out/life/long_1080p.mp4` no longer exists on any path we hold. It was in `/downloads/nimlife/` on the machine that was reset, and it was never transferred anywhere: the package sent on 9 Dec carried the 720p review copy, the thumbnails and the metadata, not the master. Nothing in `/downloads`, `/home` or `/tmp` holds an mp4.
+- What IS committed and sufficient to rebuild: `data/chat_life/script.json`, `rounds.json`, `music.mp3` and all voice takes in `data/chat_life/vo/`; `remotion_life/` with `public/timeline.json`, 271 flag SVGs and 271 flag PNGs; `life_timeline.py`, `life_data.py`, `life_thumb.py`; the metadata, shorts plan and thumbnails under `out/life/`.
+- Rebuild path, as documented in CHAT_REMOTION_METHOD.md: `npm install` in `remotion_life`, then
+  `npx remotion render src/index.ts Main out/main_silent.mp4 --concurrency=2 --crf=20` (about 40 minutes on 2 cores),
+  then the loudness pass (`loudnorm=I=-14`) and the mux `-c:v copy -c:a aac -b:a 192k -movflags +faststart`.
+- How close: visually the same video, because every input is committed. Not byte-identical: `remotion_life/package.json` is
+  tracked but its `package-lock.json` is not, so `npm install` today resolves the `^4.0.548` ranges to whatever Remotion and
+  React versions are current, and the encoder build differs. The archive encode itself is not recorded as an exact command
+  anywhere; crf 20 plus the copy-mux is the documented default and is what produced the ~45 MB file.
+- The published video `438hImH3Nq0` on YouTube carries the compressed upload master, not the archive master.
