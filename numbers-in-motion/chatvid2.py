@@ -10,8 +10,8 @@ from PIL import Image, ImageDraw
 import chatvid as cv
 from chatvid import *
 
-SCRIPT = os.environ.get("CHAT_SCRIPT", "/downloads/chat_voice_script.json")
-WIFE = os.environ.get("CHAT_WIFE", "/downloads/chat_voice_wife_beat.json")
+SCRIPT = os.environ.get("CHAT_SCRIPT", "chat_voice_script.json")
+WIFE = os.environ.get("CHAT_WIFE", "chat_voice_wife_beat.json")
 CLIPS = os.environ.get("CHAT_CLIPS", "/tmp/w/clips")
 T_INTRO = 2.8
 AW, AH, SBW = 958, 878, 320

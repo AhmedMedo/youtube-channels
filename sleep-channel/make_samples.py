@@ -1,8 +1,8 @@
-import sys, numpy as np, wave
-sys.path.insert(0, "/home/claude/youtube-channels/shared")
+import os, sys, numpy as np, wave
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "shared"))
 import ambient, rain
 
-SR, OUT = 44100, "/home/claude/out/samples/"
+SR, OUT = 44100, os.environ.get("SAMPLES_OUT", "out/samples/")
 DUR = 75.0
 
 def write(path, a):

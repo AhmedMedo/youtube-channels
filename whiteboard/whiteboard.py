@@ -240,4 +240,4 @@ def render(out):
 
 
 if __name__ == "__main__":
-    render(sys.argv[1] if len(sys.argv) > 1 else "/home/claude/wb/demo.mp4")
+    render(sys.argv[1] if len(sys.argv) > 1 else "demo.mp4")

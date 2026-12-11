@@ -22,11 +22,11 @@ breakout episode and cannot be promised.
 - **Three Shorts**, each a different round with different big countries, one per day, all with Related video → the long.
   Plus a **winner Short** two days after the episode.
 - **Translated title + description**: Arabic, Spanish, French, Portuguese, Hindi (Studio → Subtitles).
-- Pinned question comment; reply to every comment in the first day (Claude drafts, Ahmed approves).
+- Pinned question comment; reply to every comment in the first day (a draft is prepared, Ahmed approves).
 - Files to `~/Documents/Number of Motions/<date> - <title>/`.
 
 ## Off YouTube
-- Same Shorts to TikTok, Instagram Reels, Facebook Reels. Ahmed creates the accounts; Claude prepares files and captions.
+- Same Shorts to TikTok, Instagram Reels, Facebook Reels. Ahmed creates the accounts; files and captions are prepared for him.
 - Channel page: trailer for non-subscribers = Ep 1, banner with the schedule.
 
 ## Not doing

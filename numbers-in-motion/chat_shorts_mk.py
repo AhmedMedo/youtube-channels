@@ -4,8 +4,10 @@ FD="/tmp/w/fonts/Inter Desktop"
 def F(n,s): return ImageFont.truetype(f"{FD}/Inter-{n}.otf", s)
 MASTER="/tmp/w/youtube-channels/numbers-in-motion/out/chat_voiced2.mp4"
 CL="/tmp/w/clips_t"
-S={b['id']:b for b in json.load(open('/downloads/chat_voice_script.json'))}
-for b in json.load(open('/downloads/chat_voice_wife_beat.json')): S[b['id']]=b
+SCRIPT = os.environ.get('CHAT_SCRIPT', 'chat_voice_script.json')
+WIFE = os.environ.get('CHAT_WIFE', 'chat_voice_wife_beat.json')
+S={b['id']:b for b in json.load(open(SCRIPT))}
+for b in json.load(open(WIFE)): S[b['id']]=b
 import io, contextlib
 sys.path.insert(0,'/tmp/w/youtube-channels/numbers-in-motion'); os.chdir('/tmp/w/youtube-channels/numbers-in-motion')
 os.environ['CHAT_CLIPS']=CL

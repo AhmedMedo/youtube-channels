@@ -8,8 +8,6 @@ Every file starts with the same fixed narrator sentence and then adds that beat'
 sentence byte-identical when writing a new episode's directions; it is what holds the voice steady across beats and
 episodes. It is quoted in [`../../VOICE.md`](../../VOICE.md).
 
-To regenerate the voice for a beat:
-
-```
-tools speak --voice Leda --instructions-file vo_pack/ins/b01.txt --text-file <the beat's text>
-```
+To regenerate the voice for a beat, call Google's Gemini API text-to-speech with voice Leda, the beat's text from
+`../beats.json`, and `ins/<id>.txt` as the style instruction. Request shape and the voice list are in Google's docs:
+<https://ai.google.dev/gemini-api/docs/speech-generation>

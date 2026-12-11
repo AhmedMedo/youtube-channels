@@ -111,8 +111,8 @@ Fixes, now built into the code — **this section wins over older text and over 
 - `make_extras.py --title "<short_title>"` as before (Short, black screen + its own thumbnail, pin).
 - **MANDATORY, after the Short is published** (not available in the upload dialog — only on studio.youtube.com/video/<SHORT_ID>/edit → right column → Related video): link each Short to its full video (Studio → Short → Related video), add to the playlist,
   AI use = No (Ahmed's decision: procedural synthesis), Private first.
-- Ahmed's `~/Downloads` can be granted to a session: small files (Short, thumbnails) can then be uploaded from Chrome
-  by Claude; files over ~3.8 MB need Ahmed to pick them in the upload dialog.
+- Small files (Short, thumbnails) can be uploaded from a Chrome tab; files over ~3.8 MB need Ahmed to pick them in
+  the upload dialog himself.
 - Thumbnail A/B: use Studio "Test & Compare" when a video has enough impressions; winner is by watch-time share.
 
 ## Files

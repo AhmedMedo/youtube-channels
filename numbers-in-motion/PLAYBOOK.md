@@ -130,15 +130,15 @@ Append each finished topic to the table above and commit.
 - Both timeline scripts now default to the Remotion folder inside the repo; `RICH_RM` and `LIFE_RM` remain as overrides.
 
 ## Data
-- If api.worldbank.org / OWID are blocked in the sandbox and Chrome is unavailable: World Bank bulk CSVs
+- If api.worldbank.org / OWID are unreachable from the build machine and Chrome is unavailable: World Bank bulk CSVs
   (`API_<CODE>_DS2_en_csv_v2_*.csv`) mirrored on GitHub are reachable via raw.githubusercontent.com (find with
   `gh api search/code -f q='<CODE> filename:csv'`), convert with `python3 wb_bulk_to_csv.py raw.csv out.csv 15`. Check the
   "Last Updated Date" line; the military file (2025-04-15) ends at 2023. Cross-check the final year against SIPRI.
 - Military data: drop Poland/Romania before 1990 (broken communist-era exchange rates) and Russia's zero values pre-1993.
-- Chrome: 3 browsers are connected to the account; a scheduled run can't pick one without Ahmed → ask him which one is his main Chrome.
+- Chrome: 3 browsers are connected to the account; an automated run can't pick one without Ahmed → ask him which one is his main Chrome.
 - Preferred source: **World Bank API** (`https://api.worldbank.org/v2/country/all/indicator/<CODE>?format=json&per_page=20000&date=1960:2024`).
-  The sandbox shell usually cannot reach it — fetch it from the owner's Chrome (javascript_tool `fetch`, write result into
-  `document.body.innerText`, read with get_page_text), save to `data/<topic>_raw.txt`, then convert to tidy CSV
+  The build machine usually cannot reach it — fetch it from a Chrome tab (run `fetch` in the page, then read the
+  rendered text off the page), save to `data/<topic>_raw.txt`, then convert to tidy CSV
   `entity,group,year,value`. Verify a few values against the browser before rendering.
 - Filters used so far: drop aggregates (World, regions, income groups), territories (HKG, MAC, BMU…), countries < 500k pop.
 - Events CSV (`data/<topic>_events.csv`, columns `year,label`) adds on-screen history cards (e.g. 1973 oil crisis, 2008 crisis).
@@ -192,7 +192,7 @@ python3 render_v2.py ... --vertical --seconds-per-step 0.6 --out out/X_short.mp4
 - **TikTok** (@numbersinmotion01, logged in on owner's Chrome): upload each Short, caption = hook question + 5 hashtags,
   schedule 02:00 Cairo. After it goes live, comment: `Full version on YouTube: search "Numbers in Motion"`.
   TikTok Creator Rewards is not available in Egypt — TikTok is for reach only.
-- **Reddit**: blocked for Claude. Prepare post (GIF/image + title with [OC] + source comment) and give it to the owner.
+- **Reddit**: blocked on the build machine. Prepare post (GIF/image + title with [OC] + source comment) and give it to the owner.
 - **X**: brand account (if set up) — native 20–30 s clip + question, YouTube link in first reply.
 
 ## Finish every run with
@@ -221,7 +221,7 @@ ideas to the list when you have them:
 |---|---|---|---|
 | #5 | **Quiz: "Who ___ more?"** two countries, timer, reveal, score | `formats.py quiz` | CO₂ 2024 — PUBLIC 10 Nov: long youtu.be/Clrd3W518lQ · Short youtube.com/shorts/OXn1Nw7SF6s |
 | #6 | **Knockout: "Last Country Standing"** threshold rises, countries fall out | `formats.py knockout` (`--horizontal --n 40 --endcard 14` long ≈2:58; `--n 12` Short ≈21.6 s; `kothumb`) | Internet users 2024 — uploaded Private 11 Nov (long g1OQNLHnK5k, Short M8v36J-ut-4) |
-| #7 | **Last Country Standing 2.0**: all 193 UN countries, 10 rule rounds, A→Z grid, closest-call card, crown | `lcs.py long / short --rounds N / thumb`, rounds in `lcs_data.py` → `data/lcs/ep1.json` | Ep 1 (winner France) — both PUBLIC 14 Nov: long PFQKL0aP6C4 (chapters, sources, end screen from 5:38, playlist), Short LJPX2OttO1U (related video → long). Long files are too big for Chrome upload (AV1 720p still 5.4 MB): Ahmed drags the file into Studio, Claude fills the rest |
+| #7 | **Last Country Standing 2.0**: all 193 UN countries, 10 rule rounds, A→Z grid, closest-call card, crown | `lcs.py long / short --rounds N / thumb`, rounds in `lcs_data.py` → `data/lcs/ep1.json` | Ep 1 (winner France) — both PUBLIC 14 Nov: long PFQKL0aP6C4 (chapters, sources, end screen from 5:38, playlist), Short LJPX2OttO1U (related video → long). Long files are too big for Chrome upload (AV1 720p still 5.4 MB): Ahmed drags the file into Studio, the metadata is filled in in Chrome |
 | #8+ | New idea each time: countryball sprint race, real-size zoom-out, "X = how many Y" stacking, or the classic bar race in paper theme | to build | |
 
 Rules for every format:
@@ -395,7 +395,7 @@ After each is public: set Related video to the long, post and pin its approved c
   one generation per beat in the web TTS page, ~3,000 credits); `rich_timeline.py` builds `timeline.json` + the audio mix
   (voice + synthesized SFX + ducked "Number Funhouse" bed), master normalised to -14 LUFS; Remotion project `remotion_rich/`
   (Theme A night chat, flag faces with eyes, reflowing grid, rule cards, final bar board). Render ~40 min on 2 cores.
-- Upload: files over 3.8 MB can't go through the Chrome tool — Ahmed drags them into Studio, Claude fills everything else.
+- Upload: files over 3.8 MB can't go through a Chrome tab — Ahmed drags them into Studio, the metadata is filled in in Chrome.
 - After the long is public: Related video on each Short → the long, then post + pin these comments (approved by Ahmed 6 Dec, verbatim):
   - Long RBmtu3CfqDQ: "Which round got YOUR country? 🌍 Subscribe and watch the older games on the channel!"
   - F6g5eSq2Fw8 (Bangladesh $1): "Would YOUR country survive the $1 rule? 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!"

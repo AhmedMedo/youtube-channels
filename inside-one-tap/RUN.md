@@ -34,8 +34,8 @@ my-episode/
 
 ## Voice pack
 
-Voice is generated before anything else, with our own speech tool (Gemini TTS, voice Leda) - full detail and the
-exact command shape in [`../VOICE.md`](../VOICE.md). Per episode you prepare:
+Voice is generated before anything else, with Google's Gemini API text-to-speech (voice Leda) - full detail in
+[`../VOICE.md`](../VOICE.md). Per episode you prepare:
 
 ```
 vo_pack/list.txt      one line per beat: "<id> <voice>", e.g. "b01 Leda"

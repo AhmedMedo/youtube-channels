@@ -1,21 +1,22 @@
 # Builds the description files for the life-expectancy episode: English text + five language blocks
 # (ar/es/fr/pt/hi) below it, then checks each one against YouTube's 5,000-character limit.
-import json, io
+import json, io, os
+NIMLIFE = os.environ.get('NIMLIFE', 'nimlife')
 
-m = json.load(open('/downloads/nimlife/metadata.json'))
+m = json.load(open(os.path.join(NIMLIFE, 'metadata.json')))
 LANG = [('ar','العربية'),('es','Español'),('fr','Français'),('pt','Português'),('hi','हिन्दी')]
 
 def block(title, desc):
     return "\n\n" + title + "\n" + desc
 
 # ---------- LONG ----------
-en_long = open('/downloads/nimlife/desc.txt').read().rstrip()
+en_long = open(os.path.join(NIMLIFE, 'desc.txt')).read().rstrip()
 parts = [en_long]
 for code, label in LANG:
     t = m['translations'][code]
     parts.append("\n\n— " + label + " —\n" + t['title'].strip() + "\n\n" + t['description'].strip())
 long_txt = "".join(parts) + "\n"
-open('/downloads/nimlife/final_long.txt','w').write(long_txt)
+open(os.path.join(NIMLIFE, 'final_long.txt'),'w').write(long_txt)
 
 # ---------- SHORTS ----------
 S = {}
@@ -74,8 +75,8 @@ for k, v in S.items():
         t, d = v['tr'][code]
         parts.append("\n\n— " + label + " —\n" + t + "\n\n" + d)
     txt = "".join(parts) + "\n"
-    open('/downloads/nimlife/final_%s.txt' % k, 'w').write(txt)
+    open(os.path.join(NIMLIFE, 'final_%s.txt') % k, 'w').write(txt)
 
 for f in ['final_long','final_S1','final_S2','final_S3']:
-    s = open('/downloads/nimlife/%s.txt' % f).read()
+    s = open(os.path.join(NIMLIFE, '%s.txt') % f).read()
     print(f, len(s), 'chars', 'OK' if len(s) <= 5000 else 'TOO LONG')

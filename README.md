@@ -8,4 +8,4 @@ Private production repo for Ahmed's faceless YouTube channels.
 | `numbers-in-motion/` | Data-viz channel: renderer, data, brand assets, `PLAYBOOK.md` for Team 1 |
 | `sleep-channel/` | Sleep / relaxing music channel (planned) — `PLAYBOOK.md` for Team 2 |
 
-Each scheduled Claude "team" starts by reading its folder's `PLAYBOOK.md`.
+Each production run starts by reading its folder's `PLAYBOOK.md`.

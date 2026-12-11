@@ -18,12 +18,12 @@ voices. One long video is made first and the Shorts are cut from it, so ElevenLa
 | 5. Video | Remotion 4 (React), rendered with local Chrome | `remotion_rich/src/Chat.tsx`, `Root.tsx` |
 | 6. Mux + loudness | ffmpeg (`loudnorm I=-14`) | `out/rich/rich_main.mp4`, `rich_S1..S3.mp4` |
 | 7. Thumbnails | HTML page + Playwright screenshot | `remotion_rich/thumb.html`, `shoot_thumb.py` |
-| 8. Upload | Ahmed drags the files into Studio; Claude fills everything in Chrome | see "Upload" below |
+| 8. Upload | Ahmed drags the files into Studio; the metadata is filled in in Chrome | see "Upload" below |
 
 ## 1. Data and rounds
-- GDP per capita: World Bank `NY.GDP.PCAP.CD`, latest year 2019–2024 per country. The sandbox can't reach the API, so it
-  was fetched from Ahmed's Chrome tab (`api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=2000&date=2019:2024`),
-  compacted to CSV with JS in the page, read with get_page_text. World average 2024 = $13,717.
+- GDP per capita: World Bank `NY.GDP.PCAP.CD`, latest year 2019–2024 per country. The build machine can't reach the API, so it
+  was fetched from a Chrome tab (`api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=2000&date=2019:2024`),
+  compacted to CSV with JS in the page, then read off the page. World average 2024 = $13,717.
 - Land borders: mledoze/countries (Sri Lanka–India border removed).
 - `rich_data.py` plays the game: intro (no data, 4 out) → no land neighbours → 3× richer/poorer than ALL neighbours still
   in the chat (with "lonely" removals when a country loses its last neighbour) → 4 plain-number rounds → final = closest
@@ -48,7 +48,7 @@ voices. One long video is made first and the Shorts are cut from it, so ElevenLa
   Switch voice: block's voice chip → More voices → search → hover row → Use → **Escape** (the modal stays open
   otherwise and the next text goes nowhere). Check the voice chip before generating; one beat came out in the wrong voice.
 - Downloads land in `~/Downloads` as `ElevenLabs_<timestamp>_<voice>_….mp3`. Map files to beats by timestamp order,
-  copy them into `~/Downloads/nim_rich_vo/<beat>.mp3` with device_bash, stage, then check duration vs text length.
+  copy them into `~/Downloads/nim_rich_vo/<beat>.mp3`, stage them, then check duration vs text length.
 
 ## 4. Timeline + audio (`rich_timeline.py`)
 - Trims silence from every clip, then lays out events in seconds: `typing` (0.5 s "X is typing…") → `msg` bubble → voice
@@ -81,7 +81,7 @@ A = "RICHER THAN YOUR NEIGHBOURS? OUT!" (Luxembourg, USA, Switzerland), B = "KIC
 
 ## 7. Upload and settings (YouTube Studio, Ahmed's Chrome)
 - Files over 3.8 MB can't go through the browser tool: copy them to `Documents/Number of Motions/<episode>/`, Ahmed
-  drags them into Studio's upload dialog, then Claude fills each draft (Edit draft).
+  drags them into Studio's upload dialog, then each draft is filled in (Edit draft).
 - Title and description: set with JS `execCommand('insertText')` on the dialog's `#textbox` fields (fast, keeps emoji).
 - Long: thumbnail A (file input in the dialog), playlist Last Country Standing, not for kids, no paid promotion,
   **AI use = Yes**, tags, end screen (template "1 video, 1 subscribe", start at the outro), schedule.

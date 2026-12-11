@@ -55,6 +55,6 @@ if __name__ == "__main__":
     out.append(DESC.format(chapters="\n".join(f"{a} {b}" for a, b in chapters)))
     out.append("TAGS\n" + ", ".join(TAGS))
     txt = "\n".join(out)
-    open("/downloads/wc_meta.txt", "w").write(txt)
+    open(os.environ.get("WC_META_OUT", "wc_meta.txt"), "w").write(txt)
     print(txt[:1400])
     print("...\nt_win", round(ch.t_win, 1), "total", round(ch.total, 1))

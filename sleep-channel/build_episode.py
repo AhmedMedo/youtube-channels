@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build one v3 episode end to end: 8 hours, a title card that dissolves into black, one file.
 
-    python3 build_episode.py 6 --out-dir /home/claude/out/ep006
+    python3 build_episode.py 6 --out-dir out/ep006
 
 This is the ONLY build command for the sleep channel. It replaces render_scene.py + make_extras.py,
 which built the v2 three-upload pack. It exists because every step below has a trap in it that cost
@@ -223,7 +223,7 @@ def main():
     d = metadata.plan(a.episode)
     if a.hours:
         d["hours"] = a.hours
-    out_dir = a.out_dir or f"/home/claude/out/ep{a.episode:03d}"
+    out_dir = a.out_dir or os.path.join("out", f"ep{a.episode:03d}")
     os.makedirs(out_dir, exist_ok=True)
     json.dump(d, open(os.path.join(out_dir, f"ep{a.episode:03d}.json"), "w"), indent=1)
     log = lambda m: print(m, flush=True)
