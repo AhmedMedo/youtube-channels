@@ -103,7 +103,9 @@ Related video was set to the episode on all three Ep 4 Shorts on Dec 10, each sa
 
 Shorts pin lines (each posted and pinned once its video is public):
 
-- Dec 11, Your Deleted Photo Is Still There - approved Dec 11 00:53 after the first wording was held:
+- Dec 11, Your Deleted Photo Is Still There (https://www.youtube.com/shorts/NxtdSdQl3JE) - approved
+  Dec 11 00:53 after the first wording was held, then posted and pinned Dec 11 18:24 Cairo. The
+  watch page shows "Pinned by @InsideOneTap" after a reload:
   > Subscribe, one new episode every week about the thing your phone does without telling you.
   > Quick one: on iPhone, did you know you can usually recover a deleted photo from Recently Deleted for up to 30 days?
 - Dec 12, Free Is Not Empty:
