@@ -1,0 +1,140 @@
+[
+ {
+  "id": "b01",
+  "scene": "off",
+  "chapter": "01 · THE OFF SWITCH",
+  "text": "You slide to power off. The screen goes black. And you think it is asleep. [whispering] It is not. [excited] Apple says it can still find your iPhone, even when it is powered off. So who is it talking to?"
+ },
+ {
+  "id": "b02",
+  "scene": "intro",
+  "chapter": "01 · THE OFF SWITCH",
+  "text": "Tonight we open up the off switch. What off really means, what keeps running in the dark, and the one moment your phone finally goes quiet. This is Inside One Tap."
+ },
+ {
+  "id": "b03",
+  "scene": "decide",
+  "chapter": "02 · OFF IS A DECISION",
+  "text": "Start with the button. When you slide to power off, nothing in the phone cuts a wire. A piece of software decides to stop. It closes your apps, and shuts the main system down. The screen, the apps, the notifications. That part really does stop."
+ },
+ {
+  "id": "b04",
+  "scene": "crowd",
+  "chapter": "02 · OFF IS A DECISION",
+  "text": "But a phone is not one machine. It is a crowd of small chips sharing one battery. And some of those chips have jobs that never needed the main system at all. Apple's own security guide describes one of them: a radio chip that can finish a tap at the gate while the main system is not even running."
+ },
+ {
+  "id": "b05",
+  "scene": "house",
+  "chapter": "02 · OFF IS A DECISION",
+  "text": "Think of a big house at night. The family goes to bed, the lights go out, the music stops. But the fridge keeps humming, the clock keeps ticking, and the doorbell still works. Your phone at night is that house. Off is lights out, not everyone gone."
+ },
+ {
+  "id": "b06",
+  "scene": "dead",
+  "chapter": "03 · DEAD IS NOT EMPTY",
+  "text": "Which brings us to the battery. You know that moment. The phone dies on you. Black screen. No response. It feels completely empty. But Apple's security guide says something surprising about that exact moment."
+ },
+ {
+  "id": "b07",
+  "scene": "reserve",
+  "chapter": "03 · DEAD IS NOT EMPTY",
+  "text": "When iOS is not running because your iPhone needs charging, there may still be enough power in the battery for Express Card transactions. Apple calls it the power reserve. So the phone is dead to you. [whispering] But not to everyone."
+ },
+ {
+  "id": "b08",
+  "scene": "icon",
+  "chapter": "03 · DEAD IS NOT EMPTY",
+  "text": "You can even see it. Apple says that when your iPhone needs charging, pressing the side button shows a low battery icon, along with text saying Express Cards are available to use. A phone that is dead, telling you what it can still do."
+ },
+ {
+  "id": "b09",
+  "scene": "wallet",
+  "chapter": "04 · THE WALLET THAT STAYS AWAKE",
+  "text": "Here is what that looks like. Express Mode lets some cards, passes and keys in Apple Wallet work without waking or unlocking your phone. No Face ID. No passcode. And Apple says power reserve keeps some of them working for up to five hours after your iPhone needs charging."
+ },
+ {
+  "id": "b10",
+  "scene": "gate",
+  "chapter": "04 · THE WALLET THAT STAYS AWAKE",
+  "text": "So you hold a dead phone to the gate. The little radio chip has the whole conversation by itself. And the only sign it worked is a buzz in your hand. Apple says there is no notification at all. Just haptics."
+ },
+ {
+  "id": "b11",
+  "scene": "peek",
+  "chapter": "04 · THE WALLET THAT STAYS AWAKE",
+  "text": "Apple even warns you not to keep checking. Pressing the side button again and again to see which cards still work can use up the reserve. Every peek costs a little of those five hours."
+ },
+ {
+  "id": "b12",
+  "scene": "twist",
+  "chapter": "05 · OFF IS NOT DEAD",
+  "text": "Now here is the twist. If you turn the phone off yourself, the normal way, that trick switches off too. Apple's guide says a standard shutdown disables it. So a dead battery is still a wallet. Your own off is just a phone. Off and dead are not the same thing."
+ },
+ {
+  "id": "b13",
+  "scene": "score",
+  "chapter": "05 · OFF IS NOT DEAD",
+  "text": "Quick score so far. Main system off: apps, screen, notifications, all stopped. Battery dead: still pays for the train, for a few hours. Phone switched off by you: the wallet trick is gone. Now let us find out what is left running when it is off for real."
+ },
+ {
+  "id": "b14",
+  "scene": "find",
+  "chapter": "06 · STILL FINDABLE",
+  "text": "Then there is the bigger one. Being found. Apple's own Find My page says it plainly: to make sure you can find your devices even if they are powered off or disconnected, check that you turned on the Find My network."
+ },
+ {
+  "id": "b15",
+  "scene": "network",
+  "chapter": "06 · STILL FINDABLE",
+  "text": "Even if they are powered off. So how do you find something that is off? You let strangers help. Apple says the Find My network is a crowd of over a billion Apple devices using Bluetooth. Your phone gives off a tiny signal, any Apple device passing close by can hear it, and an approximate location comes back to you."
+ },
+ {
+  "id": "b16",
+  "scene": "quiet",
+  "chapter": "06 · STILL FINDABLE",
+  "text": "The person walking past never has to do a thing. Apple says it is all anonymous and encrypted, to protect everyone's privacy. Think of a lighthouse, and a stream of passing ships, and nobody ever exchanging names."
+ },
+ {
+  "id": "b17",
+  "scene": "last_loc",
+  "chapter": "06 · STILL FINDABLE",
+  "text": "Apple adds one more safety net. Turn on Send Last Location, and when the battery is low, your iPhone sends its location to Apple before it goes dark. So even if nobody walks past later, you still know the last place it was seen."
+ },
+ {
+  "id": "b18",
+  "scene": "android",
+  "chapter": "07 · ANDROID TOO",
+  "text": "And this is not only an iPhone thing. Google says its Find Hub network can locate Pixel 8, Pixel 9 and Pixel 10 phones for several hours, even if the battery runs out or the phone is powered off. Nearby devices pick it up over Bluetooth. Same basic idea."
+ },
+ {
+  "id": "b19",
+  "scene": "settings",
+  "chapter": "07 · ANDROID TOO",
+  "text": "With conditions. Google says nearby devices only report your phone if it has a PIN, pattern or password set, and offline finding is not turned off. Apple asks you to switch on the Find My network. So there are settings on both sides worth checking tonight."
+ },
+ {
+  "id": "b20",
+  "scene": "why",
+  "chapter": "08 · WHY BUILD IT",
+  "text": "Why would anyone design a phone that refuses to fully sleep? Because the moment you most need your phone is exactly the moment it cannot help you. Lost in a taxi. Battery at zero. Standing at the gate with a black screen. Off used to be the end of the story. Now it is one more situation the phone plans for."
+ },
+ {
+  "id": "b21",
+  "scene": "states",
+  "chapter": "08 · WHY BUILD IT",
+  "text": "So your phone really has three kinds of off. Asleep, when the screen is dark but the phone is still fully on. Switched off, when the main system stops but finding can keep going. And dead, when the battery hands its last bit of power to the few jobs that matter most."
+ },
+ {
+  "id": "b22",
+  "scene": "last",
+  "chapter": "09 · THE LAST LIGHT",
+  "text": "So does it ever truly stop? Yes. A reserve is small, and it runs out. Apple says up to five hours for the wallet. Google says several hours for finding. After that, the last tiny radios go dark too, and your phone is finally, honestly off."
+ },
+ {
+  "id": "b23",
+  "scene": "outro",
+  "chapter": "10 · THE RULE",
+  "text": "So. The screen sleeps first. The apps sleep next. But a few tiny jobs keep one eye open: paying for your ride, and getting you found. Your phone never really turns off. It just turns down. [excited] Subscribe, and catch the next tap."
+ }
+]

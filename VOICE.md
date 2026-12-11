@@ -6,7 +6,8 @@ Two engines are in use and they are not interchangeable:
 
 | Channel | Engine | Voice | Whose account | Cost |
 |---|---|---|---|---|
-| Inside One Tap | our own speech tool (`tools speak`), Gemini TTS | Leda | nobody's; runs on our side | none, no credits of any kind |
+| Inside One Tap, Ep 1-4 | our own speech tool (`tools speak`), Gemini TTS | Leda | nobody's; runs on our side | none, no credits of any kind |
+| Inside One Tap, from Ep 5 | ElevenLabs (connector `creative_generate_speech`), model `eleven_v4` | Ayla | Ahmed's ElevenLabs account | credits, see below |
 | Numbers in Motion group-chat videos | ElevenLabs web Text to Speech, Eleven v4 | one per character, 8 in the cast | Ahmed's signed-in ElevenLabs session | credits, see below |
 
 Labels used below:
@@ -17,12 +18,28 @@ Labels used below:
 
 ## Inside One Tap
 
-### Engine and voice (verified from files)
+### Voice change, Ep 5 (Dec 11 2026)
+
+From Ep 5 the narrator is **ElevenLabs Ayla** (voice id `b8JMPeNuVrqqWExQc8e9`, model `eleven_v4`),
+chosen by Ahmed as the closest match to Leda. Ep 1-4 stay on Leda, as described below.
+
+- Generated with the ElevenLabs connector's `creative_generate_speech`, one take per line, one call
+  per beat. A call is never repeated to retry, because each call is charged.
+- Delivery comes from ElevenLabs tags inside the line itself (`[whispering]`, `[excited]`), so the
+  spoken text in `inside-one-tap/ep5/beats.json` is the full prompt; there are no direction files.
+- The Shorts have their own three lines (`ep5/shorts_scripts.md`), about 481 credits for the three.
+- Mixing is the same steps as below (`ep5/scripts/build_audio_ep5.py`). The Shorts mix
+  (`build_shorts_audio_ep5.py`) places each voice line untrimmed at 0.15 s with its own accents and a
+  quiz-style bed at 124 bpm normalized to 0.14.
+- Not deterministic either: a re-generated line comes back with different timing, so the timeline,
+  cues and mix must be rebuilt after it.
+
+### Engine and voice, Ep 1-4 (verified from files)
 
 - The tool is `tools speak`. The speaking reference describes it as Gemini TTS and names the model **Gemini 3.8 Flash TTS**.
 - The channel narrator voice is **Leda**, Google's youthful female prebuilt voice.
-- It needs no account of Ahmed's and spends no ElevenLabs credits. Nothing in this channel has ever called ElevenLabs.
-- One voice for the whole channel, every beat of every episode. Do not switch it: the packs hand the same narrator description to each new episode.
+- It needs no account of Ahmed's and spends no ElevenLabs credits. Ep 1-4 never called ElevenLabs.
+- One voice for every beat of Ep 1-4: the packs handed the same narrator description to each episode. Ep 5 changed the voice on Ahmed's choice; see above.
 
 ### How a beat sheet becomes audio
 
@@ -122,6 +139,6 @@ The one long is made first and the Shorts are cut from it, so credits are spent 
 
 ## Rules that apply to both
 
-- No keys, tokens, passwords or account details belong in this repo. The ElevenLabs path is a signed-in browser session; the Inside One Tap path needs no account at all.
+- No keys, tokens, passwords or account details belong in this repo. The Numbers in Motion ElevenLabs path is a signed-in browser session, and the Inside One Tap Ep 5 path is the ElevenLabs connector; neither puts a key in a file.
 - Record the engine, the voice and the model in the episode's own notes when it ships, so the next person does not have to infer it from a pack.
 - If a voice changes for any reason, write it down here and in the channel playbook in the same commit.

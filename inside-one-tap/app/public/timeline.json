@@ -1,148 +1,330 @@
 {
  "fps": 30,
- "dur": 160.96,
+ "dur": 395.23,
  "scenes": [
   {
-   "id": "hook",
+   "id": "off",
    "beat": "b01",
    "t": 0.7,
-   "dur": 16.42,
-   "chapter": "01 \u00b7 THE TAP",
-   "caption": "You tap delete. The photo vanishes."
+   "dur": 13.79,
+   "chapter": "01 \u00b7 THE OFF SWITCH",
+   "caption": "Off is not asleep."
   },
   {
-   "id": "addr",
+   "id": "intro",
    "beat": "b02",
-   "t": 17.12,
-   "dur": 13.34,
-   "chapter": "02 \u00b7 THE ADDRESS",
-   "caption": "A file is an address, not a thing."
+   "t": 14.49,
+   "dur": 13.11,
+   "chapter": "01 \u00b7 THE OFF SWITCH",
+   "caption": "Three questions about the off switch."
   },
   {
-   "id": "bin",
+   "id": "decide",
    "beat": "b03",
-   "t": 30.46,
-   "dur": 16.42,
-   "chapter": "03 \u00b7 THE BIN",
-   "caption": "Thirty days of gone that is not gone."
+   "t": 27.6,
+   "dur": 16.84,
+   "chapter": "02 \u00b7 OFF IS A DECISION",
+   "caption": "Off is a decision made by software."
   },
   {
-   "id": "free",
+   "id": "crowd",
    "beat": "b04",
-   "t": 46.88,
-   "dur": 16.5,
-   "chapter": "04 \u00b7 FREE",
-   "caption": "Free is not empty."
+   "t": 44.44,
+   "dur": 19.22,
+   "chapter": "02 \u00b7 OFF IS A DECISION",
+   "caption": "A phone is a crowd of chips."
   },
   {
-   "id": "key",
+   "id": "house",
    "beat": "b05",
-   "t": 63.38,
-   "dur": 19.14,
-   "chapter": "05 \u00b7 THE KEY",
-   "caption": "The key is the eraser."
+   "t": 63.66,
+   "dur": 18.68,
+   "chapter": "02 \u00b7 OFF IS A DECISION",
+   "caption": "Lights out, not everyone gone."
   },
   {
-   "id": "copy",
+   "id": "dead",
    "beat": "b06",
-   "t": 82.52,
-   "dur": 14.94,
-   "chapter": "06 \u00b7 THE COPY",
-   "caption": "It was never only here."
+   "t": 82.34,
+   "dur": 15.74,
+   "chapter": "03 \u00b7 DEAD IS NOT EMPTY",
+   "caption": "Dead feels empty."
   },
   {
-   "id": "backup",
+   "id": "reserve",
    "beat": "b07",
-   "t": 97.46,
-   "dur": 16.94,
-   "chapter": "07 \u00b7 THE BACKUP",
-   "caption": "The copy you forgot about."
+   "t": 98.08,
+   "dur": 15.0,
+   "chapter": "03 \u00b7 DEAD IS NOT EMPTY",
+   "caption": "The power reserve."
   },
   {
-   "id": "msg",
+   "id": "icon",
    "beat": "b08",
-   "t": 114.4,
-   "dur": 14.94,
-   "chapter": "08 \u00b7 THE MESSAGE",
-   "caption": "Two sides, two outcomes."
+   "t": 113.08,
+   "dur": 15.67,
+   "chapter": "03 \u00b7 DEAD IS NOT EMPTY",
+   "caption": "A dead phone telling you what it can do."
   },
   {
-   "id": "recv",
+   "id": "wallet",
    "beat": "b09",
-   "t": 129.34,
-   "dur": 13.78,
-   "chapter": "09 \u00b7 THE RULE",
-   "caption": "Delete works on your copy."
+   "t": 128.75,
+   "dur": 18.92,
+   "chapter": "04 \u00b7 THE WALLET THAT STAYS AWAKE",
+   "caption": "Up to five hours, no unlock."
+  },
+  {
+   "id": "gate",
+   "beat": "b10",
+   "t": 147.67,
+   "dur": 14.53,
+   "chapter": "04 \u00b7 THE WALLET THAT STAYS AWAKE",
+   "caption": "No notification. Just a buzz."
+  },
+  {
+   "id": "peek",
+   "beat": "b11",
+   "t": 162.2,
+   "dur": 12.61,
+   "chapter": "04 \u00b7 THE WALLET THAT STAYS AWAKE",
+   "caption": "Every peek costs a little."
+  },
+  {
+   "id": "twist",
+   "beat": "b12",
+   "t": 174.81,
+   "dur": 19.55,
+   "chapter": "05 \u00b7 OFF IS NOT DEAD",
+   "caption": "Off and dead are not the same."
+  },
+  {
+   "id": "score",
+   "beat": "b13",
+   "t": 194.36,
+   "dur": 18.91,
+   "chapter": "05 \u00b7 OFF IS NOT DEAD",
+   "caption": "The score so far."
+  },
+  {
+   "id": "find",
+   "beat": "b14",
+   "t": 213.27,
+   "dur": 14.9,
+   "chapter": "06 \u00b7 STILL FINDABLE",
+   "caption": "Findable, even powered off."
+  },
+  {
+   "id": "network",
+   "beat": "b15",
+   "t": 228.17,
+   "dur": 21.69,
+   "chapter": "06 \u00b7 STILL FINDABLE",
+   "caption": "Strangers help, without knowing it."
+  },
+  {
+   "id": "quiet",
+   "beat": "b16",
+   "t": 249.86,
+   "dur": 15.41,
+   "chapter": "06 \u00b7 STILL FINDABLE",
+   "caption": "Anonymous and encrypted."
+  },
+  {
+   "id": "last_loc",
+   "beat": "b17",
+   "t": 265.27,
+   "dur": 15.44,
+   "chapter": "06 \u00b7 STILL FINDABLE",
+   "caption": "Send Last Location."
+  },
+  {
+   "id": "android",
+   "beat": "b18",
+   "t": 280.71,
+   "dur": 18.01,
+   "chapter": "07 \u00b7 ANDROID TOO",
+   "caption": "Pixel phones do it too."
+  },
+  {
+   "id": "settings",
+   "beat": "b19",
+   "t": 298.72,
+   "dur": 17.33,
+   "chapter": "07 \u00b7 ANDROID TOO",
+   "caption": "Settings worth checking tonight."
+  },
+  {
+   "id": "why",
+   "beat": "b20",
+   "t": 316.05,
+   "dur": 21.42,
+   "chapter": "08 \u00b7 WHY BUILD IT",
+   "caption": "Built for the worst moment."
+  },
+  {
+   "id": "states",
+   "beat": "b21",
+   "t": 337.47,
+   "dur": 19.02,
+   "chapter": "08 \u00b7 WHY BUILD IT",
+   "caption": "Three kinds of off."
+  },
+  {
+   "id": "last",
+   "beat": "b22",
+   "t": 356.49,
+   "dur": 19.79,
+   "chapter": "09 \u00b7 THE LAST LIGHT",
+   "caption": "Finally, honestly off."
   },
   {
    "id": "outro",
-   "beat": "b10",
-   "t": 143.12,
-   "dur": 17.44,
-   "chapter": "10 \u00b7 END",
-   "caption": "Gone from your eyes. Not from everywhere."
+   "beat": "b23",
+   "t": 376.28,
+   "dur": 18.55,
+   "chapter": "10 \u00b7 THE RULE",
+   "caption": "It just turns down."
   }
  ],
  "vo": [
   {
    "id": "b01",
    "t": 1.05,
-   "dur": 15.52,
+   "dur": 12.89,
    "file": "vo/b01.wav"
   },
   {
    "id": "b02",
-   "t": 17.47,
-   "dur": 12.44,
+   "t": 14.84,
+   "dur": 12.21,
    "file": "vo/b02.wav"
   },
   {
    "id": "b03",
-   "t": 30.81,
-   "dur": 15.52,
+   "t": 27.95,
+   "dur": 15.94,
    "file": "vo/b03.wav"
   },
   {
    "id": "b04",
-   "t": 47.23,
-   "dur": 15.6,
+   "t": 44.79,
+   "dur": 18.32,
    "file": "vo/b04.wav"
   },
   {
    "id": "b05",
-   "t": 63.73,
-   "dur": 18.24,
+   "t": 64.01,
+   "dur": 17.78,
    "file": "vo/b05.wav"
   },
   {
    "id": "b06",
-   "t": 82.87,
-   "dur": 14.04,
+   "t": 82.69,
+   "dur": 14.84,
    "file": "vo/b06.wav"
   },
   {
    "id": "b07",
-   "t": 97.81,
-   "dur": 16.04,
+   "t": 98.43,
+   "dur": 14.1,
    "file": "vo/b07.wav"
   },
   {
    "id": "b08",
-   "t": 114.75,
-   "dur": 14.04,
+   "t": 113.43,
+   "dur": 14.77,
    "file": "vo/b08.wav"
   },
   {
    "id": "b09",
-   "t": 129.69,
-   "dur": 12.88,
+   "t": 129.1,
+   "dur": 18.02,
    "file": "vo/b09.wav"
   },
   {
    "id": "b10",
-   "t": 143.47,
-   "dur": 15.24,
+   "t": 148.02,
+   "dur": 13.63,
    "file": "vo/b10.wav"
+  },
+  {
+   "id": "b11",
+   "t": 162.55,
+   "dur": 11.71,
+   "file": "vo/b11.wav"
+  },
+  {
+   "id": "b12",
+   "t": 175.16,
+   "dur": 18.65,
+   "file": "vo/b12.wav"
+  },
+  {
+   "id": "b13",
+   "t": 194.71,
+   "dur": 18.01,
+   "file": "vo/b13.wav"
+  },
+  {
+   "id": "b14",
+   "t": 213.62,
+   "dur": 14.0,
+   "file": "vo/b14.wav"
+  },
+  {
+   "id": "b15",
+   "t": 228.52,
+   "dur": 20.79,
+   "file": "vo/b15.wav"
+  },
+  {
+   "id": "b16",
+   "t": 250.21,
+   "dur": 14.51,
+   "file": "vo/b16.wav"
+  },
+  {
+   "id": "b17",
+   "t": 265.62,
+   "dur": 14.54,
+   "file": "vo/b17.wav"
+  },
+  {
+   "id": "b18",
+   "t": 281.06,
+   "dur": 17.11,
+   "file": "vo/b18.wav"
+  },
+  {
+   "id": "b19",
+   "t": 299.07,
+   "dur": 16.43,
+   "file": "vo/b19.wav"
+  },
+  {
+   "id": "b20",
+   "t": 316.4,
+   "dur": 20.52,
+   "file": "vo/b20.wav"
+  },
+  {
+   "id": "b21",
+   "t": 337.82,
+   "dur": 18.12,
+   "file": "vo/b21.wav"
+  },
+  {
+   "id": "b22",
+   "t": 356.84,
+   "dur": 18.89,
+   "file": "vo/b22.wav"
+  },
+  {
+   "id": "b23",
+   "t": 376.63,
+   "dur": 16.35,
+   "file": "vo/b23.wav"
   }
  ]
 }

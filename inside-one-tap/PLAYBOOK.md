@@ -11,8 +11,18 @@ Channel id `UCaMXm3gifVaJhuMjN2WVQyA`.
 |---|---|---|---|---|
 | 1 | What Happens When You Tap to Pay? | 3:18 | Nov 29 2026 ~23:26 | https://youtu.be/hWMmDQvJlcQ |
 | 2 | What Happens When You Tap Send on WhatsApp? | 3:21 | Dec 2 2026 | https://youtu.be/vE5Y1tsrunc |
-| 3 | What Happens When You Tap the Shutter? | 2:47 | Dec 7 2026 18:00 | https://youtu.be/YraDI01MM0Y |
+| 3 | Half of Every Photo You Take Was Invented | 2:50 | Dec 7 2026 18:00 | https://youtu.be/YraDI01MM0Y |
 | 4 | What Happens When You Tap Delete? - Is It Really Gone? | 2:41 | Dec 10 2026 11:00 | https://youtu.be/Fexw1-MZnGM |
+| 5 | Your Phone Never Really Turns Off | 6:36 | Dec 11 2026 02:36 | https://youtu.be/m5mJXTQylg8 |
+
+Ep 3 was first published as "What Happens When You Tap the Shutter?" and renamed later; the table holds the
+current title as read from the channel on Dec 11. Its Shorts, 18:00 Cairo:
+
+| Date | Title | Link |
+|---|---|---|
+| Dec 8 | Half This Photo Was Invented #shorts | https://www.youtube.com/shorts/KU5UUxZJvf0 |
+| Dec 9 | This Photo Never Existed #shorts | https://www.youtube.com/shorts/NRNRCmOz8Y4 |
+| Dec 10 | The Click Is Fake #shorts | https://www.youtube.com/shorts/zIfMu8PLK5U |
 
 Ep 4 Shorts, 18:00 Cairo, one per day:
 
@@ -20,7 +30,7 @@ Ep 4 Shorts, 18:00 Cairo, one per day:
 |---|---|---|
 | Dec 11 | Your Deleted Photo Is Still There #shorts | https://www.youtube.com/shorts/NxtdSdQl3JE |
 | Dec 12 | Free Is Not Empty #shorts | https://www.youtube.com/shorts/sCTpnGkEcXQ |
-| Dec 13 | The Key Is the Eraser #shorts | https://www.youtube.com/shorts/Jqykyhav7kY |
+| Dec 13 | The Key Is the Eraser #shorts | https://www.youtube.com/shorts/Jqvkyhav7kY |
 
 ## Rules
 
@@ -89,7 +99,7 @@ Related video was set to the episode on all three Ep 4 Shorts on Dec 10, each sa
 |---|---|---|
 | Your Deleted Photo Is Still There | https://www.youtube.com/shorts/NxtdSdQl3JE | Fexw1-MZnGM |
 | Free Is Not Empty | https://www.youtube.com/shorts/sCTpnGkEcXQ | Fexw1-MZnGM |
-| The Key Is the Eraser | https://www.youtube.com/shorts/Jqykyhav7kY | Fexw1-MZnGM |
+| The Key Is the Eraser | https://www.youtube.com/shorts/Jqvkyhav7kY | Fexw1-MZnGM |
 
 Shorts pin lines (each posted and pinned once its video is public):
 
@@ -116,3 +126,63 @@ a correction in the comments.
 
 Both channels: this repo stays current, and every detail of the work is recorded here, not only in
 chat. Keep the episode tables, links, pin texts and dates in this file in step with the channel.
+
+## Ep 5 and the new format (Dec 11 2026)
+
+Ep 5 is the first episode in the new format Ahmed asked for:
+
+- 6 to 9 minutes, built on one strong claim, and the title is that claim as a surprise
+  ("Your Phone Never Really Turns Off").
+- First reveal before second 15.
+- Thumbnail: a real phone as the hero, 3 words at most, Dot in the corner
+  (`assets/ep5/thumbnail.png`).
+- Shorts are standalone, not cut from the long: their own script, their own voice lines, their own
+  Remotion compositions, vertical, under 30 s, claim in the first second, ending that loops back to the
+  opening visual.
+- Every factual claim cites the vendor's own page (Apple Platform Security guide, Apple Express Mode
+  and Find My support pages, Google Find Hub help), and the description lists them.
+- New narrator voice from Ep 5: ElevenLabs Ayla, see [`VOICE.md`](../VOICE.md).
+
+Ep 5 Shorts, published Public on Dec 11:
+
+| Short | Title | Public | Link |
+|---|---|---|---|
+| S1 | Your iPhone Pays With a Dead Battery #shorts | Dec 11 02:36 Cairo | https://www.youtube.com/shorts/S62q9_lLLEI |
+| S2 | A Switched-Off iPhone Can Still Be Found #shorts | Dec 11 02:36 Cairo | https://www.youtube.com/shorts/SkGjt56mSuY |
+| S3 | Your Pixel Keeps Talking After It Dies #shorts | waiting, see below | - |
+
+S3 is uploaded to vidIQ as a draft and waits on vidIQ's free-plan limit of 3 YouTube uploads a day
+(the episode and S1 and S2 used them on Dec 11). The limit resets at 10:00 Cairo.
+
+Not done yet for Ep 5: pin comments on the episode and Shorts, and Related video on the Shorts.
+Both still need Ahmed's approved wording / go-ahead.
+
+### Where the Ep 5 files are
+
+- `ep5/beats.json` - the 23 spoken beats (b01-b23) with scene and chapter; `text` is what was spoken,
+  including ElevenLabs delivery tags such as `[whispering]` and `[excited]`.
+- `ep5/title_description.txt` - the title and description exactly as uploaded.
+- `ep5/shorts_scripts.md`, `ep5/shorts/titles_descriptions.md` - Shorts scripts, titles and descriptions.
+- `ep5/shorts/words.json` - word timings of the Shorts voice lines, used for the word-synced captions.
+- `ep5/scripts/build_audio_ep5.py`, `build_timeline_ep5.py`, `build_shorts_audio_ep5.py` - the mix and
+  timeline steps. Run them from the episode's work folder or set `IOT_WORK`, `IOT_APP`, `IOT_SHARED`.
+- App: `app/src/scenes/ep5/` (chapter scenes), `app/src/scenes/Intro.tsx`, `Off.tsx`,
+  `app/src/components/Kit.tsx`, `app/src/lib/cue.ts` (word cues from `public/cues.json`),
+  `app/src/shorts5/Short5.tsx` (compositions S1, S2, S3 at 1080x1920). The Ep 4 app state is at
+  commit 43eb93b.
+- Audio (`*.wav`) and video (`*.mp4`) stay out of git, as before.
+
+Render: `npx remotion render src/index.ts Main out/ep5.mp4 --gl=swiftshader`, and the same with `S1`,
+`S2`, `S3` for the Shorts, then the mux with `loudnorm I=-14`.
+
+### Publishing through vidIQ (from Ep 5)
+
+Ep 5 and its Shorts were published through the vidIQ connector instead of Studio:
+
+1. Upload the mp4 with vidIQ's video upload (the episode went as a 25 MB copy, x264).
+2. Thumbnail: vidIQ takes it from a public URL, so it was committed to this repo first and passed as
+   the raw GitHub link.
+3. Create a YouTube draft with title, description, Public, category Science & Technology, thumbnail;
+   then publish it and read the live link back.
+4. Free plan: 3 YouTube uploads a day; plan the episode and Shorts around it.
+

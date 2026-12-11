@@ -18,11 +18,22 @@ import {Backup} from './scenes/Backup';
 import {Msg} from './scenes/Msg';
 import {Recv} from './scenes/Recv';
 import {Outro} from './scenes/Outro';
+import {Off} from './scenes/Off';
+import {Intro} from './scenes/Intro';
+import {Decide, Crowd, House} from './scenes/ep5/Ch2';
+import {Dead, Reserve, Icon} from './scenes/ep5/Ch3';
+import {Wallet, Gate, Peek} from './scenes/ep5/Ch4';
+import {Twist, Score} from './scenes/ep5/Ch5';
+import {Find, Network, Quiet, LastLoc} from './scenes/ep5/Ch6';
+import {Android, Settings} from './scenes/ep5/Ch7';
+import {Why, States, Last} from './scenes/ep5/Ch8';
+import {Out5} from './scenes/ep5/Out';
 
 const TLJ: any = TL;
 const SCENE: Record<string, React.FC<{d: number}>> = {
-  hook: Hook, addr: Addr, bin: Bin, free: Free, key: Key,
-  copy: Copy, backup: Backup, msg: Msg, recv: Recv, outro: Outro,
+  off: Off, intro: Intro, decide: Decide, crowd: Crowd, house: House, dead: Dead, reserve: Reserve, icon: Icon,
+  wallet: Wallet, gate: Gate, peek: Peek, twist: Twist, score: Score, find: Find, network: Network, quiet: Quiet,
+  last_loc: LastLoc, android: Android, settings: Settings, why: Why, states: States, last: Last, outro: Out5,
 };
 
 

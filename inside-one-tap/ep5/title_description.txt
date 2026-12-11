@@ -1,0 +1,32 @@
+TITLE
+Your Phone Never Really Turns Off
+
+DESCRIPTION
+Off is not the same as gone. Your phone keeps a few jobs running after the screen goes dark.
+
+On an iPhone that needs charging, Apple says there may still be enough power for Express Card transactions: with Express Mode on, some cards, passes and keys can keep working for up to five hours from the power reserve. A normal shutdown you do yourself turns that reserve off, so off and dead are not the same thing.
+
+Finding keeps going too. Apple says a powered-off device may still be found through the Find My network for up to 24 hours, with help from nearby Apple devices over Bluetooth, and Send Last Location sends your iPhone's location to Apple when the battery is low. Google says Pixel 8, 9 and 10 phones can be located for several hours after the battery runs out or the phone is powered off, through the Find Hub network, as long as a PIN, pattern or password is set and offline finding is not turned off.
+
+Your phone never really turns off. It just turns down.
+
+Chapters
+0:00 The off switch
+0:27 Off is a decision
+1:22 Dead is not empty
+2:08 The wallet that stays awake
+2:54 Off is not dead
+3:33 Still findable
+4:40 Android too
+5:16 Why build it
+5:56 The last light
+6:16 The rule
+
+Sources
+Apple: How to turn on Find My (Find My network, Send Last Location) - https://support.apple.com/en-us/102648
+Apple Personal Safety guide: Find My and location sharing (found for up to 24 hours after power off) - https://support.apple.com/guide/personal-safety/find-my-and-location-sharing-ips05ede4573/web
+Apple: Express Mode and power reserve (up to five hours) - https://support.apple.com/en-us/105123
+Apple Platform Security: Express Cards with power reserve (user-initiated shutdown disables it) - https://support.apple.com/guide/security/sec90cd29d1f/web
+Google Pixel Help: find a lost Pixel with Find Hub (several hours after power off) - https://support.google.com/pixelphone/answer/9338817
+
+Narration: AI voice.
