@@ -108,7 +108,8 @@ Shorts pin lines (each posted and pinned once its video is public):
   watch page shows "Pinned by @InsideOneTap" after a reload:
   > Subscribe, one new episode every week about the thing your phone does without telling you.
   > Quick one: on iPhone, did you know you can usually recover a deleted photo from Recently Deleted for up to 30 days?
-- Dec 12, Free Is Not Empty:
+- Dec 12, Free Is Not Empty (https://www.youtube.com/shorts/sCTpnGkEcXQ) - wording approved Dec 9
+  20:55, posted and pinned Dec 12 18:14 Cairo, verified "Pinned by @InsideOneTap" after a reload:
   > Subscribe, one new episode every week about the thing your phone does without telling you.
   > So tell me: what is still sitting on your phone that you thought you deleted?
 - Dec 13, The Key Is the Eraser:
