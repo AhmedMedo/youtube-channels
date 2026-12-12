@@ -13,7 +13,7 @@ Channel id `UCaMXm3gifVaJhuMjN2WVQyA`.
 | 2 | What Happens When You Tap Send on WhatsApp? | 3:21 | Dec 2 2026 | https://youtu.be/vE5Y1tsrunc |
 | 3 | Half of Every Photo You Take Was Invented | 2:50 | Dec 7 2026 18:00 | https://youtu.be/YraDI01MM0Y |
 | 4 | What Happens When You Tap Delete? - Is It Really Gone? | 2:41 | Dec 10 2026 11:00 | https://youtu.be/Fexw1-MZnGM |
-| 5 | Your Phone Never Really Turns Off | 6:36 | Dec 11 2026 02:36 | https://youtu.be/m5mJXTQylg8 |
+| 5 | Your Phone Keeps Working After It Dies | 6:36 | Dec 11 2026 02:36 | https://youtu.be/m5mJXTQylg8 |
 
 Ep 3 was first published as "What Happens When You Tap the Shutter?" and renamed later; the table holds the
 current title as read from the channel on Dec 11. Its Shorts, 18:00 Cairo:
@@ -171,9 +171,9 @@ into the b02 intro ("Tonight we open up the off switch ... This is Inside One Ta
 retention. Go from the hook into the first real fact, with its source, before 0:15. Ahmed is trimming
 that intro out of Ep 5 himself in the Studio editor.
 
-Title and thumbnail test for Ep 5 (not live yet, waiting on Ahmed's pick):
+Title and thumbnail test for Ep 5:
 
-- Live now: "Your Phone Never Really Turns Off", thumbnail "NEVER REALLY OFF" - the title and the
+- Before the test: "Your Phone Never Really Turns Off", thumbnail "NEVER REALLY OFF" - the title and the
   thumbnail say the same abstract thing twice.
 - Title options: "Your Phone Keeps Working After It Dies" / "A Dead iPhone Can Still Pay for Your Train".
 - Thumbnail options: `assets/ep5/thumb_v2/ThumbA.png` "0% STILL PAYS" (dead phone at a card reader),
@@ -181,6 +181,15 @@ Title and thumbnail test for Ep 5 (not live yet, waiting on Ahmed's pick):
   Built in Remotion as compositions `ThumbA` and `ThumbB` (`app/src/Thumb2.tsx`).
 - Rule from here on: the title and thumbnail each carry a different concrete fact, never the same
   words twice.
+- Ahmed picked option 1 on Dec 12. Applied through vidIQ at about 03:00 Cairo on Dec 12 (01:00Z):
+  title "Your Phone Keeps Working After It Dies", thumbnail `assets/ep5/thumb_v2/ThumbA.png`
+  "0% STILL PAYS". The description did not change. The first title is kept in the line above.
+  A vidIQ read right after still showed the old title, which is most likely vidIQ's cached copy;
+  check the title on the channel itself.
+- Baseline to compare against (Ahmed's Studio numbers, first ~20 h, old title and thumbnail):
+  11 views, 346 impressions, CTR 2.9%, average view 12%. Compare CTR on the impressions after the
+  switch, not the lifetime figure. The intro trim in Studio (Ahmed's) will also move retention, so
+  note its date here when it is done.
 
 ### Where the Ep 5 files are
 
