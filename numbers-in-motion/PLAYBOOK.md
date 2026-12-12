@@ -426,3 +426,14 @@ After each is public: set Related video to the long, post and pin its approved c
 - Launch verified in Studio on 10 Dec 22:38 Cairo: `438hImH3Nq0` public at 22:00, title "Nobody Dies Before 75: 193 Countries, One Bar That Keeps Rising", 6:04, no comments at launch.
 - Pinned comment approved by Ahmed 11 Dec 00:53 and posted on the long, two lines: "What age did YOUR country get knocked out at?" then "🌍 Subscribe and watch the full game (193 countries → 1) on the channel!".
 - Full launch and Shorts-pin record: `LAUNCH_2026-12-10_life-expectancy.md`.
+
+## Heat group chat (built 12 Dec 2026, Remotion + ElevenLabs)
+- Long "Saudi Arabia and Egypt Weren't Hot Enough 🔥 193 Countries Group Chat", 6:30, approved for Sat 12 Dec 22:00 Cairo.
+  Average annual temperature 1991–2020 (World Bank CCKP, CRU), Burkina Faso wins the final by 0.08°C, then a bonus round with
+  WMO record holders (USA 56.7°C, Tunisia, Israel, Kuwait, Pakistan, Australia, Argentina, Italy); the average keeps the crown.
+- New in Remotion: smart-home notifications (the admin's AC getting worse each round), side-channel bubbles (The Freezer ❄️,
+  private DM, Gulf 🌴), temperature final board with the rule line, record-holders board, crown card.
+- Description rule used here: do not name the winner in the description either (the first lines show in search).
+- Shorts now get a red "FULL GAME on the channel ▶" banner in the last 4.5 s inside the V layout (`Chat.tsx`, `endP`).
+- Stack: `heat_data.py`, `heat_timeline.py`, `heat_thumb.py`, `remotion_heat/`, `data/chat_heat/`, `out/heat/`.
+- Full record (IDs, schedule, pins): `LAUNCH_2026-12-12_heat.md`.

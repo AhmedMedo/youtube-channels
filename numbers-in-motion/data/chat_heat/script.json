@@ -1,0 +1,651 @@
+{
+ "voices": {
+  "Admin": "Philip - Quiet Authority",
+  "dude": "Little Dude II - Cartoon Character",
+  "genie": "Genie - Hilarious Sidekick",
+  "nerd": "Alan Ace - Nerdy Anime Cartoon Character",
+  "grump": "Wendell - Grizzley troll character",
+  "host": "Odom - Upbeat, Energetic, Playful",
+  "aussie": "Milly - Cheerful Aussie Character",
+  "jess": "Jessica - Playful, Bright, Warm"
+ },
+ "voice_ids": {
+  "Admin": "exurTFaGNF2gnRcPNH8I",
+  "dude": "fBD19tfE58bkETeiwUoC",
+  "genie": "BOJvo8WJ82GISb40oWi9",
+  "nerd": "1riC9LCgsmhq4ZULTvAz",
+  "grump": "m2FyY53BxwLLDu7VNDFb",
+  "host": "7zoixx2reelPHqsL6WsW",
+  "aussie": "BB9S0ZoOunfdUYSciL2X",
+  "jess": "cgSgspJ2msm6clMCkdW9"
+ },
+ "model": "eleven_v4",
+ "beats": [
+  {
+   "id": "r1a",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule one. Below five degrees? [pause] You're out.",
+   "screen": "Rule 1: Below 5°C? Out."
+  },
+  {
+   "id": "r1b",
+   "r": 0,
+   "who": "Russia",
+   "v": "grump",
+   "text": "[offended] Out? I INVENTED winter.",
+   "screen": "Out?? I INVENTED winter."
+  },
+  {
+   "id": "r1c",
+   "r": 0,
+   "who": "Canada",
+   "v": "dude",
+   "text": "[apologetic] Sorry, sorry. [pause] Wait. I'm colder than RUSSIA?",
+   "screen": "Sorry, sorry… wait. I'm colder than RUSSIA? 😳"
+  },
+  {
+   "id": "r1d",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Minus four point oh eight. Yes. [pause] Welcome to the World Group Chat. Today's topic: heat. The bar only goes up.",
+   "screen": "−4.08 vs −3.81. Yes. Welcome to the World Group Chat 🌍 Today: heat. The bar only goes up."
+  },
+  {
+   "id": "r1e",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] And my AC is broken. [pause] So let's be quick.",
+   "screen": "And my AC is broken. So let's be quick."
+  },
+  {
+   "id": "r1f",
+   "r": 0,
+   "who": "Iceland",
+   "v": "jess",
+   "text": "[cheerful] At least I'm not the coldest. Mongolia, say hi!",
+   "screen": "At least I'm not the coldest. Mongolia, say hi 👋"
+  },
+  {
+   "id": "r1g",
+   "r": 0,
+   "who": "Mongolia",
+   "v": "genie",
+   "text": "[proudly] I have horses. [pause] Horses are warm.",
+   "screen": "1.10. I have horses. Horses are warm 🐎"
+  },
+  {
+   "id": "r1h",
+   "r": 0,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Norway created the group “The Freezer ❄️”",
+   "kind": "sys"
+  },
+  {
+   "id": "r2a",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule two. Below ten degrees. [pause] Twenty-five of you, out.",
+   "screen": "Rule 2: Below 10°C? Out."
+  },
+  {
+   "id": "r2b",
+   "r": 1,
+   "who": "United States",
+   "v": "host",
+   "text": "[confident] Relax. I'm at forty-nine.",
+   "screen": "Relax. I'm at forty-nine 😎"
+  },
+  {
+   "id": "r2c",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Celsius.",
+   "screen": "Celsius."
+  },
+  {
+   "id": "r2d",
+   "r": 1,
+   "who": "United States",
+   "v": "host",
+   "text": "[deflated] ...Nine point four seven.",
+   "screen": "…9.47"
+  },
+  {
+   "id": "r2e",
+   "r": 1,
+   "who": "Germany",
+   "v": "nerd",
+   "text": "[smug] Nine point five eight. Still warmer than America. Write that down.",
+   "screen": "9.58. Still warmer than America. Write that down 📝"
+  },
+  {
+   "id": "r2f",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Written down. [pause] Also out.",
+   "screen": "Written down. Also out."
+  },
+  {
+   "id": "r2g",
+   "r": 1,
+   "who": "United Kingdom",
+   "v": "grump",
+   "text": "[defensive] It's not cold. It's DAMP. Different thing.",
+   "screen": "It's not cold. It's DAMP. Different thing ☔"
+  },
+  {
+   "id": "r2h",
+   "r": 1,
+   "who": "China",
+   "v": "genie",
+   "text": "[sighs] My mountains ruined my average.",
+   "screen": "7.60. My mountains ruined my average 🏔️"
+  },
+  {
+   "id": "r2i",
+   "r": 1,
+   "who": "Luxembourg",
+   "v": "nerd",
+   "text": "[whispering] Ten point oh one. [pause] I'm still in. Nobody move.",
+   "screen": "10.01. I'm still in. Nobody move 😶"
+  },
+  {
+   "id": "r2j",
+   "r": 1,
+   "who": "Canada",
+   "v": "dude",
+   "text": "[warmly] Welcome, everyone! Hot chocolate's on me. [pause] Sorry it's cold.",
+   "screen": "Welcome everyone! Hot chocolate's on me ☕ Sorry it's cold.",
+   "ch": "freezer"
+  },
+  {
+   "id": "r2k",
+   "r": 1,
+   "who": "Notif",
+   "v": null,
+   "text": "",
+   "screen": "Filter needs cleaning 🧽",
+   "kind": "notif",
+   "title": "Living room AC"
+  },
+  {
+   "id": "r3a",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule three. Below sixteen. [pause] And 'people go there on holiday' is not a temperature.",
+   "screen": "Rule 3: Below 16°C? Out. Holidays don't count."
+  },
+  {
+   "id": "r3b",
+   "r": 2,
+   "who": "Spain",
+   "v": "aussie",
+   "text": "[outraged] Half of Europe sunbathes on me!",
+   "screen": "Half of Europe sunbathes on me! ☀️"
+  },
+  {
+   "id": "r3c",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Fourteen point oh three.",
+   "screen": "14.03."
+  },
+  {
+   "id": "r3d",
+   "r": 2,
+   "who": "Italy",
+   "v": "host",
+   "text": "[whispering] Admin. Quick question. [pause] How am I colder than Afghanistan?",
+   "screen": "Quick question. How am I colder than Afghanistan? 13.26 vs 13.48",
+   "ch": "dm"
+  },
+  {
+   "id": "r3e",
+   "r": 2,
+   "who": "Afghanistan",
+   "v": "grump",
+   "text": "[calm] Mountains, my friend. [pause] We're both out, by the way.",
+   "screen": "Mountains, my friend 🏔️ We're both out btw."
+  },
+  {
+   "id": "r3f",
+   "r": 2,
+   "who": "France",
+   "v": "jess",
+   "text": "[irritated] Türkiye beat me by point oh three. Point oh three!",
+   "screen": "Türkiye beat me by 0.03. ZERO POINT ZERO THREE."
+  },
+  {
+   "id": "r3g",
+   "r": 2,
+   "who": "Türkiye",
+   "v": "genie",
+   "text": "[cheerfully] And we are both out. [pause] Coffee?",
+   "screen": "11.69 vs 11.66. And we're both out. Coffee? ☕"
+  },
+  {
+   "id": "r3h",
+   "r": 2,
+   "who": "Portugal",
+   "v": "dude",
+   "text": "[devastated] Fifteen point nine one. I was ONE sip of espresso away.",
+   "screen": "15.91. I was ONE sip of espresso away ☕"
+  },
+  {
+   "id": "r4a",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule four. Below twenty-four. [pause] Desert round.",
+   "screen": "Rule 4: Below 24°C? Out. Desert round 🏜️"
+  },
+  {
+   "id": "r4b",
+   "r": 3,
+   "who": "Egypt",
+   "v": "genie",
+   "text": "[outraged] I am the SAHARA. I have PYRAMIDS!",
+   "screen": "I am the SAHARA. I have PYRAMIDS! 🏜️"
+  },
+  {
+   "id": "r4c",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Twenty-three point one two. [pause] Bangladesh is at twenty-five point seven.",
+   "screen": "23.12. Bangladesh is at 25.70."
+  },
+  {
+   "id": "r4d",
+   "r": 3,
+   "who": "Bangladesh",
+   "v": "dude",
+   "text": "[proudly] Humidity is my whole personality.",
+   "screen": "Humidity is my whole personality 💦"
+  },
+  {
+   "id": "r4e",
+   "r": 3,
+   "who": "Australia",
+   "v": "aussie",
+   "text": "[cheerful] Everything here wants to kill you! Including the sun! [pause] Twenty-two point oh five? Oh.",
+   "screen": "Everything here wants to kill you. Including the sun! …22.05? Oh."
+  },
+  {
+   "id": "r4f",
+   "r": 3,
+   "who": "Mexico",
+   "v": "host",
+   "text": "[pleading] Spicy food should count.",
+   "screen": "Spicy food should count 🌶️"
+  },
+  {
+   "id": "r4g",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] It doesn't. [pause] And Pakistan beat you by point oh one.",
+   "screen": "It doesn't. Pakistan beat you by 0.01. Both out."
+  },
+  {
+   "id": "r4h",
+   "r": 3,
+   "who": "Russia",
+   "v": "grump",
+   "text": "[smug] Now they understand our pain.",
+   "screen": "Now they understand our pain 😏",
+   "ch": "freezer"
+  },
+  {
+   "id": "r4i",
+   "r": 3,
+   "who": "Notif",
+   "v": null,
+   "text": "",
+   "screen": "Error E4 ⚠️",
+   "kind": "notif",
+   "title": "Living room AC"
+  },
+  {
+   "id": "r5a",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule five. Below twenty-six and a half. [pause] Forty-three of you.",
+   "screen": "Rule 5: Below 26.5°C? Out."
+  },
+  {
+   "id": "r5b",
+   "r": 4,
+   "who": "Saudi Arabia",
+   "v": "grump",
+   "text": "[angry] Check again.",
+   "screen": "Check again."
+  },
+  {
+   "id": "r5c",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Checked. Twenty-five point eight nine.",
+   "screen": "Checked. 25.89."
+  },
+  {
+   "id": "r5d",
+   "r": 4,
+   "who": "Indonesia",
+   "v": "jess",
+   "text": "[frustrated] I beat Saudi Arabia, and I'm STILL out?",
+   "screen": "25.96. I beat Saudi Arabia and I'm STILL out?"
+  },
+  {
+   "id": "r5e",
+   "r": 4,
+   "who": "Kuwait",
+   "v": "dude",
+   "text": "[shouting] I hold the hottest day ever measured in ASIA! Fifty-three point nine!",
+   "screen": "I hold Asia's hottest day EVER. 53.9°C! 🔥"
+  },
+  {
+   "id": "r5f",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Averages, Kuwait. [pause] Averages. Twenty-six point three eight.",
+   "screen": "Averages, Kuwait. Averages. 26.38."
+  },
+  {
+   "id": "r5g",
+   "r": 4,
+   "who": "Saudi Arabia",
+   "v": "grump",
+   "text": "[whispering] Qatar and the Emirates are still in?!",
+   "screen": "Qatar and the Emirates are still in?! 😤",
+   "ch": "gulf"
+  },
+  {
+   "id": "r5h",
+   "r": 4,
+   "who": "United Arab Emirates",
+   "v": "genie",
+   "text": "[sweetly] Sending you a cold juice.",
+   "screen": "Sending you a cold juice 🧃",
+   "ch": "gulf"
+  },
+  {
+   "id": "r6a",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule six. Only the ten hottest stay. [pause] Thirty-five out.",
+   "screen": "Rule 6: Only the 10 hottest stay."
+  },
+  {
+   "id": "r6b",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Number ten. Benin, twenty-eight point oh seven. [pause] Number eleven. Qatar, twenty-eight point oh four.",
+   "screen": "#10 Benin 28.07. #11 Qatar 28.04."
+  },
+  {
+   "id": "r6c",
+   "r": 5,
+   "who": "Qatar",
+   "v": "host",
+   "text": "[outraged] Point oh three?! [pause] I'll build an air-conditioned stadium for the replay!",
+   "screen": "0.03?! I'll build an air-conditioned stadium for the replay 🏟️"
+  },
+  {
+   "id": "r6d",
+   "r": 5,
+   "who": "Benin",
+   "v": "aussie",
+   "text": "[relieved] Tenth place. I'll take it. I'll take it!",
+   "screen": "Tenth place. I'll take it 😅"
+  },
+  {
+   "id": "r6e",
+   "r": 5,
+   "who": "Niger",
+   "v": "dude",
+   "text": "[stunned] Twenty-eight point oh two. I'm the Sahara too, you know.",
+   "screen": "28.02. I'm the Sahara too, you know."
+  },
+  {
+   "id": "r6f",
+   "r": 5,
+   "who": "Singapore",
+   "v": "nerd",
+   "text": "[calm] Honestly, I'm indoors with the AC on anyway.",
+   "screen": "Honestly I'm indoors with the AC on anyway ❄️"
+  },
+  {
+   "id": "r6g",
+   "r": 5,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Living room AC left the chat",
+   "kind": "sys"
+  },
+  {
+   "id": "r6h",
+   "r": 5,
+   "who": "Canada",
+   "v": "dude",
+   "text": "[cheering] Go Benin! [pause] Sorry. Go Benin!",
+   "screen": "GO BENIN! Sorry. Go Benin! 📣",
+   "ch": "freezer"
+  },
+  {
+   "id": "r7a",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule seven. Below twenty-nine. [pause] Eight of you.",
+   "screen": "Rule 7: Below 29°C? Out."
+  },
+  {
+   "id": "r7b",
+   "r": 6,
+   "who": "United Arab Emirates",
+   "v": "genie",
+   "text": "[proudly] It's so hot here, we built a ski slope INDOORS.",
+   "screen": "It's so hot here we built a ski slope INDOORS ⛷️"
+  },
+  {
+   "id": "r7c",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Twenty-eight point two eight. Out.",
+   "screen": "28.28. Out."
+  },
+  {
+   "id": "r7d",
+   "r": 6,
+   "who": "Maldives",
+   "v": "jess",
+   "text": "[sighs] Fine. I'll go to the beach. [pause] Oh wait. I AM the beach.",
+   "screen": "Fine, I'll go to the beach. Oh wait. I AM the beach 🏝️"
+  },
+  {
+   "id": "r7e",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Two left. [pause] Mali. And Burkina Faso.",
+   "screen": "Two left: Mali and Burkina Faso."
+  },
+  {
+   "id": "f1",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Final rule. [pause] Hottest average wins.",
+   "screen": "FINAL: hottest average wins."
+  },
+  {
+   "id": "f2",
+   "r": 7,
+   "who": "Mali",
+   "v": "grump",
+   "text": "[confident] Twenty-nine point two two. Nobody in this chat is hotter.",
+   "screen": "29.22. Nobody here is hotter 🔥"
+  },
+  {
+   "id": "f3",
+   "r": 7,
+   "who": "Burkina Faso",
+   "v": "jess",
+   "text": "[calm] Twenty-nine point three.",
+   "screen": "29.30."
+  },
+  {
+   "id": "f4",
+   "r": 7,
+   "who": "Mali",
+   "v": "grump",
+   "text": "[in disbelief] Point oh eight? [pause] That's not a win. That's a rounding error!",
+   "screen": "0.08?! That's not a win. That's a rounding error!"
+  },
+  {
+   "id": "f5",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Then it's a rounding error with a crown. [pause] Burkina Faso wins.",
+   "screen": "Then it's a rounding error with a crown. Burkina Faso wins 🏆",
+   "win": true
+  },
+  {
+   "id": "f6",
+   "r": 7,
+   "who": "Burkina Faso",
+   "v": "jess",
+   "text": "[overjoyed] Hottest country on Earth! [pause] Every single day!",
+   "screen": "Hottest country on Earth. Every. Single. Day ☀️"
+  },
+  {
+   "id": "x0",
+   "r": 8,
+   "who": "Notif",
+   "v": null,
+   "text": "",
+   "screen": "Overheating 🔥 Some features are limited",
+   "kind": "notif",
+   "title": "Admin's phone"
+  },
+  {
+   "id": "x1",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Wait. Who added these people? [pause] Fine. Bonus rule. Hottest temperature EVER measured. Official world records only.",
+   "screen": "BONUS: hottest temperature EVER measured. Official records only.",
+   "legends": true
+  },
+  {
+   "id": "x2",
+   "r": 8,
+   "who": "Russia",
+   "v": "grump",
+   "text": "[eager] Verkhoyansk hit thirty-eight! Inside the Arctic Circle!",
+   "screen": "Verkhoyansk hit 38°C! Inside the Arctic Circle! 🥵"
+  },
+  {
+   "id": "x3",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Cute. [pause] Not a legend.",
+   "screen": "Cute. Not a legend."
+  },
+  {
+   "id": "x4",
+   "r": 8,
+   "who": "Kuwait",
+   "v": "dude",
+   "text": "[smug] Told you.",
+   "screen": "Told you. 53.9 😎"
+  },
+  {
+   "id": "x5",
+   "r": 8,
+   "who": "Tunisia",
+   "v": "nerd",
+   "text": "[proudly] Fifty-five. Africa's record. Mine.",
+   "screen": "55.0. Africa's record. Mine."
+  },
+  {
+   "id": "x6",
+   "r": 8,
+   "who": "United States",
+   "v": "host",
+   "text": "[confident] One hundred thirty-four.",
+   "screen": "One hundred thirty-four."
+  },
+  {
+   "id": "x7",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Celsius.",
+   "screen": "Celsius."
+  },
+  {
+   "id": "x8",
+   "r": 8,
+   "who": "United States",
+   "v": "host",
+   "text": "[triumphant] Fifty-six point seven. [pause] The hottest day ever measured. On EARTH.",
+   "screen": "56.7. Hottest day ever measured. On EARTH 🌎"
+  },
+  {
+   "id": "x9",
+   "r": 8,
+   "who": "Burkina Faso",
+   "v": "jess",
+   "text": "[unbothered] You were hot once. In nineteen thirteen. [pause] I'm hot every day.",
+   "screen": "You were hot once. In 1913. I'm hot every day."
+  },
+  {
+   "id": "x10",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] One day in nineteen thirteen, against every day of the year. [pause] The crown stays in Burkina Faso.",
+   "screen": "One day in 1913 vs every day of the year. The crown stays in Burkina Faso 👑",
+   "crown": true
+  },
+  {
+   "id": "x11",
+   "r": 8,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Living room AC joined the chat ❄️",
+   "kind": "sys"
+  },
+  {
+   "id": "x12",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[relieved] Finally. [pause] Where did YOUR country go out? Tell me in the comments.",
+   "screen": "Finally ❄️ Where did YOUR country go out? Comments 👇"
+  }
+ ]
+}

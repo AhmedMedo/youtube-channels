@@ -1,0 +1,26 @@
+import json
+m={}
+m['title']="Saudi Arabia and Egypt Weren't Hot Enough 🔥 193 Countries Group Chat"
+m['title_alts']=["Not Hot Enough? You're OUT 🔥 193 Countries Fight Over the Heat","Too Hot? You're OUT 🔥 193 Countries Group Chat"]
+m['description']=open('desc.txt').read().rstrip()
+m['tags']=["hottest country","average temperature","hottest countries in the world","country comparison","group chat","193 countries","climate data","world bank data","data visualization","world statistics","ranking","temperature","saudi arabia","egypt","hottest temperature ever recorded"]
+m['translations']={
+'ar':{'title':"السعودية ومصر مش سخنين كفاية 🔥 193 دولة في جروب واحد",
+'description':"193 دولة في جروب واحد. كل جولة يرتفع حد الحرارة، ومن يبقى تحته يخرج.\n\nكندا أبرد من روسيا. مصر تخرج في جولة الصحراء بينما بنغلاديش تبقى. السعودية تخرج عند 25.89 درجة بينما قطر والإمارات ما زالتا في اللعبة. ثم تخرج قطر من المراكز العشرة الأولى بفارق 0.03 درجة. والنهائي يُحسم بفارق 0.08 درجة.\n\nبعدها ينضم أصحاب الأرقام القياسية: أعلى درجات حرارة سُجلت رسميًا. يوم حار واحد ضد كل أيام السنة. من يحتفظ بالتاج؟\n\nالمصدر: البنك الدولي، بوابة معرفة تغير المناخ، متوسط الحرارة السنوي 1991–2020، لكل الدول الأعضاء في الأمم المتحدة وعددها 193. الأرقام القياسية: أرشيف المنظمة العالمية للأرصاد الجوية.\n\nالأصوات في هذا الفيديو مولدة بالذكاء الاصطناعي."},
+'es':{'title':"Arabia Saudí y Egipto no eran lo bastante calientes 🔥 193 países en un chat",
+'description':"193 países entran en un chat de grupo. Cada ronda sube la barra de temperatura y quien queda por debajo sale.\n\nCanadá resulta más fría que Rusia. Egipto sale en la ronda del desierto mientras Bangladés sigue. Arabia Saudí sale con 25,89 °C mientras Catar y los Emiratos siguen dentro. Luego Catar se queda fuera del top 10 por 0,03 °C. Y la final se decide por 0,08 °C.\n\nDespués entran al chat los dueños de los récords: las temperaturas más altas jamás medidas oficialmente. Un día de calor contra todos los días del año. ¿Quién se queda la corona?\n\nDatos: Banco Mundial, Climate Change Knowledge Portal, temperatura media anual 1991–2020, los 193 estados miembros de la ONU. Récords: archivo de extremos de la OMM.\n\nLas voces de este vídeo están generadas con IA."},
+'fr':{'title':"L'Arabie saoudite et l'Égypte pas assez chaudes 🔥 193 pays dans un chat",
+'description':"193 pays entrent dans une conversation de groupe. À chaque manche la barre de température monte, et ceux qui sont en dessous sortent.\n\nLe Canada est plus froid que la Russie. L'Égypte sort à la manche du désert alors que le Bangladesh reste. L'Arabie saoudite sort à 25,89 °C alors que le Qatar et les Émirats sont encore là. Puis le Qatar rate le top 10 de 0,03 °C. Et la finale se joue à 0,08 °C.\n\nEnsuite, les détenteurs des records rejoignent le chat : les températures les plus élevées jamais mesurées officiellement. Une journée de chaleur contre tous les jours de l'année. Qui garde la couronne ?\n\nDonnées : Banque mondiale, Climate Change Knowledge Portal, température moyenne annuelle 1991–2020, les 193 États membres de l'ONU. Records : archives des extrêmes de l'OMM.\n\nLes voix de cette vidéo sont générées par IA."},
+'pt':{'title':"Arábia Saudita e Egito não eram quentes o bastante 🔥 193 países num chat",
+'description':"193 países entram num grupo de conversa. A cada rodada a barra de temperatura sobe, e quem fica abaixo sai.\n\nO Canadá é mais frio que a Rússia. O Egito sai na rodada do deserto enquanto Bangladesh continua. A Arábia Saudita sai com 25,89 °C enquanto o Catar e os Emirados continuam. Depois o Catar fica fora do top 10 por 0,03 °C. E a final é decidida por 0,08 °C.\n\nDepois, os donos dos recordes entram no chat: as temperaturas mais altas já medidas oficialmente. Um dia quente contra todos os dias do ano. Quem fica com a coroa?\n\nDados: Banco Mundial, Climate Change Knowledge Portal, temperatura média anual 1991–2020, os 193 estados membros da ONU. Recordes: arquivo de extremos da OMM.\n\nAs vozes deste vídeo são geradas por IA."},
+'hi':{'title':"सऊदी अरब और मिस्र काफ़ी गर्म नहीं थे 🔥 193 देशों का ग्रुप चैट",
+'description':"193 देश एक ग्रुप चैट में। हर राउंड में तापमान की बार ऊपर जाती है, और जो नीचे है वो बाहर।\n\nकनाडा रूस से भी ठंडा निकला। मिस्र रेगिस्तान वाले राउंड में बाहर, जबकि बांग्लादेश अंदर। सऊदी अरब 25.89°C पर बाहर, जबकि क़तर और यूएई अब भी अंदर। फिर क़तर 0.03°C से टॉप 10 से चूक जाता है। और फ़ाइनल 0.08°C से तय होता है।\n\nफिर रिकॉर्ड वाले देश चैट में आते हैं: आधिकारिक तौर पर मापे गए अब तक के सबसे ऊंचे तापमान। एक गर्म दिन बनाम साल का हर दिन। ताज किसके पास रहेगा?\n\nडेटा: विश्व बैंक, Climate Change Knowledge Portal, औसत वार्षिक तापमान 1991–2020, संयुक्त राष्ट्र के सभी 193 सदस्य देश। रिकॉर्ड: WMO एक्सट्रीम्स आर्काइव।\n\nइस वीडियो की आवाज़ें AI से बनी हैं।"}}
+json.dump(m,open('metadata.json','w'),ensure_ascii=False,indent=1)
+LANG=[('ar','العربية'),('es','Español'),('fr','Français'),('pt','Português'),('hi','हिन्दी')]
+parts=[m['description']]
+for c,l in LANG:
+    t=m['translations'][c]; parts.append("\n\n— "+l+" —\n"+t['title']+"\n\n"+t['description'])
+txt="".join(parts)+"\n"
+open('final_long.txt','w').write(txt)
+print('title',len(m['title']),'desc chars',len(txt),'tags chars',len(','.join(m['tags'])))
+for c,_ in LANG: print(c,len(m['translations'][c]['title']))
