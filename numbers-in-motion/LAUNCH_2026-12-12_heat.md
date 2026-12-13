@@ -46,3 +46,30 @@ Hot every day, or the hottest day ever: which one should win? 🔥
 | S3 Canada Is Colder Than RUSSIA? 🥶 | round 1, 0:43 | Sat 19 Dec 17:00 | Is YOUR country colder than Russia? 🥶 | tbd |
 Second pin line on all: "🌍 Subscribe and watch the full game (193 countries → 1) on the channel!". Related video on Shorts: not approved.
 Earlier plan (12 Dec, superseded): S1 Sat 12 Dec 22:00, S2 Sun 13 Dec, S3 Wed 16 Dec.
+
+## Launch executed in Studio (13 Dec 2026, 02:15-02:26 Cairo)
+- Long **`sVwduTV_uTA`** - Public since 13 Dec 2026 02:18 Cairo. Title, description (4,250 characters, five translation
+  blocks, no winner named), all 15 tags, custom thumbnail `out/heat/thumb.jpg`, not for kids, no paid promotion,
+  altered content Yes. Playlist and end screen NOT set (not covered by the instruction that was in hand).
+- Shorts, all scheduled at 17:00 Cairo, each with title, description (with the long's link), not for kids, no paid
+  promotion, altered content Yes:
+  | Short | ID | Public |
+  |---|---|---|
+  | Egypt Wasn't Hot Enough 🔥 The Desert Round #shorts | `Mtc1IWDahiE` | Sun 13 Dec 2026 17:00 |
+  | Qatar Got Kicked Out by 0.03°C 😭 #shorts | `v_Jfq7rkhAA` | Wed 16 Dec 2026 17:00 |
+  | Canada Is Colder Than RUSSIA? 🥶 #shorts | `_5TLlPWFnmw` | Sat 19 Dec 2026 17:00 |
+- Note for next time: in the visibility panel, "Done" does not commit. The schedule only persists after the page's own
+  Save. The first pass looked scheduled and was still Private in the list; all three were redone with Save and verified
+  as Scheduled with their dates in the Shorts list.
+- Short-to-file matching was done by duration (S1 0:45, S2 0:46, S3 0:43) and confirmed on the frame: `Mtc1IWDahiE`
+  shows the desert round with Egypt out at 23.12.
+
+## Duplicate upload and quality comparison (13 Dec 2026)
+- Studio held two Private uploads of the long before any work: `sVwduTV_uTA` (now public) and `RzmJ26XrHlo`
+  (still Private, untouched, default title "13 December 2026", empty description).
+- Playback quality, read from the player on both watch pages: the highest available level on each is `hd1080`, and
+  both report a 1920x1080 stream. Neither offers 1440p or 2160p, so the Private copy has no resolution advantage.
+  Durations round to 6:31 on both.
+- Not established: whether the two uploads came from the same source file, and therefore whether their bitrates match
+  at 1080p. Ahmed asked for deletion only if the quality is the same or higher; deletion was paused and nothing was
+  deleted.
