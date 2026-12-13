@@ -115,7 +115,8 @@ Shorts pin lines (each posted and pinned once its video is public):
   20:55, posted and pinned Dec 12 18:14 Cairo, verified "Pinned by @InsideOneTap" after a reload:
   > Subscribe, one new episode every week about the thing your phone does without telling you.
   > So tell me: what is still sitting on your phone that you thought you deleted?
-- Dec 13, The Key Is the Eraser:
+- Dec 13, The Key Is the Eraser (https://www.youtube.com/shorts/Jqvkyhav7kY) - wording approved Dec 9
+  20:55, posted and pinned Dec 13 18:23 Cairo, verified "Pinned by @InsideOneTap" after a reload:
   > Subscribe, one new episode every week about the thing your phone does without telling you.
   > Question for you: would you rather delete the file, or delete the key?
 
