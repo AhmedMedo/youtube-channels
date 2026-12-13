@@ -74,3 +74,7 @@ Narration: AI voice.
   set once the episode is public, so the episode goes up first.
 - Before scheduling, check the channel's content list: a day that already holds a Short gets no second one.
   There is already a Short on Dec 13 (Jqvkyhav7kY), so Ep 6's Shorts start Dec 14.
+
+## Status (Dec 13)
+Episode public Dec 13 13:52 Cairo: https://www.youtube.com/watch?v=XccM6D2B5wA
+Scheduled on YouTube: S2 k-6mD-POmw0 Mon Dec 14 18:00, S1 Jnw4UA8chnQ Tue Dec 15 18:00, S3 zIjv_GqlPtI Wed Dec 16 18:00 (Cairo).

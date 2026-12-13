@@ -278,3 +278,10 @@ All through vidIQ, private, category 28, nothing public yet; going public waits 
 Each Short's description has the episode link. YouTube refuses < and > in descriptions, so the settings
 path is written with commas. Four uploads in one day went through after the vidIQ plan upgrade.
 Master mix measured -15.9 LUFS integrated (target -14); fine for upload, worth matching next time.
+
+### Ep 6 public (Dec 13 2026, 13:52 Cairo)
+
+On Ahmed's "now", through vidIQ: episode XccM6D2B5wA set public (YouTube publishedAt 2026-12-13 11:52 UTC).
+The custom thumbnail shows on the live video. Shorts scheduled (private until then, YouTube makes them
+public): S2 k-6mD-POmw0 Dec 14 18:00 Cairo, S1 Jnw4UA8chnQ Dec 15 18:00, S3 zIjv_GqlPtI Dec 16 18:00.
+Each update cost 5 vidIQ credits (20 in all).
