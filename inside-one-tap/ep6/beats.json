@@ -1,133 +1,133 @@
 [
  {
   "id": "b01",
-  "scene": "sleep",
+  "scene": "e6_hook",
   "chapter": "01 · THE DIARY",
   "text": "Your iPhone is tracking where you sleep. Not a guess. Apple says it keeps track of the places you have recently been, how often you go, and when. [whispering] And Apple says it can't read that list."
  },
  {
   "id": "b02",
-  "scene": "who",
+  "scene": "e6_who",
   "chapter": "01 · THE DIARY",
   "text": "So if Apple can't read it, who is it for? And who can?"
  },
  {
   "id": "b03",
-  "scene": "path",
+  "scene": "e6_path",
   "chapter": "02 · WHERE IT HIDES",
   "text": "It is not in an app. It sits five taps deep. Settings. Privacy and Security. Location Services. Scroll all the way down to System Services. And there it is: Significant Locations and Routes."
  },
  {
   "id": "b04",
-  "scene": "path",
+  "scene": "e6_notes0",
   "chapter": "02 · WHERE IT HIDES",
   "text": "Most people have never opened it. Most people have never turned it off either. On a new iPhone it is simply there, quietly taking notes."
  },
  {
   "id": "b05",
-  "scene": "diary",
+  "scene": "e6_notes",
   "chapter": "03 · WHAT IT WRITES",
   "text": "Apple's own privacy page spells out the notes. The places you have recently been. How often you visited them. When you visited them. [excited] And the routes you take to get there."
  },
  {
   "id": "b06",
-  "scene": "diary",
+  "scene": "e6_pattern",
   "chapter": "03 · WHAT IT WRITES",
   "text": "Put those four together and you get a pattern. The place you are every night is home. The place you are every weekday morning is work. The place you went three Saturdays in a row means something too. Your phone never asks what. It just notices."
  },
  {
   "id": "b07",
-  "scene": "use",
+  "scene": "e6_why",
   "chapter": "04 · WHO IT'S FOR",
   "text": "So why keep it? Apple says the point is you. Better Memories in Photos, built around the places that matter. And predicted routes, so your phone can tell you how long the drive home will take before you ask."
  },
  {
   "id": "b08",
-  "scene": "charge",
+  "scene": "e6_charge",
   "chapter": "04 · WHO IT'S FOR",
   "text": "And one you have probably felt. Apple says your iPhone uses your location to turn on Optimized Battery Charging at home. That slow last stretch to one hundred percent overnight? Your phone held back because it knew it was home."
  },
  {
   "id": "b09",
-  "scene": "charge",
+  "scene": "e6_stays",
   "chapter": "04 · WHO IT'S FOR",
   "text": "Apple says that kind of customization data does not leave your device. The phone learns home, and keeps it to itself."
  },
  {
   "id": "b10",
-  "scene": "lock",
+  "scene": "e6_twist",
   "chapter": "05 · WHO CAN'T READ IT",
   "text": "Now the twist. The diary does not stay on one phone. Apple says it is synced between your devices using end-to-end encryption. [whispering] And that it cannot be read by Apple."
  },
  {
   "id": "b11",
-  "scene": "lock",
+  "scene": "e6_key",
   "chapter": "05 · WHO CAN'T READ IT",
   "text": "End to end means the key lives on your devices, not on Apple's servers. Apple carries the locked box between your phone and your iPad. It does not hold the key."
  },
  {
   "id": "b12",
-  "scene": "devices",
+  "scene": "e6_devices",
   "chapter": "06 · WHO CAN",
   "text": "Which brings back the second question. Who can read it? Your devices can. Every device signed in to iCloud with your Apple Account can get a copy."
  },
  {
   "id": "b13",
-  "scene": "devices",
+  "scene": "e6_drawer",
   "chapter": "06 · WHO CAN",
   "text": "That includes the old iPad in the kitchen drawer. The Mac you still use for work. The device you forgot you signed in to. Apple can't read the diary. But whoever is holding one of those, unlocked, is a different story."
  },
  {
   "id": "b14",
-  "scene": "safety",
+  "scene": "e6_safety",
   "chapter": "06 · WHO CAN",
   "text": "That is why Apple puts this setting in its Personal Safety guide, the guide for people who worry someone close to them can see where they go. The advice there is simple: you can turn Significant Locations and Routes off."
  },
  {
   "id": "b15",
-  "scene": "traffic",
+  "scene": "e6_traffic",
   "chapter": "07 · WHAT DOES LEAVE",
   "text": "So the diary stays locked. But not everything stays on your phone. A few switches down, in the same System Services list, there is Routing and Traffic."
  },
  {
   "id": "b16",
-  "scene": "traffic",
+  "scene": "e6_cars",
   "chapter": "07 · WHAT DOES LEAVE",
   "text": "Apple says that while you are in transit, your iPhone will periodically send GPS data, travel speed and direction, and barometric pressure. That is how the traffic lines on your map turn red. Your phone is one of the cars."
  },
  {
   "id": "b17",
-  "scene": "traffic",
+  "scene": "e6_suggest",
   "chapter": "07 · WHAT DOES LEAVE",
   "text": "And location-based suggestions? Apple says the location of your iPhone is sent to Apple to give you more relevant recommendations. Turn that off, and your precise location is not sent."
  },
  {
   "id": "b18",
-  "scene": "android",
+  "scene": "e6_timeline",
   "chapter": "08 · ANDROID TOO",
   "text": "Android has its own diary. In Google Maps it is called Timeline. Google says Timeline is off by default, and only turns on if you opt in."
  },
  {
   "id": "b19",
-  "scene": "android",
+  "scene": "e6_android",
   "chapter": "08 · ANDROID TOO",
   "text": "Once it is on, Google says it regularly saves each device's precise location to that device, even when Google apps are not open. If you back it up, Google keeps an encrypted copy on its servers. And you can set it to delete itself after three, eighteen or thirty six months."
  },
  {
   "id": "b20",
-  "scene": "rule",
+  "scene": "e6_rule",
   "chapter": "09 · THE RULE",
   "text": "So here is the rule. Your phone remembers where you go so it can be useful. Apple says it can't read that memory. But every device signed in as you can."
  },
  {
   "id": "b21",
-  "scene": "rule",
+  "scene": "e6_tonight",
   "chapter": "09 · THE RULE",
   "text": "Tonight, take the five taps. Look at the list. Then check which devices are signed in to your account. If one of them is not in your hand, that is the one to sign out."
  },
  {
   "id": "b22",
-  "scene": "sleep",
+  "scene": "e6_outro",
   "chapter": "09 · THE RULE",
   "text": "Because your phone does not need to ask where you sleep. [whispering] It already knows."
  }

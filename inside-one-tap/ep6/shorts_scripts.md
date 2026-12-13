@@ -4,7 +4,7 @@ New Shorts format from the Dec 13 channel analysis: each Short is a question peo
 lands in the first 3 seconds, 15 to 20 seconds long (about 40 to 50 words), and the description links the
 episode. Standalone scripts and compositions, vertical, as in Ep 5. Ending loops into the question.
 
-Nothing recorded or rendered yet; voice and render wait on Ahmed's yes.
+Voiced Dec 13 (Ayla, eleven_v4); word timings in the work folder shorts/vo/words.json and app/public/shorts6_words.json.
 
 ## S1: Does your iPhone know where you live? (~18 s, 44 words)
 Title: Does Your iPhone Know Where You Live? #shorts
@@ -57,22 +57,20 @@ Apple, About Charge Limit and Optimized Battery Charging: https://support.apple.
 Apple, Location Services & Privacy: https://www.apple.com/legal/privacy/data/en/location-services
 Narration: AI voice.
 
-## Publish schedule (proposed, Cairo time)
+## Publish schedule (Cairo time, changed Dec 13 by Ahmed)
 
 | What | When (Cairo) | Same moment elsewhere |
 |---|---|---|
-| Episode 6 | Thursday Dec 17, 20:00 | 18:00 UTC, 13:00 New York, 18:00 London |
-| S2 Can Apple See Where You Go? | Friday Dec 18, 18:00 | 16:00 UTC |
-| S1 Does Your iPhone Know Where You Live? | Saturday Dec 19, 18:00 | 16:00 UTC |
-| S3 Why Your iPhone Stops at 80% Overnight | Sunday Dec 20, 18:00 | 16:00 UTC |
+| Episode 6 | As soon as Ahmed approves; planned Sunday Dec 13, 20:00 | 18:00 UTC |
+| S2 Can Apple See Where You Go? | Monday Dec 14, 18:00 | 16:00 UTC |
+| S1 Does Your iPhone Know Where You Live? | Tuesday Dec 15, 18:00 | 16:00 UTC |
+| S3 Why Your iPhone Stops at 80% Overnight | Wednesday Dec 16, 18:00 | 16:00 UTC |
 
-- Episodes from now on: every Thursday at 20:00 Cairo, so viewers and YouTube learn one fixed slot. Ep 5 went
-  out at 02:36 Cairo together with two Shorts, the pattern the analysis flagged.
+- Ahmed dropped the Thursday Dec 17 slot: the episode goes public right after his yes.
+- Everything is uploaded private first; going public is his call at that step.
 - Shorts keep 18:00 Cairo, one a day, starting the day after the episode, never on the same day.
 - S2 goes first because it carries the episode's puzzle (Apple can't see it), the strongest pull to the long.
 - Every Short gets the episode link in its description and the episode as its Related video. Both can only be
   set once the episode is public, so the episode goes up first.
 - Before scheduling, check the channel's content list: a day that already holds a Short gets no second one.
-  As of Dec 13 nothing is scheduled after the Dec 13 Short (Jqvkyhav7kY).
-- To make Dec 17, the script, voice, render and thumbnail need Ahmed's yes by about Tuesday Dec 15. If that
-  slips, keep Thursday 20:00 and move to Dec 24, rather than picking another day.
+  There is already a Short on Dec 13 (Jqvkyhav7kY), so Ep 6's Shorts start Dec 14.

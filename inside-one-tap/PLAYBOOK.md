@@ -35,8 +35,9 @@ Ep 4 Shorts, 18:00 Cairo, one per day:
 ## Rules
 
 - One long per week, then three Shorts, one per day from the next day.
-- From Ep 6: the episode goes out every Thursday at 20:00 Cairo (18:00 UTC). Never at night, never on the
-  same day or hour as a Short.
+- Episodes go out at 20:00 Cairo (18:00 UTC), never at night, never on the same day or hour as a Short.
+  Ep 6 (Dec 13 change, Ahmed): no fixed Thursday; it goes public as soon as it is ready and Ahmed approves,
+  planned Sunday Dec 13 at 20:00 Cairo.
 - Short time is 18:00 Cairo from Ep 3 on (Ep 1-2 went at 17:00). Check the Content list first:
   a day that already holds a Short does not get another.
 - Nothing uploads, schedules or changes in Studio until Ahmed approves that exact package
@@ -261,7 +262,7 @@ about 102K searches a month, competition 43). Files:
 - `ep6/beats.json` - full script, 22 beats, about 710 words.
 - `ep6/shorts_scripts.md` - three question Shorts (titles, scripts, descriptions) and the publish schedule.
 
-Proposed schedule (Cairo): episode Thursday Dec 17 20:00; Shorts Dec 18 (S2 Can Apple See Where You Go?),
-Dec 19 (S1 Does Your iPhone Know Where You Live?), Dec 20 (S3 Why Your iPhone Stops at 80% Overnight), each at
-18:00. Voice, render, thumbnail and upload each wait on Ahmed's yes; to make Dec 17 they need it by about
-Dec 15, otherwise Thursday Dec 24 at the same hour.
+Schedule (Cairo, changed Dec 13 by Ahmed): the episode goes public as soon as he approves it, planned
+Sunday Dec 13 at 20:00. Shorts follow one a day at 18:00: Dec 14 S2 Can Apple See Where You Go?, Dec 15 S1
+Does Your iPhone Know Where You Live?, Dec 16 S3 Why Your iPhone Stops at 80% Overnight. Uploads go up
+private first; going public waits on Ahmed's yes.

@@ -1,0 +1,36 @@
+TITLE
+Your iPhone Is Tracking Where You Sleep (Apple Can't See It)
+
+DESCRIPTION
+Your iPhone keeps a list of the places you go, and Apple says it can't read it.
+
+It is called Significant Locations and Routes, five taps deep in Settings > Privacy & Security > Location Services > System Services. Apple says it keeps track of places you have recently been, how often and when you visited them, and the routes you take to get there. It is used for things like Memories in Photos and predicted routes.
+
+Apple says this list is synced between your devices with end-to-end encryption and cannot be read by Apple. That also means every device signed in to iCloud with your Apple Account can get a copy, which is why Apple lists this setting in its Personal Safety guide.
+
+Not everything stays on the phone: with Routing & Traffic on, Apple says your iPhone periodically sends GPS data, speed, direction and barometric pressure while you are in transit. On Android, Google Maps Timeline is off by default and only turns on if you opt in.
+
+Tonight: take the five taps, look at the list, and check which devices are signed in to your account.
+
+Chapters
+0:00 Where you sleep
+0:19 Five taps deep
+0:45 What it writes down
+1:14 Why it exists
+1:51 The twist
+2:15 Who can read it
+2:40 The Personal Safety setting
+2:54 Your phone is one of the cars
+3:33 Android has one too
+4:03 The rule
+4:14 Tonight
+
+Sources
+Apple: Location Services & Privacy - https://www.apple.com/legal/privacy/data/en/location-services
+Apple Personal Safety User Guide: Significant Locations - https://support.apple.com/guide/personal-safety/ips9bf20ad2f
+Google Maps Help: Manage your Timeline - https://support.google.com/maps/answer/6258979
+
+Narration: AI voice.
+
+TAGS
+iphone tracking, significant locations, iphone location history, iphone privacy, location services, apple privacy, iphone settings, significant locations and routes, google maps timeline, phone privacy, end to end encryption, inside one tap

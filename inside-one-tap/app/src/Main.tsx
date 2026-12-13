@@ -28,12 +28,18 @@ import {Find, Network, Quiet, LastLoc} from './scenes/ep5/Ch6';
 import {Android, Settings} from './scenes/ep5/Ch7';
 import {Why, States, Last} from './scenes/ep5/Ch8';
 import {Out5} from './scenes/ep5/Out';
+import {Hook6, Who6, Path6, Notes0, Notes6, Pattern6, Why6, Charge6, Stays6, Twist6, Key6, Devices6, Drawer6, Safety6,
+  Traffic6, Cars6, Suggest6, Timeline6, Android6, Rule6, Tonight6, Out6} from './scenes/ep6/Scenes';
 
 const TLJ: any = TL;
 const SCENE: Record<string, React.FC<{d: number}>> = {
   off: Off, intro: Intro, decide: Decide, crowd: Crowd, house: House, dead: Dead, reserve: Reserve, icon: Icon,
   wallet: Wallet, gate: Gate, peek: Peek, twist: Twist, score: Score, find: Find, network: Network, quiet: Quiet,
   last_loc: LastLoc, android: Android, settings: Settings, why: Why, states: States, last: Last, outro: Out5,
+  e6_hook: Hook6, e6_who: Who6, e6_path: Path6, e6_notes0: Notes0, e6_notes: Notes6, e6_pattern: Pattern6, e6_why: Why6,
+  e6_charge: Charge6, e6_stays: Stays6, e6_twist: Twist6, e6_key: Key6, e6_devices: Devices6, e6_drawer: Drawer6,
+  e6_safety: Safety6, e6_traffic: Traffic6, e6_cars: Cars6, e6_suggest: Suggest6, e6_timeline: Timeline6,
+  e6_android: Android6, e6_rule: Rule6, e6_tonight: Tonight6, e6_outro: Out6,
 };
 
 
