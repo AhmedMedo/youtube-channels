@@ -439,3 +439,13 @@ After each is public: set Related video to the long, post and pin its approved c
 - Saturday slot missed; the episode goes public 13 Dec on Ahmed's word. Shorts: Egypt Sun 13, Qatar Wed 16, Canada Sat 19, 17:00 Cairo.
 - When Chrome can't reach Studio, the Studio steps go in a handoff file for the agent on Ahmed's computer: `heat/PUBLISH_HANDOFF.md`.
 - Full record (IDs, schedule, pins): `LAUNCH_2026-12-12_heat.md`.
+
+## Rule: explain the game before the first knockout (added 13 Dec 2026, approved by Ahmed)
+- Every group-chat episode opens with **one Admin voice line that explains the game** before Rule 1 and before anyone is out:
+  what the bar measures, that it rises every round, and that anyone below it leaves the chat.
+  Example: "193 countries. One bar: average temperature. It goes up every round. Below it? You're out."
+- The intro card stays fully visible, not covered by any rule card or message, for the whole of that line. Rule 1 comes after it.
+- Why: in the heat episode the intro card ("193 countries. One rule each round. Not hot enough?", `Chat.tsx` `introTitle`, t < 4.2 s)
+  was covered by the Rule 1 card from 0.35 s, and the game was only explained in beat `r1d` at 17.4 s, after Russia and Canada had
+  already reacted to the first knockout. The heat episode was already public, so it was left as is (no re-render or re-upload).
+- Check before rendering: in `timeline.json` the first `card` event comes after the explain line ends, and no `sweep` happens before it.
