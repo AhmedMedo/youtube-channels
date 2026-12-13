@@ -251,7 +251,7 @@ With Ahmed's yes, through vidIQ, description only, on S1 S62q9_lLLEI, S2 SkGjt56
 the new text for all three; vidIQ's public read still showed the cached old text right after.
 `ep5/shorts/titles_descriptions.md` now matches the live text.
 
-### Ep 6 (draft, nothing recorded or uploaded)
+### Ep 6 (made Dec 13, uploaded private)
 
 Topic: the iPhone's Significant Locations & Routes. Title picked Dec 13:
 **Your iPhone Is Tracking Where You Sleep (Apple Can't See It)** (vidIQ title score 97; "iphone tracking"
@@ -266,3 +266,15 @@ Schedule (Cairo, changed Dec 13 by Ahmed): the episode goes public as soon as he
 Sunday Dec 13 at 20:00. Shorts follow one a day at 18:00: Dec 14 S2 Can Apple See Where You Go?, Dec 15 S1
 Does Your iPhone Know Where You Live?, Dec 16 S3 Why Your iPhone Stops at 80% Overnight. Uploads go up
 private first; going public waits on Ahmed's yes.
+
+### Ep 6 uploaded private (Dec 13 2026, early morning Cairo)
+
+All through vidIQ, private, category 28, nothing public yet; going public waits on Ahmed's yes.
+- Episode: XccM6D2B5wA, "Your iPhone Is Tracking Where You Sleep (Apple Can't See It)", 4:34, custom
+  thumbnail `ep6/thumbnail.png`, description and tags from `ep6/title_description.txt`.
+- S1 Does Your iPhone Know Where You Live?: Jnw4UA8chnQ
+- S2 Can Apple See Where You Go?: k-6mD-POmw0
+- S3 Why Your iPhone Stops at 80% Overnight: zIjv_GqlPtI
+Each Short's description has the episode link. YouTube refuses < and > in descriptions, so the settings
+path is written with commas. Four uploads in one day went through after the vidIQ plan upgrade.
+Master mix measured -15.9 LUFS integrated (target -14); fine for upload, worth matching next time.

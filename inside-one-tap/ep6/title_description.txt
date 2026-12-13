@@ -4,7 +4,7 @@ Your iPhone Is Tracking Where You Sleep (Apple Can't See It)
 DESCRIPTION
 Your iPhone keeps a list of the places you go, and Apple says it can't read it.
 
-It is called Significant Locations and Routes, five taps deep in Settings > Privacy & Security > Location Services > System Services. Apple says it keeps track of places you have recently been, how often and when you visited them, and the routes you take to get there. It is used for things like Memories in Photos and predicted routes.
+It is called Significant Locations and Routes, five taps deep in Settings, Privacy & Security, Location Services, System Services. Apple says it keeps track of places you have recently been, how often and when you visited them, and the routes you take to get there. It is used for things like Memories in Photos and predicted routes.
 
 Apple says this list is synced between your devices with end-to-end encryption and cannot be read by Apple. That also means every device signed in to iCloud with your Apple Account can get a copy, which is why Apple lists this setting in its Personal Safety guide.
 

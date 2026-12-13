@@ -15,9 +15,9 @@ See it: Settings, Privacy and Security, Location Services, System Services, Sign
 So, does your iPhone know where you live?
 Description:
 Apple says Significant Locations keeps track of places you have recently been, how often and when you
-visited them. Find it in Settings > Privacy & Security > Location Services > System Services.
+visited them. Find it in Settings, Privacy & Security, Location Services, System Services.
 Full episode: Your iPhone Is Tracking Where You Sleep (Apple Can't See It)
-Watch it here: <episode link, added once the episode is public>
+https://www.youtube.com/watch?v=XccM6D2B5wA
 Sources:
 Apple, Location Services & Privacy: https://www.apple.com/legal/privacy/data/en/location-services
 Apple Personal Safety guide: https://support.apple.com/guide/personal-safety/ips9bf20ad2f
@@ -34,7 +34,7 @@ Description:
 Apple says Significant Locations are synced between your devices with end-to-end encryption and cannot be
 read by Apple. Every device signed in to iCloud with your Apple Account can get a copy.
 Full episode: Your iPhone Is Tracking Where You Sleep (Apple Can't See It)
-Watch it here: <episode link>
+https://www.youtube.com/watch?v=XccM6D2B5wA
 Source:
 Apple, Location Services & Privacy: https://www.apple.com/legal/privacy/data/en/location-services
 Narration: AI voice.
@@ -51,7 +51,7 @@ Optimized Battery Charging can delay charging past 80 percent. Apple says the iP
 charging routine on the device, needs at least 9 charges of 5 hours or more in a given location, and uses
 your location to turn it on at home; that customization data does not leave your device.
 Full episode: Your iPhone Is Tracking Where You Sleep (Apple Can't See It)
-Watch it here: <episode link>
+https://www.youtube.com/watch?v=XccM6D2B5wA
 Sources:
 Apple, About Charge Limit and Optimized Battery Charging: https://support.apple.com/en-us/108055
 Apple, Location Services & Privacy: https://www.apple.com/legal/privacy/data/en/location-services
