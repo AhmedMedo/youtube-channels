@@ -7,7 +7,9 @@
 - Ahmed 13 Dec 00:08 UTC approved the Shorts days ("لا مفيش تمام اعتدم وحدث الجيتهاب"): see the Shorts table below.
 - Studio work is handed to the agent on Ahmed's computer: **`heat/PUBLISH_HANDOFF.md`** (step-by-step, exact texts).
 - 18 Dec 17:00 already had `u4NDWgvg8Ww`, so Ahmed moved S3 to Sat 19 Dec 17:00 (13 Dec 00:11 UTC: "كندا السبت 19").
-- Video IDs: to be added here once known.
+- **Long public:** `sVwduTV_uTA` (https://youtu.be/sVwduTV_uTA), published 13 Dec 00:34 UTC (02:34 Cairo).
+- **S1 Egypt public:** `Mtc1IWDahiE` (https://youtube.com/shorts/Mtc1IWDahiE), set public via Windsor at 13 Dec 14:20 Cairo on Ahmed's ask
+  ("خليه بابليك", 12:20 UTC), instead of 17:00. `shorts.py` rerun with `sVwduTV_uTA`; Shorts descriptions now link the long.
 
 ## Episode
 - Format: World Group Chat, 193 UN members, a temperature bar that rises each round. 8 rounds + bonus "record holders" twist.
@@ -41,7 +43,7 @@ Hot every day, or the hottest day ever: which one should win? 🔥
 ## Shorts (schedule approved by Ahmed 13 Dec 00:08 UTC, Canada moved to 19 Dec at 00:11; pinned texts approved 12 Dec)
 | Short | Segment | Public (Cairo) | Pinned question (+ subscribe line) | ID |
 |---|---|---|---|---|
-| S1 Egypt Wasn't Hot Enough 🔥 The Desert Round | round 4, 0:45 | Sun 13 Dec 17:00 | Would YOUR country survive the desert round? 🔥 | tbd |
+| S1 Egypt Wasn't Hot Enough 🔥 The Desert Round | round 4, 0:45 | public 13 Dec 14:20 (moved up from 17:00) | Would YOUR country survive the desert round? 🔥 | `Mtc1IWDahiE` |
 | S2 Qatar Got Kicked Out by 0.03°C 😭 | round 6, 0:46 | Wed 16 Dec 17:00 | Out by 0.03°C: fair or robbery? 😭 | tbd |
 | S3 Canada Is Colder Than RUSSIA? 🥶 | round 1, 0:43 | Sat 19 Dec 17:00 | Is YOUR country colder than Russia? 🥶 | tbd |
 Second pin line on all: "🌍 Subscribe and watch the full game (193 countries → 1) on the channel!". Related video on Shorts: not approved.

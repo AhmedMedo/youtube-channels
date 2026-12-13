@@ -10,11 +10,17 @@ Work only on the 4 videos named here. Do not change any other video.
    (he was given the title, description and tags on 13 Dec ~02:05 Cairo). Fill in only what is missing; do not redo or overwrite his work.
 3. Ahmed's standing rule: ask him before any step that is not on this list, or if anything you see differs from this file.
 
+## Live status (13 Dec 2026, 14:25 Cairo)
+- **L is public:** `sVwduTV_uTA` (https://youtu.be/sVwduTV_uTA), published 13 Dec 00:34 UTC (02:34 Cairo).
+- **S1 Egypt is public:** `Mtc1IWDahiE` (https://youtube.com/shorts/Mtc1IWDahiE), made public on Ahmed's ask at 13 Dec 14:20 Cairo
+  instead of 17:00. **Do not schedule S1.** Only check its settings below and pin its comment.
+- S2 and S3 are still to schedule. Their descriptions in `final_S2.txt` / `final_S3.txt` already carry the long's link (`shorts.py` was rerun with `sVwduTV_uTA`).
+
 ## The 4 videos (uploaded by Ahmed as Private, 13 Dec ~02:04 Cairo)
 | # | Upload file name | What it is | Goes public |
 |---|---|---|---|
-| L | `master_upload_1080p.mp4` | The long episode, 6:30 | **Now** (publish immediately) |
-| S1 | `heat_S1.mp4` | Short: Egypt, desert round | **Sun 13 Dec 2026, 17:00 Cairo** (15:00 UTC) |
+| L | `master_upload_1080p.mp4` | The long episode, 6:30, `sVwduTV_uTA` | **Public since 13 Dec 02:34 Cairo** |
+| S1 | `heat_S1.mp4` | Short: Egypt, desert round, `Mtc1IWDahiE` | **Public since 13 Dec 14:20 Cairo** (do not schedule) |
 | S2 | `heat_S2.mp4` | Short: Qatar out by 0.03°C | **Wed 16 Dec 2026, 17:00 Cairo** (15:00 UTC) |
 | S3 | `heat_S3.mp4` | Short: Canada colder than Russia | **Sat 19 Dec 2026, 17:00 Cairo** (15:00 UTC) |
 
@@ -46,10 +52,9 @@ Studio's schedule picker uses the channel's time zone. Make sure it shows Cairo 
   ```
 
 ## Shorts S1–S3 (need the long's video ID first)
-1. Once L has its ID (for example `AbCdEfGhIjK`), build the Shorts descriptions with it:
-   `cd numbers-in-motion/out/heat && python3 shorts.py AbCdEfGhIjK`
-   This rewrites `final_S1.txt`, `final_S2.txt`, `final_S3.txt` with `https://youtu.be/<ID>` in place of `LONG_ID`.
-   Check that none of the three still contains `LONG_ID` (`grep LONG_ID final_S*.txt` prints nothing).
+1. Done 13 Dec: `python3 shorts.py sVwduTV_uTA` was run, so `final_S1.txt`, `final_S2.txt`, `final_S3.txt` link
+   `https://youtu.be/sVwduTV_uTA`. S1 is already public: if its live description still shows `LONG_ID` or no full-episode link,
+   paste the whole of `final_S1.txt` over it.
 2. For each Short:
    - **Title** (exact): S1 `Egypt Wasn't Hot Enough 🔥 The Desert Round #shorts`;
      S2 `Qatar Got Kicked Out by 0.03°C 😭 #shorts`; S3 `Canada Is Colder Than RUSSIA? 🥶 #shorts`
@@ -58,7 +63,7 @@ Studio's schedule picker uses the channel's time zone. Make sure it shows Cairo 
    - **Tags**: optional; if you add any, reuse the long's tags.
    - **Thumbnail**: none (Shorts use a frame).
    - **Related video**: leave empty. Linking the long here is NOT approved yet; ask Ahmed first.
-   - **Visibility**: Schedule at the time in the table above.
+   - **Visibility**: S2 and S3: schedule at the time in the table above. S1: already public, leave it.
 3. **Pinned comment**: only after that Short is public (so on its own day, after 17:00 Cairo). Two lines, then pin and check "Pinned by":
    - S1: `Would YOUR country survive the desert round? 🔥`
    - S2: `Out by 0.03°C: fair or robbery? 😭`
@@ -75,4 +80,5 @@ Do not commit the mp4 files.
 - 13 Dec 00:05 UTC: "خلي الحلقه ددوقتي حالا عشان متاخريم" (publish the episode now; the Saturday 22:00 slot was missed).
 - 13 Dec 00:08 UTC, answering the proposal Egypt Sun 13 / Qatar Wed 16 / Canada Fri 18, all 17:00 Cairo:
   "لا مفيش تمام اعتدم وحدث الجيتهاب" (no other Shorts on those days as far as he knows; approved; update GitHub).
+- 13 Dec 12:20 UTC: "خليه بابليك" (Egypt Short public now); 12:21 UTC: "حدث الجيت هاب".
 - 13 Dec 00:11 UTC, on the 18 Dec clash with `u4NDWgvg8Ww`: "كندا السبت 19" (Canada Short on Sat 19 Dec, 17:00 Cairo).
