@@ -1,12 +1,13 @@
 # Heat ("Too Hot? You're OUT") long: build and launch record (12 Dec 2026)
 
-## Status (12 Dec 2026, 16:50 Cairo)
-- Built and approved: Ahmed approved upload, a 22:00 Cairo schedule tonight, the pinned comment and this repo save
-  (12 Dec 14:29 UTC: "ال ٣ حاجات تمام / وارفع الفيديو وجدولو ١٠ بليل وجهز الشورتات").
-- Upload: waiting on Ahmed to drag the file into Studio (Chrome not connected; the files are over the 3.8 MB browser limit).
-- Scheduling waits on Ahmed's yes to the exact title, description and tags shown to him in chat.
-- Shorts: built, proposed days and pinned comments waiting on his yes. Nothing uploaded yet.
-- Video IDs: to be added here once uploaded.
+## Status (13 Dec 2026, 02:10 Cairo)
+- Saturday 12 Dec 22:00 slot was missed. All 4 files uploaded to Studio as Private by Ahmed (13 Dec ~02:04 Cairo):
+  `master_upload_1080p.mp4`, `heat_S1.mp4`, `heat_S2.mp4`, `heat_S3.mp4`.
+- Ahmed 13 Dec 00:05 UTC: publish the episode now ("خلي الحلقه ددوقتي حالا"). He was given title, description and tags to paste.
+- Ahmed 13 Dec 00:08 UTC approved the Shorts days ("لا مفيش تمام اعتدم وحدث الجيتهاب"): see the Shorts table below.
+- Studio work is handed to the agent on Ahmed's computer: **`heat/PUBLISH_HANDOFF.md`** (step-by-step, exact texts).
+- Open: Fri 18 Dec 17:00 already has `u4NDWgvg8Ww` (life-expectancy Short). Confirm with Ahmed: share the day or move S3 to Sat 19 Dec.
+- Video IDs: to be added here once known.
 
 ## Episode
 - Format: World Group Chat, 193 UN members, a temperature bar that rises each round. 8 rounds + bonus "record holders" twist.
@@ -37,10 +38,11 @@ Hot every day, or the hottest day ever: which one should win? 🔥
 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!
 ```
 
-## Shorts (proposed 12 Dec, waiting on Ahmed's yes)
-| Short | Segment | Proposed public | Draft pinned question |
-|---|---|---|---|
-| S1 Egypt Wasn't Hot Enough 🔥 The Desert Round | round 4, 0:45 | Sat 12 Dec 22:00 (same day as the long; 12 Dec also has `ozv8Z4KfT08` at 17:00) | Would YOUR country survive the desert round? 🔥 |
-| S2 Qatar Got Kicked Out by 0.03°C 😭 | round 6, 0:46 | Sun 13 Dec 17:00 | Out by 0.03°C: fair or robbery? 😭 |
-| S3 Canada Is Colder Than RUSSIA? 🥶 | round 1, 0:43 | Wed 16 Dec 17:00 | Is YOUR country colder than Russia? 🥶 |
-Taken Shorts days when proposed: 9, 10, 11, 12, 14, 15, 17, 18 Dec. Free: 13, 16, 19 Dec.
+## Shorts (schedule approved by Ahmed 13 Dec 00:08 UTC; pinned texts approved 12 Dec)
+| Short | Segment | Public (Cairo) | Pinned question (+ subscribe line) | ID |
+|---|---|---|---|---|
+| S1 Egypt Wasn't Hot Enough 🔥 The Desert Round | round 4, 0:45 | Sun 13 Dec 17:00 | Would YOUR country survive the desert round? 🔥 | tbd |
+| S2 Qatar Got Kicked Out by 0.03°C 😭 | round 6, 0:46 | Wed 16 Dec 17:00 | Out by 0.03°C: fair or robbery? 😭 | tbd |
+| S3 Canada Is Colder Than RUSSIA? 🥶 | round 1, 0:43 | Fri 18 Dec 17:00 (clashes with `u4NDWgvg8Ww`, confirm first) | Is YOUR country colder than Russia? 🥶 | tbd |
+Second pin line on all: "🌍 Subscribe and watch the full game (193 countries → 1) on the channel!". Related video on Shorts: not approved.
+Earlier plan (12 Dec, superseded): S1 Sat 12 Dec 22:00, S2 Sun 13 Dec, S3 Wed 16 Dec.
