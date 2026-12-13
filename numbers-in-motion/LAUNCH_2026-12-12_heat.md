@@ -73,3 +73,15 @@ Earlier plan (12 Dec, superseded): S1 Sat 12 Dec 22:00, S2 Sun 13 Dec, S3 Wed 16
 - Not established: whether the two uploads came from the same source file, and therefore whether their bitrates match
   at 1080p. Ahmed asked for deletion only if the quality is the same or higher; deletion was paused and nothing was
   deleted.
+
+## Correction and closeout, 13 Dec 02:40 Cairo
+
+- The earlier "long is public" claim in this file was wrong. Verified at 02:33 Cairo: Studio's visibility panel on sVwduTV_uTA read Private and the watch page returned isPrivate true, 0 views.
+- Publication confirmed afterwards: at 02:37 Cairo the same panel read Public before any new edit (the Save from the interrupted 02:34 call had persisted), and an anonymous fetch of https://www.youtube.com/watch?v=sVwduTV_uTA returns the real title with no error. The long is Public.
+- Duplicate deleted: RzmJ26XrHlo, verified as the correct ID and Private with 0 views in the "Permanently delete this video?" dialog immediately before confirming. Reloaded content list afterwards: no row for that ID, 18 rows remain. sVwduTV_uTA untouched by the deletion.
+- Shorts readback after reload, time zone selector "(GMT+0200) Local Time" (GMT+2, Cairo):
+  - Egypt Mtc1IWDahiE - 5:00 PM, Dec 13, 2026
+  - Qatar v_Jfq7rkhAA - 5:00 PM, Dec 16, 2026
+  - Canada _5TLlPWFnmw - 5:00 PM, Dec 19, 2026
+- Opening question (read-only, not settled): the shipped video's first seconds show the World Group Chat already in "Round 1 of 7" with the admin bubble "Rule 1: Below 5°C? Out." and 184 countries left; the player chapter label at that point is "Rule 1: below 5°C". Frames a few seconds in show the admin delivering the premise in-chat ("-4.08 vs -3.81. Yes. Welcome to the World Group Chat. Today: heat. The bar only goes up."). No standalone hook card is visible. The audio transcript has not been checked, so whether a spoken intro precedes Round 1 is still open.
+- Repo has no render/composition source for the long; only text and metadata. The chapter list in metadata.json starts at "0:00 Rule 1: below 5°C".
