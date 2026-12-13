@@ -34,7 +34,9 @@ Ep 4 Shorts, 18:00 Cairo, one per day:
 
 ## Rules
 
-- One long per week, then three Shorts cut from it, one per day from the next day.
+- One long per week, then three Shorts, one per day from the next day.
+- From Ep 6: the episode goes out every Thursday at 20:00 Cairo (18:00 UTC). Never at night, never on the
+  same day or hour as a Short.
 - Short time is 18:00 Cairo from Ep 3 on (Ep 1-2 went at 17:00). Check the Content list first:
   a day that already holds a Short does not get another.
 - Nothing uploads, schedules or changes in Studio until Ahmed approves that exact package
@@ -221,3 +223,45 @@ Ep 5 and its Shorts were published through the vidIQ connector instead of Studio
    then publish it and read the live link back.
 4. Free plan: 3 YouTube uploads a day; plan the episode and Shorts around it.
 
+
+## Channel analysis and Ep 6 prep (Dec 13 2026)
+
+Full analysis: Claude Doc "تحليل قناة Inside One Tap" (Dec 13). Main finding: people who reach the channel do
+not stay. 91% of views came from the Shorts feed and about 78% of those swiped away early; longs hold 27-33%
+on average and Ep 5 fell to 12%. No views from Browse yet. The five changes, in order:
+
+1. Titles: a puzzle about a product people already know (pattern from Silicon Oddities, ~2.8K subs,
+   200-570K views, e.g. "Why Android Gave Up On Face ID"). From Ep 6 the title also carries the phrase people
+   search, checked with vidIQ keyword research, and is compared with vidIQ title score before it is locked.
+2. First minute of a long: the claim in the first sentence, first sourced fact before 0:15, no channel intro.
+3. Shorts: a question people search, answer in the first 3 seconds, 15-20 s, episode link in the description.
+4. Topics: privacy and "things that happen behind your back". Before each episode, search for a big video on
+   the same idea in the last few weeks (Ep 5 came out three weeks after a 198K video on the same idea).
+5. Publishing: episode at a fixed day and hour, Shorts one a day after it, each linking the episode.
+
+Ahmed's part: trim the b02 channel intro out of Ep 5 in the Studio editor.
+
+### Ep 5 Shorts descriptions fixed (Dec 13 2026, about 02:30 Cairo)
+
+With Ahmed's yes, through vidIQ, description only, on S1 S62q9_lLLEI, S2 SkGjt56mSuY and S3 NQZi9oJMnWA:
+"Full episode on the channel: Your Phone Never Really Turns Off." became
+"Full episode on the channel: Your Phone Keeps Working After It Dies." plus a new line
+"Watch it here: https://youtu.be/m5mJXTQylg8". Titles, thumbnails and visibility unchanged. YouTube returned
+the new text for all three; vidIQ's public read still showed the cached old text right after.
+`ep5/shorts/titles_descriptions.md` now matches the live text.
+
+### Ep 6 (draft, nothing recorded or uploaded)
+
+Topic: the iPhone's Significant Locations & Routes. Title picked Dec 13:
+**Your iPhone Is Tracking Where You Sleep (Apple Can't See It)** (vidIQ title score 97; "iphone tracking"
+about 102K searches a month, competition 43). Files:
+
+- `ep6/script.md` - topic, recency check, title comparison and search numbers, the first 15 seconds,
+  chapters and every source.
+- `ep6/beats.json` - full script, 22 beats, about 710 words.
+- `ep6/shorts_scripts.md` - three question Shorts (titles, scripts, descriptions) and the publish schedule.
+
+Proposed schedule (Cairo): episode Thursday Dec 17 20:00; Shorts Dec 18 (S2 Can Apple See Where You Go?),
+Dec 19 (S1 Does Your iPhone Know Where You Live?), Dec 20 (S3 Why Your iPhone Stops at 80% Overnight), each at
+18:00. Voice, render, thumbnail and upload each wait on Ahmed's yes; to make Dec 17 they need it by about
+Dec 15, otherwise Thursday Dec 24 at the same hour.
