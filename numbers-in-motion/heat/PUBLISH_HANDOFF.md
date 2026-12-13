@@ -16,12 +16,10 @@ Work only on the 4 videos named here. Do not change any other video.
 | L | `master_upload_1080p.mp4` | The long episode, 6:30 | **Now** (publish immediately) |
 | S1 | `heat_S1.mp4` | Short: Egypt, desert round | **Sun 13 Dec 2026, 17:00 Cairo** (15:00 UTC) |
 | S2 | `heat_S2.mp4` | Short: Qatar out by 0.03°C | **Wed 16 Dec 2026, 17:00 Cairo** (15:00 UTC) |
-| S3 | `heat_S3.mp4` | Short: Canada colder than Russia | **Fri 18 Dec 2026, 17:00 Cairo** (15:00 UTC), see the warning below |
+| S3 | `heat_S3.mp4` | Short: Canada colder than Russia | **Sat 19 Dec 2026, 17:00 Cairo** (15:00 UTC) |
 
-> **Warning on S3 (check with Ahmed before scheduling it):** this repo records another Short already scheduled for
-> Fri 18 Dec 17:00 Cairo, `u4NDWgvg8Ww` ("China and the US both out before Kuwait", see `PLAYBOOK.md`, life-expectancy section).
-> Look at Studio's schedule for 18 Dec. If that Short is still there, ask Ahmed whether S3 should share the day or move to
-> Sat 19 Dec 17:00 (free when last checked). Do not schedule S3 until he answers.
+> S3 was moved from Fri 18 Dec to **Sat 19 Dec** because 18 Dec 17:00 already has `u4NDWgvg8Ww`
+> ("China and the US both out before Kuwait"). Do not touch that Short.
 
 Studio's schedule picker uses the channel's time zone. Make sure it shows Cairo time (GMT+2) or convert.
 
@@ -60,7 +58,7 @@ Studio's schedule picker uses the channel's time zone. Make sure it shows Cairo 
    - **Tags**: optional; if you add any, reuse the long's tags.
    - **Thumbnail**: none (Shorts use a frame).
    - **Related video**: leave empty. Linking the long here is NOT approved yet; ask Ahmed first.
-   - **Visibility**: Schedule at the time in the table above (S3 only after the warning is cleared).
+   - **Visibility**: Schedule at the time in the table above.
 3. **Pinned comment**: only after that Short is public (so on its own day, after 17:00 Cairo). Two lines, then pin and check "Pinned by":
    - S1: `Would YOUR country survive the desert round? 🔥`
    - S2: `Out by 0.03°C: fair or robbery? 😭`
@@ -77,4 +75,4 @@ Do not commit the mp4 files.
 - 13 Dec 00:05 UTC: "خلي الحلقه ددوقتي حالا عشان متاخريم" (publish the episode now; the Saturday 22:00 slot was missed).
 - 13 Dec 00:08 UTC, answering the proposal Egypt Sun 13 / Qatar Wed 16 / Canada Fri 18, all 17:00 Cairo:
   "لا مفيش تمام اعتدم وحدث الجيتهاب" (no other Shorts on those days as far as he knows; approved; update GitHub).
-  The repo shows `u4NDWgvg8Ww` on Fri 18 Dec 17:00, hence the warning on S3.
+- 13 Dec 00:11 UTC, on the 18 Dec clash with `u4NDWgvg8Ww`: "كندا السبت 19" (Canada Short on Sat 19 Dec, 17:00 Cairo).

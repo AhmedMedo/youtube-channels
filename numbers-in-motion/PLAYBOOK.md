@@ -436,6 +436,6 @@ After each is public: set Related video to the long, post and pin its approved c
 - Description rule used here: do not name the winner in the description either (the first lines show in search).
 - Shorts now get a red "FULL GAME on the channel ▶" banner in the last 4.5 s inside the V layout (`Chat.tsx`, `endP`).
 - Stack: `heat_data.py`, `heat_timeline.py`, `heat_thumb.py`, `remotion_heat/`, `data/chat_heat/`, `out/heat/`.
-- Saturday slot missed; the episode goes public 13 Dec on Ahmed's word. Shorts: Egypt Sun 13, Qatar Wed 16, Canada Fri 18, 17:00 Cairo.
+- Saturday slot missed; the episode goes public 13 Dec on Ahmed's word. Shorts: Egypt Sun 13, Qatar Wed 16, Canada Sat 19, 17:00 Cairo.
 - When Chrome can't reach Studio, the Studio steps go in a handoff file for the agent on Ahmed's computer: `heat/PUBLISH_HANDOFF.md`.
 - Full record (IDs, schedule, pins): `LAUNCH_2026-12-12_heat.md`.

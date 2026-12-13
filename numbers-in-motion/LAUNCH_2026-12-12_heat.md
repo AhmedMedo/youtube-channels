@@ -6,7 +6,7 @@
 - Ahmed 13 Dec 00:05 UTC: publish the episode now ("خلي الحلقه ددوقتي حالا"). He was given title, description and tags to paste.
 - Ahmed 13 Dec 00:08 UTC approved the Shorts days ("لا مفيش تمام اعتدم وحدث الجيتهاب"): see the Shorts table below.
 - Studio work is handed to the agent on Ahmed's computer: **`heat/PUBLISH_HANDOFF.md`** (step-by-step, exact texts).
-- Open: Fri 18 Dec 17:00 already has `u4NDWgvg8Ww` (life-expectancy Short). Confirm with Ahmed: share the day or move S3 to Sat 19 Dec.
+- 18 Dec 17:00 already had `u4NDWgvg8Ww`, so Ahmed moved S3 to Sat 19 Dec 17:00 (13 Dec 00:11 UTC: "كندا السبت 19").
 - Video IDs: to be added here once known.
 
 ## Episode
@@ -38,11 +38,11 @@ Hot every day, or the hottest day ever: which one should win? 🔥
 🌍 Subscribe and watch the full game (193 countries → 1) on the channel!
 ```
 
-## Shorts (schedule approved by Ahmed 13 Dec 00:08 UTC; pinned texts approved 12 Dec)
+## Shorts (schedule approved by Ahmed 13 Dec 00:08 UTC, Canada moved to 19 Dec at 00:11; pinned texts approved 12 Dec)
 | Short | Segment | Public (Cairo) | Pinned question (+ subscribe line) | ID |
 |---|---|---|---|---|
 | S1 Egypt Wasn't Hot Enough 🔥 The Desert Round | round 4, 0:45 | Sun 13 Dec 17:00 | Would YOUR country survive the desert round? 🔥 | tbd |
 | S2 Qatar Got Kicked Out by 0.03°C 😭 | round 6, 0:46 | Wed 16 Dec 17:00 | Out by 0.03°C: fair or robbery? 😭 | tbd |
-| S3 Canada Is Colder Than RUSSIA? 🥶 | round 1, 0:43 | Fri 18 Dec 17:00 (clashes with `u4NDWgvg8Ww`, confirm first) | Is YOUR country colder than Russia? 🥶 | tbd |
+| S3 Canada Is Colder Than RUSSIA? 🥶 | round 1, 0:43 | Sat 19 Dec 17:00 | Is YOUR country colder than Russia? 🥶 | tbd |
 Second pin line on all: "🌍 Subscribe and watch the full game (193 countries → 1) on the channel!". Related video on Shorts: not approved.
 Earlier plan (12 Dec, superseded): S1 Sat 12 Dec 22:00, S2 Sun 13 Dec, S3 Wed 16 Dec.
