@@ -4,9 +4,9 @@ Episode for the Thu 17 Dec 2026 22:00 Cairo slot. Group-chat format, same cast a
 the heat episode (`LAUNCH_2026-12-12_heat.md`).
 
 ## Episode
-- 6:49.66 (409.66 s), 12,290 frames at 30 fps, 1920x1080.
+- 6:09.4 (369.41 s), 11,082 frames at 30 fps, 1920x1080.
 - Cold open: North Korea refuses to give a number, Admin: "Then you don't count. Out." Rule card lands
-  at 0:14. No welcome intro (Ahmed's note on the heat episode).
+  at 0:12. No welcome intro (Ahmed's note on the heat episode).
 - 8 rule rounds: no-data (24 out), <1M (56), <3M (43), <8M (27), <15M (15), <20M (9), <30M (6),
   top 6 (7). Final: most arrivals wins. Bonus board: tourists per resident.
 - Winner France 90.91M, runner-up Spain 83.51M; final gap 7.4M. Bonus crown Andorra 37.7 tourists
@@ -40,17 +40,29 @@ the page's own audio output (MediaRecorder, opus 48k stereo) instead of the mp3 
 match the rest.
 
 ## Outputs (local, not committed)
-- `out/tour/main.mp4` 41,077,847 B archive master (1.2 Mbps)
-- `out/tour/main_upload.mp4` 22,831,406 B upload copy, under the 25 MiB Studio input cap
+- `out/tour/main.mp4` 38,440,190 B archive master (1.2 Mbps)
+- `out/tour/main_upload.mp4` ~24 MB upload copy, under the 25 MiB Studio input cap
 - `out/tour/review_720p.mp4` 11,963,938 B review copy
-- `out/tour/S1.mp4` 26.9 s, `S2.mp4` 40.9 s, `S3.mp4` 50.5 s
+- `out/tour/S1.mp4` 24.6 s, `S2.mp4` 37.2 s, `S3.mp4` 45.6 s
 - Loudness -14 LUFS target, -17.8 dB mean, -0.8 dB peak on the master.
 
 ## Packaging
 - Title: Croatia Has 4 Million People and 17 Million Tourists 😳 193 Countries Group Chat
-- Description 3,858 chars with ar/es/fr/pt/hi blocks; chapters 0:00 / 0:14 / 0:42 / 1:11 / 1:40 /
-  2:14 / 2:47 / 3:28 / 4:07 / 4:42 / 5:52; 15 tags; the winner is never named.
+- Description 3,858 chars with ar/es/fr/pt/hi blocks; chapters 0:00 / 0:12 / 0:37 / 1:03 / 1:29 /
+  2:00 / 2:29 / 3:07 / 3:42 / 4:12 / 5:16; 15 tags; the winner is never named.
 - Shorts: S1 no-data round, S2 Croatia vs India, S3 the Andorra bonus board.
 
 ## Status
 Nothing uploaded or scheduled. Package sent for Ahmed's approval on 16 Dec 21:20 Cairo.
+
+## Tightening pass (17 Dec 2026, 00:15 Cairo)
+Ahmed watched the first cut and said it felt stretched. Measured against heat: heat ran 70 clips,
+292.4 s of speech, mean clip 4.18 s, 390.5 s total (5.58 s per beat). The first cut here ran 66
+clips, 322.0 s of speech, mean clip 4.88 s, 409.7 s total (6.21 s per beat) - so the lines themselves
+were the main cause, not the gaps (heat's per-beat overhead was actually higher: 1.40 s vs 1.33 s).
+
+Re-timed with no content change: clip silence pads 40/80 ms -> 15/45 ms, typing 0.5 -> 0.3 s, gaps
+0.38/0.45 -> 0.24/0.28 s, voice offset 0.12 -> 0.08 s, card hold d+1.25 -> d+0.85 with tail 0.8 ->
+0.4 s, sweep 1.65 -> 1.15 s, outro 7 -> 5.5 s. New duration 369.41 s (6:09.4). Cards land at
+0:12, 0:37, 1:03, 1:29, 2:00, 2:29, 3:07, 3:42, 4:12; bonus board 5:16. Shorts re-cut from the new
+timeline: 24.6 s, 37.2 s, 45.6 s.

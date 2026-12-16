@@ -33,11 +33,11 @@ def load(path):
     return np.frombuffer(raw, np.float32).copy()
 
 
-def trim(a, thr=0.004):
+def trim(a, thr=0.008):
     idx = np.where(np.abs(a) > thr)[0]
     if not len(idx):
         return a
-    s = max(0, idx[0] - int(.04 * SR)); e = min(len(a), idx[-1] + int(.08 * SR))
+    s = max(0, idx[0] - int(.015 * SR)); e = min(len(a), idx[-1] + int(.045 * SR))
     return a[s:e]
 
 
@@ -75,7 +75,7 @@ def sweep(at, outs, label, rnd):
     for i in range(min(n, 14)):
         sfx.append((at + 0.05 + i * min(0.06, 0.8 / max(n, 1)), "x", 0.35 if n > 6 else 0.5, 1 + (i % 5) * 0.06))
     sfx.append((at + 0.95, "swish", 0.35, 1))
-    return at + 1.65
+    return at + 1.15
 
 
 def names(outs, k=2):
@@ -103,12 +103,12 @@ for b in S["beats"]:
         final = (r == NR)
         spk = [x for x in SPOKE.get(r, []) if x in outs]
         flags = (spk + [o for o in outs if o not in spk])[:6] if not final else []
-        ev.append(dict(type="card", t=round(t, 3), dur=round(d + 1.25, 3), r=r, rule=b["screen"].split(": ", 1)[-1],
+        ev.append(dict(type="card", t=round(t, 3), dur=round(d + 0.85, 3), r=r, rule=b["screen"].split(": ", 1)[-1],
                        n=len(outs), flags=[CC[f] for f in flags], final=final, alive=len(alive)))
         ev.append(dict(type="msg", t=round(t + 0.2, 3), id=bid, who="Admin", text=b["screen"], silent=True, r=r))
         sfx.append((t, "whoosh", 0.6, 1)); sfx.append((t + 0.3, "boom", 0.55, 1))
-        voice.append((t + 0.45, bid))
-        t = t + 0.45 + d + 0.8
+        voice.append((t + 0.35, bid))
+        t = t + 0.35 + d + 0.4
         if final:
             rows = [dict(iso=k, cc=CC[k], name=NAME[k], temp=v, alive=k in alive) for k, v in rd["detail"].items()]
             rows = sorted(rows, key=lambda x: -x["temp"])[:10]
@@ -116,7 +116,7 @@ for b in S["beats"]:
             sfx.append((t, "swish", 0.4, 1))
             t += 1.4
         else:
-            t = sweep(t + 0.1, outs, f"{names(outs)} removed by Admin", r) + 0.25
+            t = sweep(t + 0.1, outs, f"{names(outs)} removed by Admin", r) + 0.1
         continue
     if b.get("bonus"):
         rows = [dict(iso=L["iso"], cc=CC[L["iso"]], name=NAME[L["iso"]], per=L["per"], arr=L["arr"], pop=L["pop"]) for L in R["bonus"]]
@@ -125,7 +125,7 @@ for b in S["beats"]:
         for i in range(len(rows)):
             sfx.append((t + 0.3 + i * 0.12, "pop", 0.35, 1.0 + i * 0.05))
         t += 1.3
-    typing = 0.5
+    typing = 0.3
     ev.append(dict(type="typing", t=round(t, 3), who=who, dur=typing))
     t += typing
     m = dict(type="msg", t=round(t, 3), id=bid, who=who, text=b["screen"], r=r, vdur=round(d, 3))
@@ -135,9 +135,9 @@ for b in S["beats"]:
         m["cc"] = CC[ISO[who]]
     ev.append(m)
     sfx.append((t, "pop", 0.45, 1.0 if who == "Admin" else 1.12))
-    voice.append((t + 0.12, bid))
-    m["vt"] = round(t + 0.12, 3)
-    end = t + 0.12 + d
+    voice.append((t + 0.08, bid))
+    m["vt"] = round(t + 0.08, 3)
+    end = t + 0.08 + d
     if b.get("win"):
         wt = end - 0.9
         ev.append(dict(type="winner", t=round(wt, 3), iso=WIN_ISO, cc=CC[WIN_ISO]))
@@ -152,12 +152,12 @@ for b in S["beats"]:
         top = R["bonus"][0]
         ev.append(dict(type="bcrown", t=round(bt, 3), iso=top["iso"], cc=CC[top["iso"]]))
         sfx.append((bt, "ding", 0.7, 1)); sfx.append((bt + 0.15, "confetti", 0.5, 1))
-    gap = 0.38 if who != "Admin" else 0.45
+    gap = 0.24 if who != "Admin" else 0.28
     t = end + gap
 
 T_END_TALK = t
 ev.append(dict(type="outro", t=round(t + 0.3, 3)))
-DUR = round(t + 7.0, 2)
+DUR = round(t + 5.5, 2)
 
 for e in ev:
     if e["type"] == "msg":
