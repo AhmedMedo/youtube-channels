@@ -1,0 +1,585 @@
+{
+ "voices": {
+  "Admin": "Philip - Quiet Authority",
+  "dude": "Little Dude II - Cartoon Character",
+  "genie": "Genie - Hilarious Sidekick",
+  "nerd": "Alan Ace - Nerdy Anime Cartoon Character",
+  "grump": "Wendell - Grizzley troll character",
+  "host": "Odom - Upbeat, Energetic, Playful",
+  "aussie": "Milly - Cheerful Aussie Character",
+  "jess": "Jessica - Playful, Bright, Warm"
+ },
+ "voice_ids": {
+  "Admin": "exurTFaGNF2gnRcPNH8I",
+  "dude": "fBD19tfE58bkETeiwUoC",
+  "genie": "BOJvo8WJ82GISb40oWi9",
+  "nerd": "1riC9LCgsmhq4ZULTvAz",
+  "grump": "m2FyY53BxwLLDu7VNDFb",
+  "host": "7zoixx2reelPHqsL6WsW",
+  "aussie": "BB9S0ZoOunfdUYSciL2X",
+  "jess": "cgSgspJ2msm6clMCkdW9"
+ },
+ "model": "eleven_v4",
+ "beats": [
+  {
+   "id": "o1",
+   "r": 0,
+   "who": "North Korea",
+   "v": "grump",
+   "text": "[flat] We have tourists. [pause] They arrive. They take photos. They leave.",
+   "screen": "We have tourists. They arrive. They take photos. They leave."
+  },
+  {
+   "id": "o2",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] How many?",
+   "screen": "How many?"
+  },
+  {
+   "id": "o3",
+   "r": 0,
+   "who": "North Korea",
+   "v": "grump",
+   "text": "[flat] We don't say.",
+   "screen": "We don't say."
+  },
+  {
+   "id": "o4",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Then you don't count. [pause] Out.",
+   "screen": "Then you don't count. Out."
+  },
+  {
+   "id": "r1a",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule one. No tourist numbers? [pause] You're out.",
+   "screen": "Rule 1: No tourist numbers? Out."
+  },
+  {
+   "id": "o5",
+   "r": 0,
+   "who": "Slovakia",
+   "v": "aussie",
+   "text": "[cheerful] We have castles! [pause] We just forgot to send the form.",
+   "screen": "We have castles! We just forgot the form 🏰"
+  },
+  {
+   "id": "o6",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Out. [pause] Twenty-four countries never filed a number. One hundred sixty-nine left. [pause] Welcome to the World Group Chat. Today: tourists. Everyone claims they have the most.",
+   "screen": "Out. 24 never filed a number. 169 left. Today: tourists."
+  },
+  {
+   "id": "o7",
+   "r": 0,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Admin pinned the rules 📌",
+   "kind": "sys"
+  },
+  {
+   "id": "r2a",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule two. Under one million tourists a year? [pause] Out.",
+   "screen": "Rule 2: Under 1M tourists? Out."
+  },
+  {
+   "id": "o8",
+   "r": 1,
+   "who": "Tuvalu",
+   "v": "jess",
+   "text": "[cheerful] We get about four thousand. [pause] They all come for the stamps.",
+   "screen": "4,000 tourists. They come for the stamps 🛂"
+  },
+  {
+   "id": "o9",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Four thousand. [pause] I've been to weddings with more.",
+   "screen": "4,000. I've been to weddings with more."
+  },
+  {
+   "id": "o10",
+   "r": 1,
+   "who": "Marshall Islands",
+   "v": "host",
+   "text": "[proudly] Six thousand. [pause] Small number. Big ocean.",
+   "screen": "6,000. Small number. Big ocean 🌊"
+  },
+  {
+   "id": "o11",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Fifty-six out. One hundred thirteen left.",
+   "screen": "56 out. 113 left."
+  },
+  {
+   "id": "o12",
+   "r": 1,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "The Bahamas created the group “People With Beaches 🏖️”",
+   "kind": "sys"
+  },
+  {
+   "id": "r3a",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule three. Under three million tourists? [pause] Out.",
+   "screen": "Rule 3: Under 3M tourists? Out."
+  },
+  {
+   "id": "o13",
+   "r": 2,
+   "who": "Luxembourg",
+   "v": "nerd",
+   "text": "[smug] One point one million tourists. [pause] In a country you can drive across during one podcast.",
+   "screen": "1.1M tourists. You can drive across in a podcast 🎧"
+  },
+  {
+   "id": "o14",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Also out.",
+   "screen": "Also out."
+  },
+  {
+   "id": "o15",
+   "r": 2,
+   "who": "Ghana",
+   "v": "aussie",
+   "text": "[warm] One point one million for us too. [pause] That's a lot of jollof to cook.",
+   "screen": "1.1M for us too. That's a lot of jollof 🍲"
+  },
+  {
+   "id": "o16",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Not enough jollof. [pause] Forty-three out. Seventy left.",
+   "screen": "Not enough jollof. 43 out. 70 left."
+  },
+  {
+   "id": "r4a",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule four. Under eight million tourists? [pause] Out.",
+   "screen": "Rule 4: Under 8M tourists? Out."
+  },
+  {
+   "id": "o17",
+   "r": 3,
+   "who": "Andorra",
+   "v": "genie",
+   "text": "[smug] Three million tourists. [pause] And eighty thousand of us. [pause] Do the maths.",
+   "screen": "3M tourists. 80,000 of us. Do the maths 🧮"
+  },
+  {
+   "id": "o18",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Three is under eight. [pause] Out. But hold on to that maths.",
+   "screen": "3 is under 8. Out. Hold that maths."
+  },
+  {
+   "id": "o19",
+   "r": 3,
+   "who": "New Zealand",
+   "v": "aussie",
+   "text": "[cheerful] Three point seven million. [pause] And the country still feels empty.",
+   "screen": "3.7M tourists. And it still feels empty 🐑"
+  },
+  {
+   "id": "o20",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Emptiness is not a tourist attraction. [pause] Twenty-seven out. Forty-three left.",
+   "screen": "Emptiness isn't a tourist attraction. 27 out. 43 left."
+  },
+  {
+   "id": "r5a",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule five. Under fifteen million? [pause] Out.",
+   "screen": "Rule 5: Under 15M tourists? Out."
+  },
+  {
+   "id": "o21",
+   "r": 4,
+   "who": "Egypt",
+   "v": "host",
+   "text": "[confident] Twelve point eight million. [pause] Pyramids. Red Sea. Everyone comes.",
+   "screen": "12.8M. Pyramids. Red Sea. Everyone comes 🐪"
+  },
+  {
+   "id": "o22",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Twelve point eight is under fifteen. [pause] The pyramids will survive this.",
+   "screen": "12.8 is under 15. The pyramids will survive."
+  },
+  {
+   "id": "o23",
+   "r": 4,
+   "who": "Australia",
+   "v": "aussie",
+   "text": "[shocked] Nine and a half million?! [pause] We have a whole continent!",
+   "screen": "9.5M?! We have a whole continent! 🦘"
+  },
+  {
+   "id": "o24",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] A whole empty continent. [pause] Fifteen out. Twenty-eight left.",
+   "screen": "A whole empty continent. 15 out. 28 left."
+  },
+  {
+   "id": "r6a",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule six. Under twenty million? [pause] Out.",
+   "screen": "Rule 6: Under 20M tourists? Out."
+  },
+  {
+   "id": "o25",
+   "r": 5,
+   "who": "Croatia",
+   "v": "jess",
+   "text": "[proudly] Seventeen point three million tourists. [pause] Four million of us. That's four each.",
+   "screen": "17.3M tourists. 4M of us. That's 4 each"
+  },
+  {
+   "id": "o26",
+   "r": 5,
+   "who": "India",
+   "v": "nerd",
+   "text": "[smug] Seventeen point seven million tourists. [pause] One point four billion of us.",
+   "screen": "17.7M tourists. 1.4 billion of us"
+  },
+  {
+   "id": "o27",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Croatia out. India in. [pause] By four hundred thousand tourists and one point four billion people.",
+   "screen": "Croatia out. India in. By 400,000 tourists."
+  },
+  {
+   "id": "o28",
+   "r": 5,
+   "who": "Poland",
+   "v": "grump",
+   "text": "[offended] Twenty-one million. More than India. [pause] Try saying that in Warsaw without smiling.",
+   "screen": "21M. More than India"
+  },
+  {
+   "id": "o29",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Nine out. Nineteen left.",
+   "screen": "9 out. 19 left."
+  },
+  {
+   "id": "r7a",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule seven. Under thirty million? [pause] Out.",
+   "screen": "Rule 7: Under 30M tourists? Out."
+  },
+  {
+   "id": "o30",
+   "r": 6,
+   "who": "Canada",
+   "v": "dude",
+   "text": "[apologetic] Twenty-two million. Sorry. [pause] We're huge. Nobody lands.",
+   "screen": "22M. Sorry. We're huge, nobody lands"
+  },
+  {
+   "id": "o31",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Out.",
+   "screen": "Out."
+  },
+  {
+   "id": "o32",
+   "r": 6,
+   "who": "United Arab Emirates",
+   "v": "host",
+   "text": "[confident] Twenty-one and a half. [pause] In a desert. We built the tourists.",
+   "screen": "21.5M. In a desert. We built them 🏗️"
+  },
+  {
+   "id": "o33",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Built or bought, it's under thirty. [pause] Out.",
+   "screen": "Built or bought, it's under 30. Out."
+  },
+  {
+   "id": "o34",
+   "r": 6,
+   "who": "Russia",
+   "v": "grump",
+   "text": "[cold] Twenty-four million. [pause] They come for the winter. They stay for the winter.",
+   "screen": "24M. They come for the winter. They stay ❄️"
+  },
+  {
+   "id": "o35",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Six out. Thirteen left.",
+   "screen": "6 out. 13 left."
+  },
+  {
+   "id": "o36",
+   "r": 6,
+   "who": "Notif",
+   "v": null,
+   "text": "",
+   "screen": "Your flight to Paris is delayed 3 hours",
+   "title": "Booking.com · now",
+   "kind": "notif"
+  },
+  {
+   "id": "r8a",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Rule eight. Only the top six stay.",
+   "screen": "Rule 8: Only the top 6 stay."
+  },
+  {
+   "id": "o37",
+   "r": 7,
+   "who": "Mexico",
+   "v": "host",
+   "text": "[shocked] Forty-five million! [pause] That's not the top six?!",
+   "screen": "45M! That's not top six?!"
+  },
+  {
+   "id": "o38",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Seventh. [pause] The beaches were lovely.",
+   "screen": "Seventh. The beaches were lovely."
+  },
+  {
+   "id": "o39",
+   "r": 7,
+   "who": "Japan",
+   "v": "nerd",
+   "text": "[calm] Thirty-one point eight million. [pause] We counted every single one.",
+   "screen": "31.8M. We counted every single one"
+  },
+  {
+   "id": "o40",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Then you know exactly what you lost by.",
+   "screen": "Then you know what you lost by."
+  },
+  {
+   "id": "o41",
+   "r": 7,
+   "who": "United Kingdom",
+   "v": "jess",
+   "text": "[dry] Thirty-nine million. [pause] And we still can't get a table.",
+   "screen": "39M. And we still can't get a table 🍽️"
+  },
+  {
+   "id": "o42",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Seven out. Six left.",
+   "screen": "7 out. 6 left."
+  },
+  {
+   "id": "f1",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Final round. Most tourists wins. [pause] No more rules. Just numbers.",
+   "screen": "FINAL: Most tourists wins."
+  },
+  {
+   "id": "o43",
+   "r": 8,
+   "who": "Türkiye",
+   "v": "host",
+   "text": "[confident] Fifty-one million. [pause] Beach, history, and the best airport food on earth.",
+   "screen": "51M. Beach, history, airport food"
+  },
+  {
+   "id": "o44",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Sixth. [pause] A beautiful sixth.",
+   "screen": "Sixth. A beautiful sixth."
+  },
+  {
+   "id": "o45",
+   "r": 8,
+   "who": "China",
+   "v": "nerd",
+   "text": "[calm] Sixty-five million. [pause] And that's with the visa queue.",
+   "screen": "65M. And that's with the visa queue"
+  },
+  {
+   "id": "o46",
+   "r": 8,
+   "who": "Italy",
+   "v": "genie",
+   "text": "[outraged] Sixty-four point five! [pause] I lose to China by one million tourists!",
+   "screen": "64.5M! I lose by one million?!"
+  },
+  {
+   "id": "o47",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] One point two million. [pause] Italy, out.",
+   "screen": "1.2 million. Italy, out."
+  },
+  {
+   "id": "o48",
+   "r": 8,
+   "who": "United States",
+   "v": "host",
+   "text": "[confident] Seventy-nine million. [pause] Nobody beats that.",
+   "screen": "79M. Nobody beats that"
+  },
+  {
+   "id": "o49",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] France does.",
+   "screen": "France does."
+  },
+  {
+   "id": "o50",
+   "r": 8,
+   "who": "Spain",
+   "v": "jess",
+   "text": "[playful] Eighty-three and a half million. [pause] I'm coming for you, France.",
+   "screen": "83.5M. I'm coming for you, France"
+  },
+  {
+   "id": "o51",
+   "r": 8,
+   "who": "France",
+   "v": "grump",
+   "text": "[smug] Ninety point nine million. [pause] Sit down, Spain. Sit down, America.",
+   "screen": "90.9M. Sit down, Spain. Sit down, America"
+  },
+  {
+   "id": "o52",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Ninety point nine million tourists. [pause] And every one of them thinks they're the only one in Paris.",
+   "screen": "90.9M tourists. Each one thinks they're the only one in Paris 🥐",
+   "win": true
+  },
+  {
+   "id": "o53",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] France keeps the crown. [pause] Now. That maths I promised.",
+   "screen": "France keeps the crown 👑 Now, the maths.",
+   "crown": true
+  },
+  {
+   "id": "o54",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Tourists per resident. [pause] The places where the tourists outnumber the people.",
+   "screen": "Tourists per resident. Where tourists outnumber people.",
+   "bonus": true
+  },
+  {
+   "id": "o55",
+   "r": 8,
+   "who": "Andorra",
+   "v": "genie",
+   "text": "[triumphant] Thirty-seven point seven! [pause] Thirty-seven tourists for every single Andorran.",
+   "screen": "37.7 tourists for every Andorran 🤯"
+  },
+  {
+   "id": "o56",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] Three million tourists. Eighty thousand people. [pause] Andorra takes this one.",
+   "screen": "3M tourists. 80,000 people. Andorra takes it.",
+   "crown2": true
+  },
+  {
+   "id": "o57",
+   "r": 8,
+   "who": "Monaco",
+   "v": "nerd",
+   "text": "[smug] Nine point four per Monegasque. [pause] But nobody can afford the hotel.",
+   "screen": "9.4 per Monegasque. Nobody can afford the hotel 💶"
+  },
+  {
+   "id": "o58",
+   "r": 8,
+   "who": "Iceland",
+   "v": "jess",
+   "text": "[wry] Five tourists per Icelander. [pause] We feel it in the hot water.",
+   "screen": "5 tourists per Icelander. We feel it in the hot water ♨️"
+  },
+  {
+   "id": "o59",
+   "r": 8,
+   "who": "Croatia",
+   "v": "aussie",
+   "text": "[cheerful] Four and a half per Croatian. [pause] We're not crowded. We're popular.",
+   "screen": "4.5 per Croatian. We're not crowded, we're popular 😎"
+  },
+  {
+   "id": "o60",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[deadpan] France has ninety-one million tourists and still loses this one. [pause] Where did YOUR country go out? Tell me in the comments.",
+   "screen": "91M tourists, still loses this one. Where did YOUR country go out? 👇"
+  }
+ ]
+}
