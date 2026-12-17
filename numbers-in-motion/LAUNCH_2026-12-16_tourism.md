@@ -66,3 +66,28 @@ Re-timed with no content change: clip silence pads 40/80 ms -> 15/45 ms, typing 
 0.4 s, sweep 1.65 -> 1.15 s, outro 7 -> 5.5 s. New duration 369.41 s (6:09.4). Cards land at
 0:12, 0:37, 1:03, 1:29, 2:00, 2:29, 3:07, 3:42, 4:12; bonus board 5:16. Shorts re-cut from the new
 timeline: 24.6 s, 37.2 s, 45.6 s.
+
+## Studio upload and scheduling (17 Dec 2026, 11:47-12:01 Cairo)
+
+Ahmed approved at 11:47 Cairo ("لو كده ارفع"). Everything below was done in YouTube Studio on the Numbers in Motion
+channel `UCmjmg4INiD6fpx8z8Hkh-oA`. The browser session opened on the personal channel (Ahmed Alaa); the switch to
+Numbers in Motion happened before any upload.
+
+**Long** - `TlimD5jua5U` (https://youtu.be/TlimD5jua5U), source file `out/tour/main_upload.mp4` (22,340,182 B, 6:09.4).
+- Scheduled Thu 17 Dec 2026 22:00 Cairo, time zone GMT+0200. Readback after reload: list row "Scheduled / Dec 17, 2026";
+  Visibility panel "Schedule as public, Dec 17, 2026, 10:00 PM, GMT+0200".
+- Title as in `metadata.json`. Description 3,858 characters (chapters + five translation blocks). All 15 tags, 252/500.
+- Thumbnail `out/tour/thumb.jpg` uploaded (verified in the panel). Not made for kids, no age restriction, no paid
+  promotion, AI use = Yes. Duration reads 6:10; SD+HD processed; checks complete, no issues.
+
+**Shorts** - each with its own title, description (LINK_TO_LONG replaced by https://youtu.be/TlimD5jua5U), not for kids,
+no paid promotion, AI use = Yes. Readback after reload: all three Scheduled with these dates; the schedule dialogs
+named "5:00 PM".
+
+| Short | ID | Public (Cairo) | Length | Title |
+|---|---|---|---|---|
+| S1 | `vDzlgjdPYXs` | Sun 20 Dec 2026 17:00 | 0:25 | 24 Countries Are OUT Before Round One 😳 #shorts |
+| S2 | `egj5xZ8TD9k` | Mon 21 Dec 2026 17:00 | 0:38 | Croatia Out. India Stays. By 400,000 Tourists 😭 #shorts |
+| S3 | `hPSUWOEYfp4` | Tue 22 Dec 2026 17:00 | 0:46 | 37 Tourists for Every Single Resident 🤯 #shorts |
+
+Pinned comments: NOT posted. Each Short's pin text still needs Ahmed's approval.
