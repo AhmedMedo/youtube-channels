@@ -91,3 +91,36 @@ named "5:00 PM".
 | S3 | `hPSUWOEYfp4` | Tue 22 Dec 2026 17:00 | 0:46 | 37 Tourists for Every Single Resident 🤯 #shorts |
 
 Pinned comments: NOT posted. Each Short's pin text still needs Ahmed's approval.
+
+## Pinned comments (approved by Ahmed 17 Dec 2026 12:05 Cairo: "موافق")
+
+Post each one word for word, on its own video, only after that video is public. Then pin it and confirm the watch
+page shows "Pinned by @NumbersInMotionTV". Do not reword, reorder, shorten or add anything.
+
+**Long `TlimD5jua5U`** (public 17 Dec 2026 22:00 Cairo):
+```
+24 countries never sent their tourist numbers, so they were out before round one. Fair, or a second chance? 👀
+🌍 Subscribe for the next group chat: 193 countries, eight rules, one winner.
+```
+
+**S1 `vDzlgjdPYXs`** (public 20 Dec 2026 17:00 Cairo):
+```
+Does YOUR country even publish tourist numbers? 👀
+🌍 Subscribe and watch the full game (193 countries → 1) on the channel!
+```
+
+**S2 `egj5xZ8TD9k`** (public 21 Dec 2026 17:00 Cairo):
+```
+Croatia: 4M people, 17M tourists. India: 1.4B people, 17.7M tourists. Fair? 😭
+🌍 Subscribe and watch the full game (193 countries → 1) on the channel!
+```
+
+**S3 `hPSUWOEYfp4`** (public 22 Dec 2026 17:00 Cairo):
+```
+Would you live somewhere with 37 tourists per resident? 🤯
+🌍 Subscribe and watch the full game (193 countries → 1) on the channel!
+```
+
+Posting method is the heat one: `LAUNCH_2026-12-12_heat.md`, comments posted as @NumbersInMotionTV from the watch
+page, then pinned, then the page reloaded to confirm the "Pinned by" label. Nothing is posted while a video is still
+scheduled or private.
