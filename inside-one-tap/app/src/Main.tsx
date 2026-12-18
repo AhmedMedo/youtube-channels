@@ -30,6 +30,8 @@ import {Why, States, Last} from './scenes/ep5/Ch8';
 import {Out5} from './scenes/ep5/Out';
 import {Hook6, Who6, Path6, Notes0, Notes6, Pattern6, Why6, Charge6, Stays6, Twist6, Key6, Devices6, Drawer6, Safety6,
   Traffic6, Cars6, Suggest6, Timeline6, Android6, Rule6, Tonight6, Out6} from './scenes/ep6/Scenes';
+import {Hook7, Question7, Label7, Sources7, Swipe7, Map7, Cluster7, Vice7, Coords7, Admit7, Warning7, Options7, GPhotos7,
+  Download7, Stuck7, Scrub7, CamIos7, CamAndroid7, Cost7, Landmarks7, Rule7, Out7} from './scenes/ep7/Scenes';
 
 const TLJ: any = TL;
 const SCENE: Record<string, React.FC<{d: number}>> = {
@@ -40,6 +42,10 @@ const SCENE: Record<string, React.FC<{d: number}>> = {
   e6_charge: Charge6, e6_stays: Stays6, e6_twist: Twist6, e6_key: Key6, e6_devices: Devices6, e6_drawer: Drawer6,
   e6_safety: Safety6, e6_traffic: Traffic6, e6_cars: Cars6, e6_suggest: Suggest6, e6_timeline: Timeline6,
   e6_android: Android6, e6_rule: Rule6, e6_tonight: Tonight6, e6_outro: Out6,
+  e7_hook: Hook7, e7_question: Question7, e7_label: Label7, e7_sources: Sources7, e7_swipe: Swipe7, e7_map: Map7,
+  e7_cluster: Cluster7, e7_vice: Vice7, e7_coords: Coords7, e7_admit: Admit7, e7_warning: Warning7, e7_options: Options7,
+  e7_gphotos: GPhotos7, e7_download: Download7, e7_stuck: Stuck7, e7_scrub: Scrub7, e7_camera_ios: CamIos7,
+  e7_camera_android: CamAndroid7, e7_cost: Cost7, e7_landmarks: Landmarks7, e7_rule: Rule7, e7_outro: Out7,
 };
 
 

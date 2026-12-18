@@ -286,3 +286,21 @@ On Ahmed's "now", through vidIQ: episode XccM6D2B5wA set public (YouTube publish
 The custom thumbnail shows on the live video. Shorts scheduled (private until then, YouTube makes them
 public): S2 k-6mD-POmw0 Dec 14 18:00 Cairo, S1 Jnw4UA8chnQ Dec 15 18:00, S3 zIjv_GqlPtI Dec 16 18:00.
 Each update cost 5 vidIQ credits (20 in all).
+
+### Ep 7 (made Dec 16 2026, scheduled through vidIQ)
+
+Topic: the location saved inside every photo. Title **Every Photo You Send Can Show Where You Live**.
+Files: `ep7/script.md`, `ep7/beats.json` (22 beats), `ep7/shorts_scripts.md`, `ep7/title_description.txt`
+(exactly as uploaded), `ep7/thumbnail.png`, `ep7/scripts/` (timeline, audio, Shorts words and audio builders).
+Remotion: `app/src/scenes/ep7/Scenes.tsx`, `app/src/shorts7/Short7.tsx` (E7S1-E7S3), `app/src/Thumb7.tsx`.
+`app/public/timeline.json` and `cues.json` now hold Ep 7. Voice cost 1,909 ElevenLabs credits.
+Master mix -15.5 LUFS (single-pass loudnorm; a two-pass run would hit -14).
+
+Uploaded Dec 16 22:05 UTC (00:05 Cairo Dec 17) through vidIQ (video upload, then a YouTube social post with publishAt):
+- Episode 4HxJv_i5g2w, 3:49, category 28, public Thu Dec 17 20:00 Cairo.
+- S1 Can Someone Find You From a Photo? JLrWcGkg58E, Fri Dec 18 18:00.
+- S3 How One Photo Found John McAfee 0rYaeIxNzS0, Sat Dec 19 18:00.
+- S2 Send a Photo Without Your Location ImVsWN5UVp0, Sun Dec 20 18:00.
+Each Short's description has the fact line, its source and https://youtu.be/4HxJv_i5g2w.
+The vidIQ image upload link is blocked from the cloud sandbox, so the custom thumbnail went on after this
+repo push, from the raw GitHub link of `ep7/thumbnail.png` (vidiq_update_video_thumbnail, 5 credits).

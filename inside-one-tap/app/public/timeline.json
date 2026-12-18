@@ -1,315 +1,315 @@
 {
  "fps": 30,
- "dur": 274.23,
+ "dur": 228.16,
  "scenes": [
   {
-   "id": "e6_hook",
+   "id": "e7_hook",
    "beat": "b01",
    "t": 0.5,
-   "dur": 13.39,
-   "chapter": "01 \u00b7 THE DIARY",
-   "caption": "Your iPhone keeps a diary of places."
+   "dur": 12.36,
+   "chapter": "01 \u00b7 THE PIN",
+   "caption": "Every photo can carry where it was taken."
   },
   {
-   "id": "e6_who",
+   "id": "e7_question",
    "beat": "b02",
-   "t": 13.89,
-   "dur": 5.35,
-   "chapter": "01 \u00b7 THE DIARY",
-   "caption": "Who is it for? Who can read it?"
+   "t": 12.86,
+   "dur": 6.96,
+   "chapter": "01 \u00b7 THE PIN",
+   "caption": "How much does one photo give away?"
   },
   {
-   "id": "e6_path",
+   "id": "e7_label",
    "beat": "b03",
-   "t": 19.24,
-   "dur": 15.81,
-   "chapter": "02 \u00b7 WHERE IT HIDES",
-   "caption": "Five taps deep."
+   "t": 19.82,
+   "dur": 14.55,
+   "chapter": "02 \u00b7 INSIDE THE FILE",
+   "caption": "A label inside the file."
   },
   {
-   "id": "e6_notes0",
+   "id": "e7_sources",
    "beat": "b04",
-   "t": 35.05,
-   "dur": 9.95,
-   "chapter": "02 \u00b7 WHERE IT HIDES",
-   "caption": "Quietly taking notes."
+   "t": 34.37,
+   "dur": 9.64,
+   "chapter": "02 \u00b7 INSIDE THE FILE",
+   "caption": "Not a city. A point on the map."
   },
   {
-   "id": "e6_notes",
+   "id": "e7_swipe",
    "beat": "b05",
-   "t": 45.0,
-   "dur": 12.14,
-   "chapter": "03 \u00b7 WHAT IT WRITES",
-   "caption": "Places, how often, when, routes."
+   "t": 44.01,
+   "dur": 9.36,
+   "chapter": "02 \u00b7 INSIDE THE FILE",
+   "caption": "Swipe up. See a map?"
   },
   {
-   "id": "e6_pattern",
+   "id": "e7_map",
    "beat": "b06",
-   "t": 57.14,
-   "dur": 16.68,
-   "chapter": "03 \u00b7 WHAT IT WRITES",
-   "caption": "Home. Work. Saturdays."
+   "t": 53.37,
+   "dur": 8.38,
+   "chapter": "03 \u00b7 THE MAP YOU ALREADY HAVE",
+   "caption": "Photos > Collections > Map."
   },
   {
-   "id": "e6_why",
+   "id": "e7_cluster",
    "beat": "b07",
-   "t": 73.82,
-   "dur": 14.26,
-   "chapter": "04 \u00b7 WHO IT'S FOR",
-   "caption": "Memories and predicted routes."
+   "t": 61.75,
+   "dur": 10.8,
+   "chapter": "03 \u00b7 THE MAP YOU ALREADY HAVE",
+   "caption": "Where the pins pile up."
   },
   {
-   "id": "e6_charge",
+   "id": "e7_vice",
    "beat": "b08",
-   "t": 88.08,
-   "dur": 15.25,
-   "chapter": "04 \u00b7 WHO IT'S FOR",
-   "caption": "Why charging slows down at home."
+   "t": 72.55,
+   "dur": 12.33,
+   "chapter": "04 \u00b7 ONE PHOTO, ONE COUNTRY",
+   "caption": "December 2012. Vice."
   },
   {
-   "id": "e6_stays",
+   "id": "e7_coords",
    "beat": "b09",
-   "t": 103.33,
-   "dur": 8.13,
-   "chapter": "04 \u00b7 WHO IT'S FOR",
-   "caption": "That data stays on the phone."
+   "t": 84.88,
+   "dur": 11.71,
+   "chapter": "04 \u00b7 ONE PHOTO, ONE COUNTRY",
+   "caption": "The coordinates were still inside."
   },
   {
-   "id": "e6_twist",
+   "id": "e7_admit",
    "beat": "b10",
-   "t": 111.46,
-   "dur": 12.14,
-   "chapter": "05 \u00b7 WHO CAN'T READ IT",
-   "caption": "Synced, end-to-end encrypted."
+   "t": 96.59,
+   "dur": 11.13,
+   "chapter": "04 \u00b7 ONE PHOTO, ONE COUNTRY",
+   "caption": "One photo. One pin."
   },
   {
-   "id": "e6_key",
+   "id": "e7_warning",
    "beat": "b11",
-   "t": 123.6,
-   "dur": 11.55,
-   "chapter": "05 \u00b7 WHO CAN'T READ IT",
-   "caption": "Apple carries the box, not the key."
+   "t": 107.72,
+   "dur": 11.66,
+   "chapter": "05 \u00b7 WHO TAKES IT OUT",
+   "caption": "Recipients may be able to see it."
   },
   {
-   "id": "e6_devices",
+   "id": "e7_options",
    "beat": "b12",
-   "t": 135.15,
-   "dur": 10.16,
-   "chapter": "06 \u00b7 WHO CAN",
-   "caption": "Every signed-in device."
+   "t": 119.38,
+   "dur": 11.29,
+   "chapter": "05 \u00b7 WHO TAKES IT OUT",
+   "caption": "Share > Options > Location off."
   },
   {
-   "id": "e6_drawer",
+   "id": "e7_gphotos",
    "beat": "b13",
-   "t": 145.31,
-   "dur": 14.91,
-   "chapter": "06 \u00b7 WHO CAN",
-   "caption": "Including the ones you forgot."
+   "t": 130.67,
+   "dur": 11.83,
+   "chapter": "05 \u00b7 WHO TAKES IT OUT",
+   "caption": "Google Photos: off by default."
   },
   {
-   "id": "e6_safety",
+   "id": "e7_download",
    "beat": "b14",
-   "t": 160.22,
-   "dur": 13.99,
-   "chapter": "06 \u00b7 WHO CAN",
-   "caption": "You can turn it off."
+   "t": 142.5,
+   "dur": 9.48,
+   "chapter": "05 \u00b7 WHO TAKES IT OUT",
+   "caption": "Downloaded? It keeps the original."
   },
   {
-   "id": "e6_traffic",
+   "id": "e7_stuck",
    "beat": "b15",
-   "t": 174.21,
-   "dur": 11.03,
-   "chapter": "07 \u00b7 WHAT DOES LEAVE",
-   "caption": "Routing and Traffic."
-  },
-  {
-   "id": "e6_cars",
-   "beat": "b16",
-   "t": 185.24,
-   "dur": 15.26,
-   "chapter": "07 \u00b7 WHAT DOES LEAVE",
-   "caption": "Your phone is one of the cars."
-  },
-  {
-   "id": "e6_suggest",
-   "beat": "b17",
-   "t": 200.5,
+   "t": 151.98,
    "dur": 12.52,
-   "chapter": "07 \u00b7 WHAT DOES LEAVE",
-   "caption": "Location-based suggestions."
+   "chapter": "06 \u00b7 THE PIN YOU CAN'T ERASE",
+   "caption": "Camera-added location can't be removed."
   },
   {
-   "id": "e6_timeline",
+   "id": "e7_scrub",
+   "beat": "b16",
+   "t": 164.5,
+   "dur": 9.23,
+   "chapter": "06 \u00b7 THE PIN YOU CAN'T ERASE",
+   "caption": "More > Adjust Location > No Location."
+  },
+  {
+   "id": "e7_camera_ios",
+   "beat": "b17",
+   "t": 173.73,
+   "dur": 11.02,
+   "chapter": "07 \u00b7 STOP IT AT THE SOURCE",
+   "caption": "Camera > Never."
+  },
+  {
+   "id": "e7_camera_android",
    "beat": "b18",
-   "t": 213.02,
-   "dur": 10.57,
-   "chapter": "08 \u00b7 ANDROID TOO",
-   "caption": "Google Maps Timeline."
+   "t": 184.75,
+   "dur": 9.21,
+   "chapter": "07 \u00b7 STOP IT AT THE SOURCE",
+   "caption": "Android: camera settings."
   },
   {
-   "id": "e6_android",
+   "id": "e7_cost",
    "beat": "b19",
-   "t": 223.59,
-   "dur": 19.46,
-   "chapter": "08 \u00b7 ANDROID TOO",
-   "caption": "Saved on the device. Auto-delete."
+   "t": 193.96,
+   "dur": 6.6,
+   "chapter": "07 \u00b7 STOP IT AT THE SOURCE",
+   "caption": "The price of turning it off."
   },
   {
-   "id": "e6_rule",
+   "id": "e7_landmarks",
    "beat": "b20",
-   "t": 243.05,
-   "dur": 11.67,
-   "chapter": "09 \u00b7 THE RULE",
-   "caption": "The rule."
+   "t": 200.56,
+   "dur": 11.18,
+   "chapter": "08 \u00b7 WHAT STILL LEAKS",
+   "caption": "Landmarks still talk."
   },
   {
-   "id": "e6_tonight",
+   "id": "e7_rule",
    "beat": "b21",
-   "t": 254.72,
-   "dur": 12.05,
+   "t": 211.74,
+   "dur": 8.24,
    "chapter": "09 \u00b7 THE RULE",
-   "caption": "Check your signed-in devices."
+   "caption": "Swipe up before you send."
   },
   {
-   "id": "e6_outro",
+   "id": "e7_outro",
    "beat": "b22",
-   "t": 266.77,
-   "dur": 7.06,
+   "t": 219.98,
+   "dur": 7.78,
    "chapter": "09 \u00b7 THE RULE",
-   "caption": "It already knows."
+   "caption": "Take the pin out first."
   }
  ],
  "vo": [
   {
    "id": "b01",
    "t": 0.85,
-   "dur": 12.49,
+   "dur": 11.46,
    "file": "vo/b01.wav"
   },
   {
    "id": "b02",
-   "t": 14.24,
-   "dur": 4.45,
+   "t": 13.21,
+   "dur": 6.06,
    "file": "vo/b02.wav"
   },
   {
    "id": "b03",
-   "t": 19.59,
-   "dur": 14.91,
+   "t": 20.17,
+   "dur": 13.65,
    "file": "vo/b03.wav"
   },
   {
    "id": "b04",
-   "t": 35.4,
-   "dur": 9.05,
+   "t": 34.72,
+   "dur": 8.74,
    "file": "vo/b04.wav"
   },
   {
    "id": "b05",
-   "t": 45.35,
-   "dur": 11.24,
+   "t": 44.36,
+   "dur": 8.46,
    "file": "vo/b05.wav"
   },
   {
    "id": "b06",
-   "t": 57.49,
-   "dur": 15.78,
+   "t": 53.72,
+   "dur": 7.48,
    "file": "vo/b06.wav"
   },
   {
    "id": "b07",
-   "t": 74.17,
-   "dur": 13.36,
+   "t": 62.1,
+   "dur": 9.9,
    "file": "vo/b07.wav"
   },
   {
    "id": "b08",
-   "t": 88.43,
-   "dur": 14.35,
+   "t": 72.9,
+   "dur": 11.43,
    "file": "vo/b08.wav"
   },
   {
    "id": "b09",
-   "t": 103.68,
-   "dur": 7.23,
+   "t": 85.23,
+   "dur": 10.81,
    "file": "vo/b09.wav"
   },
   {
    "id": "b10",
-   "t": 111.81,
-   "dur": 11.24,
+   "t": 96.94,
+   "dur": 10.23,
    "file": "vo/b10.wav"
   },
   {
    "id": "b11",
-   "t": 123.95,
-   "dur": 10.65,
+   "t": 108.07,
+   "dur": 10.76,
    "file": "vo/b11.wav"
   },
   {
    "id": "b12",
-   "t": 135.5,
-   "dur": 9.26,
+   "t": 119.73,
+   "dur": 10.39,
    "file": "vo/b12.wav"
   },
   {
    "id": "b13",
-   "t": 145.66,
-   "dur": 14.01,
+   "t": 131.02,
+   "dur": 10.93,
    "file": "vo/b13.wav"
   },
   {
    "id": "b14",
-   "t": 160.57,
-   "dur": 13.09,
+   "t": 142.85,
+   "dur": 8.58,
    "file": "vo/b14.wav"
   },
   {
    "id": "b15",
-   "t": 174.56,
-   "dur": 10.13,
+   "t": 152.33,
+   "dur": 11.62,
    "file": "vo/b15.wav"
   },
   {
    "id": "b16",
-   "t": 185.59,
-   "dur": 14.36,
+   "t": 164.85,
+   "dur": 8.33,
    "file": "vo/b16.wav"
   },
   {
    "id": "b17",
-   "t": 200.85,
-   "dur": 11.62,
+   "t": 174.08,
+   "dur": 10.12,
    "file": "vo/b17.wav"
   },
   {
    "id": "b18",
-   "t": 213.37,
-   "dur": 9.67,
+   "t": 185.1,
+   "dur": 8.31,
    "file": "vo/b18.wav"
   },
   {
    "id": "b19",
-   "t": 223.94,
-   "dur": 18.56,
+   "t": 194.31,
+   "dur": 5.7,
    "file": "vo/b19.wav"
   },
   {
    "id": "b20",
-   "t": 243.4,
-   "dur": 10.77,
+   "t": 200.91,
+   "dur": 10.28,
    "file": "vo/b20.wav"
   },
   {
    "id": "b21",
-   "t": 255.07,
-   "dur": 11.15,
+   "t": 212.09,
+   "dur": 7.34,
    "file": "vo/b21.wav"
   },
   {
    "id": "b22",
-   "t": 267.12,
-   "dur": 4.86,
+   "t": 220.33,
+   "dur": 5.58,
    "file": "vo/b22.wav"
   }
  ]

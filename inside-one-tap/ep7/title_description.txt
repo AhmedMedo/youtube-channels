@@ -1,0 +1,37 @@
+TITLE
+Every Photo You Send Can Show Where You Live
+
+DESCRIPTION
+Every photo you take can carry the exact spot where you took it, and the people you send it to may be able to read it.
+
+Apple says your iPhone embeds the coordinates of where you took a photo into each photo and video, worked out from GPS, Wi-Fi, cellular networks and Bluetooth. Swipe up on any photo and you can see that little map. Open Photos, then Collections, then Map, and look at where the pins pile up.
+
+In December 2012, Vice posted an iPhone photo of John McAfee while he was in hiding. The location was still inside the file. The Next Web read the coordinates: Guatemala, near the border with Belize. The next day he admitted he was there.
+
+How to share without it on iPhone: tap Share, then Options at the top, and turn off Location. You will see "Location Not Included". To scrub an old photo: More, Adjust Location, No Location. To stop it at the source: Settings, Privacy & Security, Location Services, Camera, Never.
+
+Google Photos leaves location out of shared links, albums and conversations by default. But a downloaded photo sent outside Google Photos keeps its original location, and on Android a location added by your camera can't be removed inside Google Photos.
+
+The rule: before you send a photo taken at home, swipe up. If there is a map, decide who gets it.
+
+Chapters
+0:00 The pin
+0:19 Inside the file
+0:53 The map you already have
+1:12 One photo, one country
+1:47 Who takes it out
+2:31 The pin you can't erase
+2:53 Stop it at the source
+3:20 What still leaks
+3:31 The rule
+
+Sources
+Apple Personal Safety User Guide: Manage location metadata in Photos - https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web
+Google Photos Help: How Google Photos protects your location data - https://support.google.com/photos/answer/11190100
+Google Photos Help: Understand, find and edit your photos' locations - https://support.google.com/photos/answer/6153599
+NPR, Dec 4 2012: Betrayed By Metadata, John McAfee Admits He's Really In Guatemala - https://www.npr.org/sections/thetwo-way/2012/12/04/166487197/betrayed-by-metadata-john-mcafee-admits-hes-really-in-guatemala
+
+Narration: AI voice.
+
+TAGS
+photo location, photo metadata, remove location from photo, iphone photo location, exif data, metadata remover, location not included, iphone privacy, google photos location, android photo location, john mcafee photo, inside one tap
