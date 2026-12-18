@@ -304,3 +304,5 @@ Uploaded Dec 16 22:05 UTC (00:05 Cairo Dec 17) through vidIQ (video upload, then
 Each Short's description has the fact line, its source and https://youtu.be/4HxJv_i5g2w.
 The vidIQ image upload link is blocked from the cloud sandbox, so the custom thumbnail went on after this
 repo push, from the raw GitHub link of `ep7/thumbnail.png` (vidiq_update_video_thumbnail, 5 credits).
+Checked Dec 18: episode public since 2026-12-17 18:00 UTC (20:00 Cairo); custom thumbnail set Dec 18 about
+17:40 Cairo (YouTube answered "updated"). Shorts still private and scheduled as above.
