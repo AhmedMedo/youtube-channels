@@ -10,9 +10,10 @@ LONG_ID = sys.argv[1] if len(sys.argv) > 1 else ""
 LONG_URL = f"https://youtu.be/{LONG_ID}" if LONG_ID else "LINK_TO_LONG"
 
 m = {}
-m["title"] = "The Tallest Country Won by 0.17 mm 😳 193 Countries Group Chat"
+# Ahmed picked this title on 19 Dec 22:55 Cairo after a vidIQ check (94 vs 86 for the first draft).
+m["title"] = "Too Short? You're OUT 📏 193 Countries Group Chat"
 m["title_alts"] = [
-    "Too Short? You're OUT 📏 193 Countries Group Chat",
+    "The Tallest Country Won by 0.17 mm 😳 193 Countries Group Chat",
     "Egypt Survived by 0.05 mm, Then Got Kicked Out 😭 193 Countries Group Chat",
 ]
 m["description"] = """193 countries enter one group chat. One bar: average height. It goes up every round, and anyone below it is out.

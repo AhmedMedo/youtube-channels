@@ -54,8 +54,23 @@ credits for 75 clips (MCP price). Files downloaded from the signed preview URLs.
 - Render: 4 cores, about 11 minutes for the long, about 1 minute per Short.
 
 ## Packaging
-- Title: The Tallest Country Won by 0.17 mm 😳 193 Countries Group Chat
+- Title: Too Short? You're OUT 📏 193 Countries Group Chat (Ahmed's pick after a vidIQ check: 94; Egypt title 91;
+  first draft "The Tallest Country Won by 0.17 mm 😳" 86). The translated titles inside the description still carry the
+  first draft's wording, as Ahmed approved the description.
 - Description 3,890 chars with ar/es/fr/pt/hi blocks; 11 chapters; 15 tags; winner never named.
 
-## Status
-- 19 Dec 22:53 Cairo: Ahmed asked to upload now and make it public right away. Title/description shown to him for a yes.
+## Upload and publish (19 Dec 2026)
+- GitHub releases are refused from the build session, and Windsor's upload needs a public video URL, so Ahmed uploaded the
+  long and the 3 Shorts to Studio as Private himself (22:57-23:00 Cairo). Everything after that went through Windsor
+  (account 180814): title, description, tags, thumbnail from this repo's raw link (commit d236a0c), privacy, schedule.
+- Long `bnT6l1aivmQ` (https://youtu.be/bnT6l1aivmQ), 6:10, public 19 Dec 2026 ~23:05 Cairo. Readback via Windsor: title
+  and privacy public confirmed.
+
+| Short | ID | Public (Cairo) | Title |
+|---|---|---|---|
+| S1 Egypt | `DmRqIRGU03Q` | Wed 23 Dec 2026 17:00 | Egypt Survived by 0.05 mm… Then Round 4 Came 😭 #shorts |
+| S2 Canada | `08ILUKP20RE` | Thu 24 Dec 2026 17:00 | Canada Stayed In by 0.01 mm 🍁 #shorts |
+| S3 Australia | `Nezd0XE0iqM` | Fri 25 Dec 2026 17:00 | "Upside Down, We're Taller!" 🦘 #shorts |
+
+- Not done through Windsor (Studio only): playlist Last Country Standing, AI use = Yes, made-for-kids check, end screen.
+- Pinned comments: drafts in `out/height/metadata.json` (`pinned_long`) and `shorts.json`; not posted, waiting on Ahmed's OK.
