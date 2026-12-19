@@ -73,4 +73,8 @@ credits for 75 clips (MCP price). Files downloaded from the signed preview URLs.
 | S3 Australia | `Nezd0XE0iqM` | Fri 25 Dec 2026 17:00 | "Upside Down, We're Taller!" 🦘 #shorts |
 
 - Not done through Windsor (Studio only): playlist Last Country Standing, AI use = Yes, made-for-kids check, end screen.
-- Pinned comments: drafts in `out/height/metadata.json` (`pinned_long`) and `shorts.json`; not posted, waiting on Ahmed's OK.
+- Long pinned comment: Ahmed approved `pinned_long` and posted it himself as @NumbersInMotionTV (19 Dec 2026 23:06 Cairo,
+  comment `UgwlxzrVW3nKXIhxyy94AaABAg`). A first try landed on the tourism long by mistake; he removed it. Windsor readback:
+  the comment is on `bnT6l1aivmQ` and not on the tourism long `TlimD5jua5U`. The pin itself can't be read through Windsor;
+  Ahmed pinned it in Studio.
+- Shorts pinned comments: drafts in `shorts.json`, not posted; each goes up after its Short is public, once Ahmed approves the text.
