@@ -449,3 +449,14 @@ After each is public: set Related video to the long, post and pin its approved c
   was covered by the Rule 1 card from 0.35 s, and the game was only explained in beat `r1d` at 17.4 s, after Russia and Canada had
   already reacted to the first knockout. The heat episode was already public, so it was left as is (no re-render or re-upload).
 - Check before rendering: in `timeline.json` the first `card` event comes after the explain line ends, and no `sweep` happens before it.
+
+## Height group chat (built 19 Dec 2026, Remotion + ElevenLabs connector)
+- Long "The Tallest Country Won by 0.17 mm 😳 193 Countries Group Chat", 6:10. NCD-RisC (eLife 2016) mean height at 18,
+  born 1996, men + women averaged. Final decided by 0.17 mm; the Admin says on screen it is really a tie.
+- New comedy devices (Ahmed asked for funnier and different): a running question to the Admin ("how tall are YOU?")
+  that pays off at the end (163 cm, he leaves and joins the losers' group), and a losers' group, Short Kings 👑, that grows
+  every round through system messages and phone notifications.
+- Voices now come from the ElevenLabs connector in-session (one generation per beat, same voice ids), no Chrome needed.
+- Uploads without Chrome: Windsor `youtube_upload_video` takes a public video URL (max 100 MB); thumbnails take a
+  public image URL (raw GitHub link from this repo).
+- Full record: `LAUNCH_2026-12-19_height.md`.

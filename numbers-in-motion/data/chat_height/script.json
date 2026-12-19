@@ -1,0 +1,693 @@
+{
+ "voices": {
+  "Admin": "Philip - Quiet Authority",
+  "dude": "Little Dude II - Cartoon Character",
+  "genie": "Genie - Hilarious Sidekick",
+  "nerd": "Alan Ace - Nerdy Anime Cartoon Character",
+  "grump": "Wendell - Grizzley troll character",
+  "host": "Odom - Upbeat, Energetic, Playful",
+  "aussie": "Milly - Cheerful Aussie Character",
+  "jess": "Jessica - Playful, Bright, Warm"
+ },
+ "voice_ids": {
+  "Admin": "exurTFaGNF2gnRcPNH8I",
+  "dude": "fBD19tfE58bkETeiwUoC",
+  "genie": "BOJvo8WJ82GISb40oWi9",
+  "nerd": "1riC9LCgsmhq4ZULTvAz",
+  "grump": "m2FyY53BxwLLDu7VNDFb",
+  "host": "7zoixx2reelPHqsL6WsW",
+  "aussie": "BB9S0ZoOunfdUYSciL2X",
+  "jess": "cgSgspJ2msm6clMCkdW9"
+ },
+ "model": "eleven_v4",
+ "beats": [
+  {
+   "id": "x1",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] One hundred ninety-three countries. One bar: average height. [pause] It goes up every round. Below it? You're out.",
+   "screen": "193 countries. One bar: average height. It rises every round. Below it? Out.",
+   "explain": true
+  },
+  {
+   "id": "o1",
+   "r": 0,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[laughs] Finally. A game I was born for.",
+   "screen": "Finally. A game I was born for 😏"
+  },
+  {
+   "id": "o2",
+   "r": 0,
+   "who": "Latvia",
+   "v": "jess",
+   "text": "[sweetly] Born for it? [pause] We'll see.",
+   "screen": "Born for it? We'll see 🙂"
+  },
+  {
+   "id": "r1a",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Rule one. No height on record? [pause] Out.",
+   "screen": "Rule 1: No height on record? Out."
+  },
+  {
+   "id": "o3",
+   "r": 0,
+   "who": "South Sudan",
+   "v": "host",
+   "text": "[outraged] No record?! [pause] We're famous for being tall!",
+   "screen": "No record?! We're FAMOUS for being tall!"
+  },
+  {
+   "id": "o4",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Famous isn't a number. [pause] Out.",
+   "screen": "Famous isn't a number. Out."
+  },
+  {
+   "id": "o5",
+   "r": 0,
+   "who": "Monaco",
+   "v": "nerd",
+   "text": "[smug] We were never measured. [pause] We were appraised.",
+   "screen": "We were never measured. We were appraised 💎"
+  },
+  {
+   "id": "o6",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] Four out. One hundred eighty-nine left.",
+   "screen": "4 out. 189 left."
+  },
+  {
+   "id": "o7",
+   "r": 0,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[curious] Quick question, Admin. [pause] How tall are YOU?",
+   "screen": "Quick question, Admin. How tall are YOU? 👀"
+  },
+  {
+   "id": "o8",
+   "r": 0,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[short pause] [firm] Irrelevant. Next rule.",
+   "screen": "Irrelevant. Next rule."
+  },
+  {
+   "id": "r2a",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Rule two. Under one hundred fifty-eight centimetres? [pause] Out.",
+   "screen": "Rule 2: Under 158 cm? Out."
+  },
+  {
+   "id": "o9",
+   "r": 1,
+   "who": "Timor-Leste",
+   "v": "dude",
+   "text": "[cheerful] One fifty-five and a half. [pause] Small country, small people. It's on brand.",
+   "screen": "155.5 cm. Small country, small people. On brand 😌"
+  },
+  {
+   "id": "o10",
+   "r": 1,
+   "who": "Bangladesh",
+   "v": "nerd",
+   "text": "[sighs] One fifty-seven point three. [pause] Out by seven millimetres.",
+   "screen": "157.3 cm. Out by 7 millimetres 😩"
+  },
+  {
+   "id": "o11",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[sympathetic] Seven millimetres. [pause] You lost to a pea.",
+   "screen": "7 mm. You lost to a pea 🫛"
+  },
+  {
+   "id": "o12",
+   "r": 1,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] Nine out. One hundred eighty left.",
+   "screen": "9 out. 180 left."
+  },
+  {
+   "id": "o13",
+   "r": 1,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Bangladesh created the group “Short Kings 👑”",
+   "kind": "sys"
+  },
+  {
+   "id": "r3a",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Rule three. Under one sixty-two? [pause] Out.",
+   "screen": "Rule 3: Under 162 cm? Out."
+  },
+  {
+   "id": "o14",
+   "r": 2,
+   "who": "India",
+   "v": "host",
+   "text": "[cheerful] One fifty-eight point eight. [pause] One point four billion people, and nobody reaches the top shelf.",
+   "screen": "158.8 cm. 1.4 billion people. Nobody reaches the top shelf"
+  },
+  {
+   "id": "o15",
+   "r": 2,
+   "who": "Saudi Arabia",
+   "v": "grump",
+   "text": "[confident] One sixty-one point eight. [pause] I'll stand on an oil barrel.",
+   "screen": "161.8 cm. I'll stand on an oil barrel 🛢️"
+  },
+  {
+   "id": "o16",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] No barrels. [pause] Out.",
+   "screen": "No barrels. Out."
+  },
+  {
+   "id": "o17",
+   "r": 2,
+   "who": "Egypt",
+   "v": "host",
+   "text": "[nervous] One sixty-two point zero zero five. [pause] Am I... still here?",
+   "screen": "162.005 cm. Am I... still here? 😰"
+  },
+  {
+   "id": "o18",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[surprised] Egypt survives. [pause] By five hundredths of a millimetre.",
+   "screen": "Egypt survives. By 0.05 millimetres 🤏"
+  },
+  {
+   "id": "o19",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] Forty-one out. One thirty-nine left.",
+   "screen": "41 out. 139 left."
+  },
+  {
+   "id": "o20",
+   "r": 2,
+   "who": "Notif",
+   "v": null,
+   "text": "",
+   "screen": "Philippines: snacks are on the low shelf 🍪",
+   "title": "Short Kings 👑 · 50 members",
+   "kind": "notif"
+  },
+  {
+   "id": "o21",
+   "r": 2,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[teasing] Admin. [pause] Seriously. How tall are you?",
+   "screen": "Admin. Seriously. How tall are you? 📏"
+  },
+  {
+   "id": "o22",
+   "r": 2,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[defensive] Tall enough to run this chat.",
+   "screen": "Tall enough to run this chat."
+  },
+  {
+   "id": "r4a",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Rule four. Under one sixty-five? [pause] Out.",
+   "screen": "Rule 4: Under 165 cm? Out."
+  },
+  {
+   "id": "o23",
+   "r": 3,
+   "who": "Egypt",
+   "v": "host",
+   "text": "[pleading] It was half a hair, Admin! [pause] Let me keep it!",
+   "screen": "It was half a hair! Let me keep it! 🙏"
+  },
+  {
+   "id": "o24",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] One sixty-two is under one sixty-five. [pause] Out.",
+   "screen": "162 is under 165. Out."
+  },
+  {
+   "id": "o25",
+   "r": 3,
+   "who": "Japan",
+   "v": "nerd",
+   "text": "[calm] One sixty-four point six. [pause] We're not short. We're compact.",
+   "screen": "164.6 cm. We're not short. We're compact 🍱"
+  },
+  {
+   "id": "o26",
+   "r": 3,
+   "who": "Qatar",
+   "v": "host",
+   "text": "[shocked] One sixty-four point nine three. [pause] Same as Jordan!",
+   "screen": "164.93 cm. Same as Jordan!"
+  },
+  {
+   "id": "o27",
+   "r": 3,
+   "who": "Jordan",
+   "v": "aussie",
+   "text": "[cheerful] Twins! [pause] Out together!",
+   "screen": "Twins! Out together! 👯"
+  },
+  {
+   "id": "o28",
+   "r": 3,
+   "who": "China",
+   "v": "grump",
+   "text": "[surprised] One sixty-five point eight. [pause] We survive?",
+   "screen": "165.8 cm. We survive? 😮"
+  },
+  {
+   "id": "o29",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] By eight millimetres. [pause] Don't celebrate.",
+   "screen": "By 8 mm. Don't celebrate."
+  },
+  {
+   "id": "o30",
+   "r": 3,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] Fifty-two out. Eighty-seven left.",
+   "screen": "52 out. 87 left."
+  },
+  {
+   "id": "o31",
+   "r": 3,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Egypt joined “Short Kings 👑”",
+   "kind": "sys"
+  },
+  {
+   "id": "r5a",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Rule five. Under one sixty-eight? [pause] Out.",
+   "screen": "Rule 5: Under 168 cm? Out."
+  },
+  {
+   "id": "o32",
+   "r": 4,
+   "who": "Brazil",
+   "v": "host",
+   "text": "[confident] One sixty-seven point two. [pause] Samba makes us look taller.",
+   "screen": "167.2 cm. Samba makes us look taller 💃"
+  },
+  {
+   "id": "o33",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Not to a ruler. [pause] Out.",
+   "screen": "Not to a ruler. Out."
+  },
+  {
+   "id": "o34",
+   "r": 4,
+   "who": "Portugal",
+   "v": "jess",
+   "text": "[shocked] One sixty-seven point nine nine?!",
+   "screen": "167.99 cm?!"
+  },
+  {
+   "id": "o35",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[wincing] Out by one tenth of a millimetre. [pause] That's an actual hair.",
+   "screen": "Out by 0.1 mm. That's an actual hair 🧑‍🦲"
+  },
+  {
+   "id": "o36",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] Thirty-four out. Fifty-three left.",
+   "screen": "34 out. 53 left."
+  },
+  {
+   "id": "o37",
+   "r": 4,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[playful] Admin, stand next to the door frame. [pause] For science.",
+   "screen": "Admin, stand next to the door frame. For science 🚪"
+  },
+  {
+   "id": "o38",
+   "r": 4,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[annoyed] I'm sitting. [pause] Admins sit.",
+   "screen": "I'm sitting. Admins sit."
+  },
+  {
+   "id": "r6a",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Rule six. Under one seventy-one? [pause] Out.",
+   "screen": "Rule 6: Under 171 cm? Out."
+  },
+  {
+   "id": "o39",
+   "r": 5,
+   "who": "United States",
+   "v": "host",
+   "text": "[confident] One seventy point three. [pause] Or five foot seven. Sounds taller.",
+   "screen": "170.3 cm. Or 5'7\". Sounds taller 🦅"
+  },
+  {
+   "id": "o40",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] It doesn't. [pause] Out.",
+   "screen": "It doesn't. Out."
+  },
+  {
+   "id": "o41",
+   "r": 5,
+   "who": "Poland",
+   "v": "grump",
+   "text": "[smug] One seventy point nine six. [pause] I beat Britain by a tenth of a millimetre.",
+   "screen": "170.96 cm. I beat Britain by 0.1 mm 😏"
+  },
+  {
+   "id": "o42",
+   "r": 5,
+   "who": "United Kingdom",
+   "v": "jess",
+   "text": "[dry] Lovely. [pause] We're both out.",
+   "screen": "Lovely. We're both out ☕"
+  },
+  {
+   "id": "o43",
+   "r": 5,
+   "who": "Canada",
+   "v": "dude",
+   "text": "[nervous] One seventy-one point zero zero one. [pause] Sorry. Am I in?",
+   "screen": "171.001 cm. Sorry. Am I in? 🥺"
+  },
+  {
+   "id": "o44",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[disbelief] Canada survives by one hundredth of a millimetre.",
+   "screen": "Canada survives by 0.01 mm 😳"
+  },
+  {
+   "id": "o45",
+   "r": 5,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] Twenty-two out. Thirty-one left.",
+   "screen": "22 out. 31 left."
+  },
+  {
+   "id": "o46",
+   "r": 5,
+   "who": "Notif",
+   "v": null,
+   "text": "",
+   "screen": "USA: we're bigger than the tall chat now 😎",
+   "title": "Short Kings 👑 · 162 members",
+   "kind": "notif"
+  },
+  {
+   "id": "r7a",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Rule seven. Under one seventy-four? [pause] Out.",
+   "screen": "Rule 7: Under 174 cm? Out."
+  },
+  {
+   "id": "o47",
+   "r": 6,
+   "who": "Canada",
+   "v": "dude",
+   "text": "[apologetic] I know, I know. Sorry.",
+   "screen": "I know, I know. Sorry 🍁"
+  },
+  {
+   "id": "o48",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[sympathetic] Great run, Canada. [pause] One hundredth of a millimetre long.",
+   "screen": "Great run. 0.01 mm long."
+  },
+  {
+   "id": "o49",
+   "r": 6,
+   "who": "Germany",
+   "v": "grump",
+   "text": "[frustrated] One seventy-two point nine. [pause] Engineering cannot fix this.",
+   "screen": "172.9 cm. Engineering can't fix this 🔧"
+  },
+  {
+   "id": "o50",
+   "r": 6,
+   "who": "Australia",
+   "v": "aussie",
+   "text": "[cheerful] One seventy-two and a half. [pause] Upside down, we're taller!",
+   "screen": "172.5 cm. Upside down we're taller! 🦘"
+  },
+  {
+   "id": "o51",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Upside down, you're out.",
+   "screen": "Upside down, you're out."
+  },
+  {
+   "id": "o52",
+   "r": 6,
+   "who": "Belgium",
+   "v": "nerd",
+   "text": "[outraged] Our men are the second tallest on Earth!",
+   "screen": "Our men are the 2nd tallest on Earth!"
+  },
+  {
+   "id": "o53",
+   "r": 6,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Your average isn't. [pause] Twenty-five out. Six left.",
+   "screen": "Your average isn't. 25 out. 6 left."
+  },
+  {
+   "id": "r8a",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[firm] Rule eight. Under one seventy-five and a half? [pause] Out.",
+   "screen": "Rule 8: Under 175.5 cm? Out."
+  },
+  {
+   "id": "o54",
+   "r": 7,
+   "who": "Denmark",
+   "v": "jess",
+   "text": "[dry] One seventy-four point three. [pause] Tall and happy. Apparently you get one.",
+   "screen": "174.3 cm. Tall AND happy? Pick one, apparently 🇩🇰"
+  },
+  {
+   "id": "o55",
+   "r": 7,
+   "who": "Estonia",
+   "v": "aussie",
+   "text": "[shocked] One seventy-five point one! [pause] So close!",
+   "screen": "175.1 cm! So close!"
+  },
+  {
+   "id": "o56",
+   "r": 7,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] Four millimetres close. [pause] Four out. Two left.",
+   "screen": "4 mm close. 4 out. 2 left."
+  },
+  {
+   "id": "f1",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[dramatic] Final round. Netherlands against Latvia. [pause] Tallest wins.",
+   "screen": "FINAL: Netherlands vs Latvia. Tallest wins."
+  },
+  {
+   "id": "o57",
+   "r": 8,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[proudly] Our men: one eighty-two and a half. [pause] Tallest on the planet.",
+   "screen": "Our men: 182.5 cm. Tallest on the planet 🇳🇱"
+  },
+  {
+   "id": "o58",
+   "r": 8,
+   "who": "Latvia",
+   "v": "jess",
+   "text": "[sweetly] Our women: one seventy. [pause] Also tallest on the planet.",
+   "screen": "Our women: 170 cm. Also tallest on the planet 🇱🇻"
+  },
+  {
+   "id": "o59",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] Then men and women together. [pause] Latvia?",
+   "screen": "Then men and women together. Latvia?"
+  },
+  {
+   "id": "o60",
+   "r": 8,
+   "who": "Latvia",
+   "v": "jess",
+   "text": "[confident] One seventy-five point six one.",
+   "screen": "175.61 cm"
+  },
+  {
+   "id": "o61",
+   "r": 8,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[nervous] One seventy-five point six three.",
+   "screen": "175.63 cm 😬"
+  },
+  {
+   "id": "o62",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[stunned] Netherlands wins. [pause] By less than two tenths of a millimetre. [pause] Honestly, that's a tie. But this is a group chat.",
+   "screen": "Netherlands wins by 0.17 mm. Honestly a tie. But this is a group chat.",
+   "win": true
+  },
+  {
+   "id": "o63",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[calm] The crown goes to the Netherlands.",
+   "screen": "The crown goes to the Netherlands 👑",
+   "crown": true
+  },
+  {
+   "id": "o64",
+   "r": 8,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[teasing] Thank you. [pause] Now, Admin. Your height. The whole chat is waiting.",
+   "screen": "Thank you. Now, Admin. Your height. Everyone's waiting 👀"
+  },
+  {
+   "id": "o65",
+   "r": 8,
+   "who": "Latvia",
+   "v": "jess",
+   "text": "[playful] Say it.",
+   "screen": "Say it."
+  },
+  {
+   "id": "o66",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[long pause] [embarrassed] One sixty-three.",
+   "screen": "...163 cm."
+  },
+  {
+   "id": "o67",
+   "r": 8,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[laughs] One sixty-three?! [pause] You'd have been out in round four!",
+   "screen": "163?! You'd have been out in ROUND FOUR 😂"
+  },
+  {
+   "id": "o68",
+   "r": 8,
+   "who": "Admin",
+   "v": "Admin",
+   "text": "[sighs] I know.",
+   "screen": "I know."
+  },
+  {
+   "id": "o69",
+   "r": 8,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Admin left the group",
+   "kind": "sys"
+  },
+  {
+   "id": "o70",
+   "r": 8,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Admin joined “Short Kings 👑”",
+   "kind": "sys"
+  },
+  {
+   "id": "o71",
+   "r": 8,
+   "who": "System",
+   "v": null,
+   "text": "",
+   "screen": "Netherlands is now the admin",
+   "kind": "sys"
+  },
+  {
+   "id": "o72",
+   "r": 8,
+   "who": "Netherlands",
+   "v": "genie",
+   "text": "[triumphant] New rule one. [pause] Tell me in the comments where YOUR country went out.",
+   "screen": "New rule 1: tell me where YOUR country went out 👇"
+  }
+ ]
+}
