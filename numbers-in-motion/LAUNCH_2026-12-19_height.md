@@ -75,6 +75,6 @@ credits for 75 clips (MCP price). Files downloaded from the signed preview URLs.
 - Not done through Windsor (Studio only): playlist Last Country Standing, AI use = Yes, made-for-kids check, end screen.
 - Long pinned comment: Ahmed approved `pinned_long` and posted it himself as @NumbersInMotionTV (19 Dec 2026 23:06 Cairo,
   comment `UgwlxzrVW3nKXIhxyy94AaABAg`). A first try landed on the tourism long by mistake; he removed it. Windsor readback:
-  the comment is on `bnT6l1aivmQ` and not on the tourism long `TlimD5jua5U`. The pin itself can't be read through Windsor;
-  Ahmed pinned it in Studio.
+  the comment is on `bnT6l1aivmQ` and not on the tourism long `TlimD5jua5U`. Whether it is pinned can't be read
+  through Windsor, so check the watch page for "Pinned by".
 - Shorts pinned comments: drafts in `shorts.json`, not posted; each goes up after its Short is public, once Ahmed approves the text.
