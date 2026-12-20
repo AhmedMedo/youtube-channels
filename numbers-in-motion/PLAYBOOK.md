@@ -479,4 +479,8 @@ After each is public: set Related video to the long, post and pin its approved c
   - Every elimination gets a reaction or a joke right after it. Keep lines short.
   - No voice clip much longer than its text. Tourism lost 14% of viewers between 0:26 and 0:30 on Admin line `o6`
     ("Out. 24 never filed a number. 169 left. Today: tourists."), ten words over 11.6 s, and the topic word only arrived at about 0:30.
-  - Not done yet (waiting on Ahmed): the full dialogue rewrite and an automatic check in the timeline build for voice clips that run long.
+  - Full rules and a before/after example: `DIALOGUE_RULES.md`.
+- **Voice check in the timeline build** (`voice_check.py`): every clip's inner silences are cut to 0.25 s, then the build
+  stops if a clip is slow (over 0.45 s per spoken word + 0.8 s), too long (over 5 s; 7 s for the explain line) or says much
+  more than its bubble. Set `VOICE_CHECK=warn` to only print the list. Run `python3 voice_check.py data/chat_<topic>` to
+  check a folder of clips before building. On the height clips it removes 40 s of silence (6:10 would have been 5:29).
