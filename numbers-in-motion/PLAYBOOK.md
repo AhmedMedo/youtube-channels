@@ -460,3 +460,23 @@ After each is public: set Related video to the long, post and pin its approved c
 - Uploads without Chrome: Windsor `youtube_upload_video` takes a public video URL (max 100 MB); thumbnails take a
   public image URL (raw GitHub link from this repo).
 - Full record: `LAUNCH_2026-12-19_height.md`.
+
+## Series name, new music and livelier dialogue (20 Dec 2026, approved by Ahmed)
+- **Series name: "Only 1 Survives".** vidIQ: about 86k searches a month, competition 34, the highest-searched name that fits
+  the game without pulling in the marble-race audience ("Country Battle"). Use it in titles (for example
+  "Too Hot? You're OUT 🔥 193 Countries, Only 1 Survives"), on the thumbnail, as the playlist name and in the last line
+  of every Short. The group chat stays the format inside the episode; it is no longer the name.
+- **New music** (vidIQ-generated, Lyria, royalty-free), in `data/music/`:
+  - `game_show.mp3` (synth, marimba, claps, about 176 s): first half of the episode.
+  - `electro_swing.mp3` (brass, dance beat, about 175 s): second half, with the final rounds.
+  - Two-second crossfade at the switch; track 1 never loops; track 2 loops with a crossfade only if the episode runs longer.
+  - Levels: **0.18 when nobody speaks, 0.06 under a voice** (was 0.30 and 0.10). Ahmed: the music must not be loud in the background.
+  - Code: `music_bed.py` (`build_bed`, `mix_gain`). New `<topic>_timeline.py` files import it in place of the old
+    "Number Funhouse" loop block. Published episodes keep their old mix; nothing already on YouTube is re-rendered.
+  - Why: every episode from 6 Dec to 19 Dec looped the same 60 s track about six times; Ahmed found it boring.
+- **Opening and dialogue rules for the next episodes:**
+  - The topic and the first real elimination come in the first 10 seconds.
+  - Every elimination gets a reaction or a joke right after it. Keep lines short.
+  - No voice clip much longer than its text. Tourism lost 14% of viewers between 0:26 and 0:30 on Admin line `o6`
+    ("Out. 24 never filed a number. 169 left. Today: tourists."), ten words over 11.6 s, and the topic word only arrived at about 0:30.
+  - Not done yet (waiting on Ahmed): the full dialogue rewrite and an automatic check in the timeline build for voice clips that run long.

@@ -56,6 +56,8 @@ voices. One long video is made first and the Shorts are cut from it, so ElevenLa
   round's countries. Final: `final` board, then `winner` (ding + confetti), then `outro` (7 s still for the end screen).
 - Audio is mixed in numpy: voices + synthesized SFX (pop, notif, x, whoosh, swish, boom, ding, confetti) + the music bed
   "Number Funhouse" (made by Ahmed in ElevenLabs Music) looped with 2 s crossfades and ducked under the voice.
+  **From 20 Dec 2026 the music comes from `music_bed.py`** (game show track for the first half, electro swing for the
+  second, 0.18 in silence and 0.06 under a voice). "Number Funhouse" is only for re-building episodes made before then.
 - Output: `timeline.json` (read by Remotion) and `audio_master.wav`. Then `ffmpeg -af loudnorm=I=-14:TP=-1.2` → `audio_master_ln.wav`.
 
 ## 5. Video (Remotion, `remotion_rich/`)
