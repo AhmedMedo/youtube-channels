@@ -129,3 +129,4 @@ scheduled or private.
 
 - Long `TlimD5jua5U`: posted and pinned 17 Dec 2026 22:13 Cairo as @NumbersInMotionTV, verified after reload ("Pinned by @NumbersInMotionTV"). Text: the two approved lines, unchanged.
   Note: the first attempt at 17:19 on the earlier Short went out under the personal channel @ahmedalaa5770 because the account menu read "Numbers in Motion" while the posting identity was still the personal channel. Deleted within a minute; every pin since switches through youtube.com/channel_switcher and checks the author name after posting.
+- S1 `vDzlgjdPYXs`: posted and pinned 20 Dec 2026 17:09 Cairo as @NumbersInMotionTV, verified after reload ("Pinned by @NumbersInMotionTV"). Text: the two approved lines, unchanged.
