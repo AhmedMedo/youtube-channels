@@ -59,6 +59,8 @@ Episode for the Tue 22 Dec 2026 slot. First episode under the series name **Only
 - **Windsor's free plan now allows 1 YouTube upload a day** (resets midnight Pacific, 10:00 Cairo). The three Shorts were
   refused on 21 Dec. Plan: upload each one the day before its slot (S1 on 22 Dec for 23 Dec 12:00, S2 on 23 Dec for
   24 Dec 12:00, S3 on 24 Dec for 25 Dec 12:00 Cairo). The 17:00 slots on 23-25 Dec already hold the height Shorts.
-- Thumbnail: set from this repo's raw link after this commit (mcp.vidiq.com image upload is blocked from the build machine).
+- Thumbnail: set 21 Dec 16:10 UTC through Windsor `youtube_update_video_thumbnail` from this repo's raw link
+  (commit db5424d, `out/cities/thumb.jpg`); Windsor confirmed. mcp.vidiq.com image upload is blocked from the build machine.
+- Repo push needed write access for the session; Ahmed approved it 21 Dec 16:06 UTC.
 - Still to do in Studio: playlist Only 1 Survives, AI use = Yes, end screen. Pinned comment drafts are in `metadata.json`
   (`pinned_long`) and `shorts.json`; each waits for Ahmed's yes.
