@@ -484,3 +484,14 @@ After each is public: set Related video to the long, post and pin its approved c
   stops if a clip is slow (over 0.45 s per spoken word + 0.8 s), too long (over 5 s; 7 s for the explain line) or says much
   more than its bubble. Set `VOICE_CHECK=warn` to only print the list. Run `python3 voice_check.py data/chat_<topic>` to
   check a folder of clips before building. On the height clips it removes 40 s of silence (6:10 would have been 5:29).
+
+## Cities vs countries (built 21 Dec 2026, first "Only 1 Survives" episode)
+- Long "Smaller Than a City? You're OUT 🏙️ 193 Countries, Only 1 Survives", 5:02: a capital city joins every round and any
+  country with fewer people is out. UN WUP 2025 capital cities + UN WPP 2024 countries, mid-2025.
+- Topic picked from a vidIQ outlier (cities vs country, 14x a channel's usual views).
+- New device: a non-country speaker (the cities) in a purple bubble with a 🏙️ avatar, and a rival group, Capitals United.
+- Upload route without Chrome: `vidiq_video_upload` (`localFile`, free) → signed URL → Windsor `youtube_upload_video`.
+  **Windsor's free plan now allows only 1 YouTube upload a day** (resets 10:00 Cairo), so plan one upload per day:
+  the long first, then each Short the day before its slot.
+- Chapters: YouTube needs the first and last chapter to be at least 10 s, so fold round 1 into 0:00 and drop the outro chapter.
+- Full record: `LAUNCH_2026-12-22_cities.md`.
