@@ -131,3 +131,4 @@ scheduled or private.
   Note: the first attempt at 17:19 on the earlier Short went out under the personal channel @ahmedalaa5770 because the account menu read "Numbers in Motion" while the posting identity was still the personal channel. Deleted within a minute; every pin since switches through youtube.com/channel_switcher and checks the author name after posting.
 - S1 `vDzlgjdPYXs`: posted and pinned 20 Dec 2026 17:09 Cairo as @NumbersInMotionTV, verified after reload ("Pinned by @NumbersInMotionTV"). Text: the two approved lines, unchanged.
 - S2 `egj5xZ8TD9k`: posted and pinned 21 Dec 2026 17:11 Cairo as @NumbersInMotionTV, verified after reload ("Pinned by @NumbersInMotionTV"). Text: the two approved lines, unchanged.
+- S3 `hPSUWOEYfp4`: posted and pinned 22 Dec 2026 17:17 Cairo as @NumbersInMotionTV, verified after reload ("Pinned by @NumbersInMotionTV"). Text: the two approved lines, unchanged. All four approved pins for this episode are now live.
