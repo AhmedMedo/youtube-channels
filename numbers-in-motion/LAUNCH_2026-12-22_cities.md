@@ -59,6 +59,15 @@ Episode for the Tue 22 Dec 2026 slot. First episode under the series name **Only
 - **Windsor's free plan now allows 1 YouTube upload a day** (resets midnight Pacific, 10:00 Cairo). The three Shorts were
   refused on 21 Dec. Plan: upload each one the day before its slot (S1 on 22 Dec for 23 Dec 12:00, S2 on 23 Dec for
   24 Dec 12:00, S3 on 24 Dec for 25 Dec 12:00 Cairo). The 17:00 slots on 23-25 Dec already hold the height Shorts.
+
+| Short | ID | Uploaded | Public (Cairo) | Title |
+|---|---|---|---|---|
+| S1 Egypt/Cairo | `5SrONeTSplE` | 25 Dec 2026 ~00:51 Cairo, from the channel session | Fri 25 Dec 2026 12:00 | Egypt Got Kicked Out by CAIRO 💔 #shorts |
+| S2 Portugal/London | not uploaded | | no approved slot yet | Portugal Lost to London by 4,569 People 😭 #shorts |
+| S3 Canada | not uploaded | | no approved slot yet | Canada Lost to ONE City 🍁 #shorts |
+
+- S1 went up two days later than planned, so it is scheduled for 25 Dec 12:00 Cairo, not 23 Dec. Windsor's upload result:
+  private, publish 2026-12-25 12:00 Cairo, category 27. Windsor readback 24 Dec 22:52 UTC: title right, private, 0:34.
 - Thumbnail: set 21 Dec 16:10 UTC through Windsor `youtube_update_video_thumbnail` from this repo's raw link
   (commit db5424d, `out/cities/thumb.jpg`); Windsor confirmed. mcp.vidiq.com image upload is blocked from the build machine.
 - Repo push needed write access for the session; Ahmed approved it 21 Dec 16:06 UTC.
