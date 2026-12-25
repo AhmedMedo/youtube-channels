@@ -495,3 +495,10 @@ After each is public: set Related video to the long, post and pin its approved c
   the long first, then each Short the day before its slot.
 - Chapters: YouTube needs the first and last chapter to be at least 10 s, so fold round 1 into 0:00 and drop the outro chapter.
 - Full record: `LAUNCH_2026-12-22_cities.md`.
+
+## Coastline (built 25-26 Dec 2026, Only 1 Survives)
+- Long "No Beach? You're OUT 🏖️ 193 Countries, Only 1 Survives", 4:22. CIA World Factbook coastline (last edition; the site closed Feb 2026).
+- Round-number bars (100, 500, 1,000 km …) gave natural near misses (Kuwait 1 km, Algeria 2 km): check round bars first on a new topic.
+- New devices: a losers' group that grows (So Close 💔), a finalist who is "still counting" all game, hidden final bars, a team-up row in the final.
+- Voices: one ElevenLabs flow with a text list per voice, 8 runs for the whole episode.
+- Full record: `LAUNCH_2026-12-26_coastline.md`.

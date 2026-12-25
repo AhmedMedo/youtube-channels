@@ -63,8 +63,8 @@ Episode for the Tue 22 Dec 2026 slot. First episode under the series name **Only
 | Short | ID | Uploaded | Public (Cairo) | Title |
 |---|---|---|---|---|
 | S1 Egypt/Cairo | `5SrONeTSplE` | 25 Dec 2026 ~00:51 Cairo, from the channel session | Fri 25 Dec 2026 12:00 | Egypt Got Kicked Out by CAIRO 💔 #shorts |
-| S2 Portugal/London | not uploaded | | no approved slot yet | Portugal Lost to London by 4,569 People 😭 #shorts |
-| S3 Canada | not uploaded | | no approved slot yet | Canada Lost to ONE City 🍁 #shorts |
+| S2 Portugal/London | `sAUx7nLgPZU` | 25 Dec 2026, from the channel session | Sat 26 Dec 2026 12:00 (scheduled, private until then) | Portugal Lost to London by 4,569 People 😭 #shorts |
+| S3 Canada | not uploaded | Mon 28 Dec after 10:00 Cairo | Mon 28 Dec 2026 12:00 (approved 25 Dec) | Canada Lost to ONE City 🍁 #shorts |
 
 - S1 went up two days later than planned, so it is scheduled for 25 Dec 12:00 Cairo, not 23 Dec. Windsor's upload result:
   private, publish 2026-12-25 12:00 Cairo, category 27. Windsor readback 24 Dec 22:52 UTC: title right, private, 0:34.
